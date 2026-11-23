@@ -43,6 +43,7 @@
       </div>
     </a>
     <div class="robot-bubble" id="robotBubble">
+      <button class="robot-bubble-close" type="button" aria-label="关闭提示" title="关闭提示" @click="dismissRobot">×</button>
       <div class="robot-bubble-text" data-i18n-html="robotBubble">您好！我是海康机器人机器视觉助手「小V」。无论您正在安装工业相机、调试读码器、使用3D产品，还是搭建 VisionMaster，只需一句话：<br><b>“产品信息 + 问题/需求”</b>，我即刻为您输出专业、可落地的解决方案。</div>
     </div>
     
@@ -141,6 +142,13 @@ import UiIcon from './components/UiIcon.vue'
 
 const toggleLang = () => { if (window.toggleLang) window.toggleLang() }
 const toggleTheme = () => { if (window.toggleTheme) window.toggleTheme() }
+
+const dismissRobot = () => {
+  var wrap = document.querySelector('.floating-robot-wrap')
+  var bubble = document.getElementById('robotBubble')
+  if (wrap) wrap.classList.add('robot-hidden')
+  if (bubble) bubble.style.display = 'none'
+}
 
 onMounted(() => {
   var wrap = document.querySelector('.floating-robot-wrap')

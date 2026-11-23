@@ -30,12 +30,12 @@
             <table class="sc-table">
               <thead>
                 <tr>
-                  <th style="width:40px;text-align:center">#</th>
-                  <th style="width:12%;text-align:center">{{ t('scThCategory') }}</th>
-                  <th style="width:28%;text-align:center">{{ t('scThName') }}</th>
-                  <th style="width:13%;text-align:center">{{ t('scThValue') }}</th>
-                  <th style="width:20%;text-align:center">{{ t('scThDesc') }}</th>
-                  <th style="text-align:center">{{ t('scThSolution') }}</th>
+                  <th class="sc-col-idx">#</th>
+                  <th class="sc-col-cat">{{ t('scThCategory') }}</th>
+                  <th class="sc-col-name">{{ t('scThName') }}</th>
+                  <th class="sc-col-value">{{ t('scThValue') }}</th>
+                  <th class="sc-col-desc">{{ t('scThDesc') }}</th>
+                  <th class="sc-col-solution">{{ t('scThSolution') }}</th>
                 </tr>
               </thead>
               <tbody id="scTableBody">
@@ -49,11 +49,11 @@
                 </tr>
                 <tr v-else-if="filtered.length === 0"><td colspan="6" class="sc-empty"><UiIcon name="frown" /> {{ t('scNoMatch') }}</td></tr>
                 <tr v-else v-for="(item, index) in filtered" :key="item.name" :class="rowClass(item)" @click="copyName(item.name)">
-                  <td style="text-align:center">{{ index + 1 }}</td>
-                  <td><span class="sc-cat-tag" :class="catClass(item.category)">{{ item.category }}</span></td>
+                  <td class="sc-col-idx">{{ index + 1 }}</td>
+                  <td class="sc-col-cat"><span class="sc-cat-tag" :class="catClass(item.category)">{{ item.category }}</span></td>
                   <td class="sc-code-name">{{ item.name }}</td>
                   <td class="sc-code-value">{{ item.value }}</td>
-                  <td>{{ item.description }}</td>
+                  <td class="sc-desc">{{ item.description }}</td>
                   <td class="sc-solution" v-html="solutionHtml(item)"></td>
                 </tr>
               </tbody>

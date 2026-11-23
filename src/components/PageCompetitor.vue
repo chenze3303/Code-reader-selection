@@ -1,68 +1,70 @@
 <template>
     <div class="page" id="page-competitor">
-      <div class="cp-page">
+      <div class="cp-page-wrap">
+        <div class="cp-page">
 
-        <!-- 工具栏 -->
-        <div class="cp-toolbar">
-          <div class="cp-search-wrap">
-            <input type="text" id="cpSearchInput" class="cp-search-input" v-model="keyword" :placeholder="t('cpSearch')" autocomplete="off">
+          <!-- 工具栏 -->
+          <div class="cp-toolbar">
+            <div class="cp-search-wrap">
+              <input type="text" id="cpSearchInput" class="cp-search-input" v-model="keyword" :placeholder="t('cpSearch')" autocomplete="off">
+            </div>
+            <div class="cp-filter-wrap">
+              <span class="cp-filter-label">{{ t('cpBrandLabel') }}</span>
+              <select id="cpBrandSelect" class="cp-brand-select" v-model="brand">
+                <option value="all">{{ t('cpBrandAll') }}</option>
+                <option value="Cognex">Cognex</option>
+                <option value="Keyence">Keyence</option>
+                <option value="Datalogic">Datalogic</option>
+                <option value="思谋">思谋</option>
+                <option value="华睿">华睿</option>
+                <option value="视界">视界</option>
+                <option value="新大陆">新大陆</option>
+              </select>
+            </div>
+            <button class="cp-btn-expand" id="cpExpandAllBtn" @click="toggleExpandAll"><UiIcon :name="allOpen ? 'folder' : 'folderopen'" /> {{ allOpen ? t('cpCollapse') : t('cpExpand') }}</button>
           </div>
-          <div class="cp-filter-wrap">
-            <span class="cp-filter-label">{{ t('cpBrandLabel') }}</span>
-            <select id="cpBrandSelect" class="cp-brand-select" v-model="brand">
-              <option value="all">{{ t('cpBrandAll') }}</option>
-              <option value="Cognex">Cognex</option>
-              <option value="Keyence">Keyence</option>
-              <option value="Datalogic">Datalogic</option>
-              <option value="思谋">思谋</option>
-              <option value="华睿">华睿</option>
-              <option value="视界">视界</option>
-              <option value="新大陆">新大陆</option>
-            </select>
-          </div>
-          <button class="cp-btn-expand" id="cpExpandAllBtn" @click="toggleExpandAll"><UiIcon :name="allOpen ? 'folder' : 'folderopen'" /> {{ allOpen ? t('cpCollapse') : t('cpExpand') }}</button>
-        </div>
 
-        <!-- 状态栏 -->
-        <div class="cp-statsbar">
-          <span id="cpStatsMsg">{{ t('cpStats', filtered.length) }}</span>
-          <span class="cp-statsbar-hint">{{ t('cpStatsHint') }}</span>
-        </div>
-
-        <!-- 结果区 -->
-        <div class="cp-result-area" id="cpResultArea">
-          <div v-if="filtered.length === 0" class="cp-empty cp-empty-state">
-            <span class="cp-empty-icon"><UiIcon name="search" /></span>
-            <p>{{ t('cpNoMatch') }}<br><span>{{ t('cpNoMatchHint') }}</span></p>
+          <!-- 状态栏 -->
+          <div class="cp-statsbar">
+            <span id="cpStatsMsg">{{ t('cpStats', filtered.length) }}</span>
+            <span class="cp-statsbar-hint">{{ t('cpStatsHint') }}</span>
           </div>
-          <div v-else class="cp-grid">
-            <div v-for="(item, idx) in filtered" :key="idx" class="cp-card">
-              <div class="cp-card-header" role="button" tabindex="0" @click="toggleCard(idx)" @keydown.enter.prevent="toggleCard(idx)" @keydown.space.prevent="toggleCard(idx)">
-                <div class="cp-card-left">
-                  <span class="cp-brand-tag">{{ item.brand }}</span>
-                  <span class="cp-model-name">{{ item.model }}</span>
-                  <span class="cp-hik-badge"><UiIcon name="link" /> {{ item.hikModel }}</span>
+
+          <!-- 结果区 -->
+          <div class="cp-result-area" id="cpResultArea">
+            <div v-if="filtered.length === 0" class="cp-empty cp-empty-state">
+              <span class="cp-empty-icon"><UiIcon name="search" /></span>
+              <p>{{ t('cpNoMatch') }}<br><span>{{ t('cpNoMatchHint') }}</span></p>
+            </div>
+            <div v-else class="cp-grid">
+              <div v-for="(item, idx) in filtered" :key="idx" class="cp-card">
+                <div class="cp-card-header" role="button" tabindex="0" @click="toggleCard(idx)" @keydown.enter.prevent="toggleCard(idx)" @keydown.space.prevent="toggleCard(idx)">
+                  <div class="cp-card-left">
+                    <span class="cp-brand-tag">{{ item.brand }}</span>
+                    <span class="cp-model-name">{{ item.model }}</span>
+                    <span class="cp-hik-badge"><UiIcon name="link" /> {{ item.hikModel }}</span>
+                  </div>
+                  <span class="cp-expand-icon">{{ isOpen(idx) ? '▼' : '▶' }}</span>
                 </div>
-                <span class="cp-expand-icon">{{ isOpen(idx) ? '▼' : '▶' }}</span>
-              </div>
-              <div class="cp-card-detail" :class="{ open: isOpen(idx) }">
-                <div class="cp-detail-row">
-                  <div class="cp-detail-label competitor"><UiIcon name="pin" /> {{ t('cpFeatLabel') }}</div>
-                  <div class="cp-detail-value competitor-desc">{{ item.competitorDesc }}</div>
-                </div>
-                <div class="cp-detail-row">
-                  <div class="cp-detail-label advantage"><UiIcon name="sparkles" /> {{ t('cpAdvLabel') }}</div>
-                  <div class="cp-detail-value advantage-text">{{ item.advantageDesc }}</div>
-                </div>
-                <div class="cp-detail-row last">
-                  <div class="cp-detail-label"><UiIcon name="target" /> {{ t('cpRecLabel') }}</div>
-                  <div class="cp-detail-value"><strong class="cp-hik-model">{{ item.hikModel }}</strong></div>
+                <div class="cp-card-detail" :class="{ open: isOpen(idx) }">
+                  <div class="cp-detail-row">
+                    <div class="cp-detail-label competitor"><UiIcon name="pin" /> {{ t('cpFeatLabel') }}</div>
+                    <div class="cp-detail-value competitor-desc">{{ item.competitorDesc }}</div>
+                  </div>
+                  <div class="cp-detail-row">
+                    <div class="cp-detail-label advantage"><UiIcon name="sparkles" /> {{ t('cpAdvLabel') }}</div>
+                    <div class="cp-detail-value advantage-text">{{ item.advantageDesc }}</div>
+                  </div>
+                  <div class="cp-detail-row last">
+                    <div class="cp-detail-label"><UiIcon name="target" /> {{ t('cpRecLabel') }}</div>
+                    <div class="cp-detail-value"><strong class="cp-hik-model">{{ item.hikModel }}</strong></div>
+                  </div>
                 </div>
               </div>
             </div>
           </div>
-        </div>
 
+        </div>
       </div>
     </div>
 </template>

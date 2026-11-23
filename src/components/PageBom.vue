@@ -130,7 +130,7 @@
               </div>
               <div class="bom-toolbar-btns">
                 <button class="bom-btn-reset" id="bomQClearBtn" @click="clearBOM">{{ t('bomReset') }}</button>
-                <a class="bom-btn-export" id="bomDownloadBtn" :href="dlUrl" target="_blank" v-show="dlUrl" style="text-decoration:none;">{{ t('bomDownload') }}</a>
+                <a class="bom-btn-export is-secondary" id="bomDownloadBtn" :href="dlUrl" target="_blank" v-show="dlUrl" style="text-decoration:none;">{{ t('bomDownload') }}</a>
                 <button class="bom-btn-export" id="bomQExportBtn" @click="exportCSV"><UiIcon name="download" /> {{ t('bomExport') }}</button>
               </div>
             </div>
@@ -139,39 +139,48 @@
           <!-- 表格 -->
           <div class="bom-table-scroll">
             <table class="bom-q-table">
+              <colgroup>
+                <col class="bom-col-idx">
+                <col class="bom-col-type">
+                <col class="bom-col-name">
+                <col class="bom-col-img">
+                <col class="bom-col-desc">
+                <col class="bom-col-remark">
+                <col class="bom-col-code">
+              </colgroup>
               <thead>
                 <tr>
-                  <th style="width:28px;text-align:center">{{ t('bomThIdx') }}</th>
-                  <th style="width:88px;text-align:center">{{ t('bomThType') }}</th>
-                  <th style="min-width:120px;text-align:center">{{ t('bomThName') }}</th>
-                  <th style="width:56px;text-align:center">{{ t('bomThImg') }}</th>
-                  <th style="text-align:center">{{ t('bomThDesc') }}</th>
-                  <th style="text-align:center">{{ t('bomThRemark') }}</th>
-                  <th style="width:96px;text-align:center">{{ t('bomThCode') }}</th>
+                  <th class="is-center">{{ t('bomThIdx') }}</th>
+                  <th class="is-center">{{ t('bomThType') }}</th>
+                  <th>{{ t('bomThName') }}</th>
+                  <th class="is-center">{{ t('bomThImg') }}</th>
+                  <th>{{ t('bomThDesc') }}</th>
+                  <th>{{ t('bomThRemark') }}</th>
+                  <th>{{ t('bomThCode') }}</th>
                 </tr>
               </thead>
               <tbody id="bomQBody">
                 <tr v-if="bomList.length === 0"><td colspan="7" class="bom-q-empty">{{ t('bomEmpty') }}</td></tr>
                 <template v-for="(item, i) in displayRows" :key="item.kind === 'fold' ? 'fold-pack' : 'row-' + item.index">
                   <tr v-if="item.kind === 'fold'" class="bom-fold-row" role="button" tabindex="0" :aria-expanded="String(!foldPack)" @click="toggleFold" @keydown.enter.prevent="toggleFold" @keydown.space.prevent="toggleFold">
-                    <td class="bom-q-idx" style="text-align:center;">…</td>
-                    <td style="text-align:center;"><span class="bom-q-type-badge acc std">{{ t('bomFoldType', { n: item.count }) }}</span></td>
-                    <td class="bom-td-name" style="text-align:center;"><span class="bom-fold-name">{{ t('bomFoldRowTitle') }}</span><span class="bom-fold-hint">{{ t('bomFoldRowHint') }}</span></td>
+                    <td class="bom-q-idx is-center">…</td>
+                    <td class="is-center"><span class="bom-q-type-badge acc std">{{ t('bomFoldType', { n: item.count }) }}</span></td>
+                    <td class="bom-td-name"><span class="bom-fold-name">{{ t('bomFoldRowTitle') }}</span></td>
                     <td></td>
-                    <td class="bom-q-desc" style="text-align:center;">{{ foldPreview(item.names) }}</td>
+                    <td class="bom-q-desc"><span class="bom-fold-preview" :title="item.names.join(' · ')">{{ item.names.join(' · ') }}</span></td>
                     <td></td>
-                    <td style="text-align:center;"><span class="bom-q-code">—</span></td>
+                    <td class="bom-q-code"><span class="bom-fold-action">{{ t('bomFoldRowHint') }}<span class="bom-fold-caret" aria-hidden="true">▸</span></span></td>
                   </tr>
                   <tr v-else :class="rowClass(item.row)">
-                    <td class="bom-q-idx" style="text-align:center;">{{ i + 1 }}</td>
-                    <td style="text-align:center;"><span class="bom-q-type-badge" :class="rowTypeBadgeClass(item.row)">{{ item.row.accType || item.row.type }}</span></td>
-                    <td class="bom-td-name" style="text-align:center;">{{ item.row.n }}</td>
-                    <td class="bom-q-img" style="text-align:center;">
-                      <img v-if="rowImgSrc(item.row)" class="bom-model-img" :src="rowImgSrc(item.row)" width="44" height="44" :alt="item.row.n || ''" role="button" tabindex="0" @click="openLightbox(rowImgSrc(item.row))" @keydown.enter.prevent="openLightbox(rowImgSrc(item.row))" @keydown.space.prevent="openLightbox(rowImgSrc(item.row))">
+                    <td class="bom-q-idx is-center">{{ i + 1 }}</td>
+                    <td class="is-center"><span class="bom-q-type-badge" :class="rowTypeBadgeClass(item.row)">{{ item.row.accType || item.row.type }}</span></td>
+                    <td class="bom-td-name">{{ item.row.n }}</td>
+                    <td class="bom-q-img is-center">
+                      <img v-if="rowImgSrc(item.row)" class="bom-model-img" :src="rowImgSrc(item.row)" width="40" height="40" :alt="item.row.n || ''" role="button" tabindex="0" @click="openLightbox(rowImgSrc(item.row))" @keydown.enter.prevent="openLightbox(rowImgSrc(item.row))" @keydown.space.prevent="openLightbox(rowImgSrc(item.row))">
                     </td>
-                    <td class="bom-q-desc" style="text-align:center;">{{ rowDesc(item.row) }}</td>
-                    <td style="text-align:center;"><span class="bom-q-remark" v-if="item.row.remark">{{ item.row.remark }}</span></td>
-                    <td style="text-align:center;"><span class="bom-q-code">{{ item.row.c || '—' }}</span></td>
+                    <td class="bom-q-desc">{{ rowDesc(item.row) }}</td>
+                    <td><span class="bom-q-remark" v-if="item.row.remark">{{ item.row.remark }}</span></td>
+                    <td class="bom-q-code">{{ item.row.c || '—' }}</td>
                   </tr>
                 </template>
               </tbody>
@@ -392,12 +401,6 @@ const displayRows = computed(() => {
   })
   return rows
 })
-
-function foldPreview(names) {
-  if (!names || names.length === 0) return ''
-  const head = names.slice(0, 3).join(' / ')
-  return names.length > 3 ? t('bomFoldMore', { head, n: names.length - 3 }) : head
-}
 
 function toggleFold() {
   foldPack.value = !foldPack.value
