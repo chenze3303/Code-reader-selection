@@ -6494,9 +6494,10 @@ select:focus, input:focus {
 .robot-bubble {
   position: absolute;
   bottom: calc(100% + 12px);
-  right: 0;
+  /* 气泡跟随机器人定位，但右边缘始终留在视口内 12px，避免关闭按钮被裁到屏幕外 */
+  right: max(0px, calc(12px - max(-46px, (100vw - 1500px) / 2 - 62px)));
   left: auto;
-  width: 320px;
+  width: min(320px, calc(100vw - 24px));
   padding: 16px 36px 16px 16px;
   background: var(--bg-card);
   border: 1px solid var(--border-light);
