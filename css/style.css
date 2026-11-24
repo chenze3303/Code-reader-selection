@@ -6452,7 +6452,7 @@ select:focus, input:focus {
   z-index: 100;
   width: 65px;
   height: 81px;
-  transition: transform 0.6s cubic-bezier(0.34, 1.2, 0.64, 1);
+  transition: transform 0.6s cubic-bezier(0.34, 1.2, 0.64, 1), translate 0.6s cubic-bezier(0.34, 1.2, 0.64, 1);
   touch-action: none;
   user-select: none;
   -webkit-user-select: none;
@@ -6461,8 +6461,14 @@ select:focus, input:focus {
   transform: translateX(-42px) rotate(18deg);
 }
 .floating-robot-wrap.robot-side-right.robot-hidden {
-  /* After the greeting, slide the complete mascot out to the far right. */
-  transform: translateX(100%);
+  /* After the greeting, slide the complete mascot out to the far right.
+     Uses the individual `translate` property so the hover bounce can keep
+     using `transform` and look identical to the greeting phase. */
+  translate: 100% 0;
+}
+/* 老浏览器不支持独立 translate 属性时的兜底 */
+@supports not (translate: 100% 0) {
+  .floating-robot-wrap.robot-side-right.robot-hidden { transform: translateX(100%); }
 }
 .floating-robot-wrap.robot-hidden .robot-bubble {
   opacity: 0;
@@ -6483,16 +6489,6 @@ select:focus, input:focus {
 }
 .floating-robot-wrap:active {
   transform: scale(0.92);
-}
-/* 气泡消失后（.robot-hidden）仍保留悬停反馈：悬停时滑回原位再抬起 */
-.floating-robot-wrap.robot-hidden:hover {
-  transform: translateX(0) translateY(-8px) rotate(2deg);
-}
-.floating-robot-wrap.robot-side-left.robot-hidden:hover {
-  transform: translateX(0) translateY(-8px) rotate(-2deg);
-}
-.floating-robot-wrap.robot-hidden:active {
-  transform: translateX(0) scale(0.92);
 }
 /* 气泡 */
 .robot-bubble {
