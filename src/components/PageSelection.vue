@@ -150,7 +150,7 @@
 
         <div class="card" v-show="!stitchMode">
           <div class="card-header"><UiIcon name="trophy" /> <span>{{ topResultTitle }}</span></div>
-          <div id="top1Content" v-html="top1Html" aria-live="polite" @click="onTop1ContentClick"></div>
+          <div id="top1Content" :key="top1State.model?.model || top1State.type" v-html="top1Html" aria-live="polite" @click="onTop1ContentClick"></div>
           <button class="btn-outline" id="showModalBtn" :disabled="!modalEnabled" @click="openModal">{{ t('showModal') }}</button>
         </div>
 
@@ -162,6 +162,10 @@
         <div class="modal-header">
           <h2><UiIcon name="pin" /> {{ t('modalTitle') }}</h2>
           <button class="modal-close" @click="modalOpen = false">&times;</button>
+        </div>
+        <div class="be-model-search">
+          <input type="search" v-model="modelQuery" :aria-label="currentLang === 'en' ? 'Search models' : '搜索候选型号'" :placeholder="currentLang === 'en' ? 'Search models…' : '在符合条件的型号中搜索…'">
+          <span class="be-count" aria-live="polite">{{ matchCount }} / {{ cachedFilteredList.length }}</span>
         </div>
         <div class="series-filter-bar">
           <span class="filter-label"><UiIcon name="search" /> {{ t('filterLabel') }}</span>
@@ -541,6 +545,8 @@ const modalSeriesList = computed(() => {
   return seen
 })
 const modalSeriesSelected = ref([])
+const modelQuery = ref('')
+const matchCount = ref(0)
 const modalListHtml = ref('')
 
 function renderModalWithSeriesFilter() {
@@ -549,9 +555,11 @@ function renderModalWithSeriesFilter() {
     return
   }
   var selectedSeries = modalSeriesSelected.value
+  var query = modelQuery.value.trim().toLowerCase()
   var filteredBySeries = cachedFilteredList.value.filter(function (item) {
-    return selectedSeries.indexOf(item.model.series) !== -1
+    return selectedSeries.includes(item.model.series) && item.model.model.toLowerCase().includes(query)
   })
+  matchCount.value = filteredBySeries.length
   if (filteredBySeries.length === 0) {
     modalListHtml.value = '<div class="warning-badge">' + (window.uiIcon ? window.uiIcon('warn') : '') + ' ' + t('resultNoMatchShort') + '</div>'
     return
@@ -563,10 +571,12 @@ function renderModalWithSeriesFilter() {
     var ppmDisplay = item.ppm !== null ? item.ppm.toFixed(2) : '— (C-Mount)'
     var ppmLevelDisplay = item.ppmLevel ? ' (' + item.ppmLevel + ')' : ''
     var fovStatus = fovEst ? t('resultFovStatus', { w: fovEst.width, h: fovEst.height }) : window.uiIcon('wrench') + ' C-Mount'
+    var isCurrent = top1State.value.model?.model === m.model
     var isRecommended = item === cachedFilteredList.value[0]
-    html += '<div class="modal-model-entry ' + (isRecommended ? 'recommended' : '') + '" role="button" tabindex="0" data-model-name="' + esc(m.model) + '" aria-label="' + esc(t('selectModel', { model: m.model })) + '">' +
+    html += '<div class="modal-model-entry ' + (isRecommended ? 'recommended' : '') + '" role="button" aria-pressed="' + isCurrent + '" tabindex="0" data-model-name="' + esc(m.model) + '" aria-label="' + esc(t('selectModel', { model: m.model })) + '">' +
       '<div class="modal-entry-header">' +
         '<span class="modal-model-name">' + m.model + '</span>' +
+        (isCurrent ? '<span class="be-count">' + (currentLang.value === 'en' ? 'Current' : '当前') + '</span>' : '') +
         '<span class="modal-model-series">' + m.series + '</span>' +
       '</div>' +
       '<div class="modal-spec-grid">' +
@@ -611,11 +621,12 @@ function onModalModelListKeydown(e) {
   e.preventDefault()
   selectModalModel(entry.getAttribute('data-model-name'))
 }
-watch(modalSeriesSelected, function () {
+watch([modelQuery, modalSeriesSelected, currentLang], function () {
   if (modalOpen.value) renderModalWithSeriesFilter()
 }, { deep: true })
 
 function openModal() {
+  modelQuery.value = ''
   modalSeriesSelected.value = modalSeriesList.value.slice()
   renderModalWithSeriesFilter()
   modalOpen.value = true

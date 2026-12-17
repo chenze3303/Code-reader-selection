@@ -69,7 +69,7 @@
                 <div v-if="!currentModel" class="bom-acc-empty">{{ t('bomAccEmpty') }}</div>
                 <div v-else-if="accGroups.length === 0" class="bom-acc-empty" style="color:#0b5e42;"><UiIcon name="ok" /> {{ t('bomNoOptAcc', currentModel.standardAcc.length) }}</div>
                 <template v-else>
-                  <div v-for="g in accGroups" :key="g.cat" class="bom-cat-card" role="button" tabindex="0" @click="openAccModal(g.cat, g.items)" @keydown.enter.prevent="openAccModal(g.cat, g.items)" @keydown.space.prevent="openAccModal(g.cat, g.items)">
+                  <div v-for="g in accGroups" :key="g.cat" class="bom-cat-card" :class="{ hasSelection: g.checkedCount }" role="button" tabindex="0" @click="openAccModal(g.cat, g.items)" @keydown.enter.prevent="openAccModal(g.cat, g.items)" @keydown.space.prevent="openAccModal(g.cat, g.items)">
                     <div class="bom-cat-icon" v-html="g.icon"></div>
                     <div class="bom-cat-info">
                       <div class="bom-cat-name">{{ g.cat }}</div>
@@ -221,7 +221,7 @@
             </div>
             <div class="acc-modal-list">
               <div v-if="modalAccList.length === 0" class="acc-modal-no-result">{{ t('bomNoMatchAcc') }}</div>
-              <div v-for="a in modalAccList" :key="a._key" class="acc-modal-item" :class="{ checked: accCodes[a._key] }" role="button" tabindex="0" @click="toggleAccInModal(a)" @keydown.enter.prevent="toggleAccInModal(a)" @keydown.space.prevent="toggleAccInModal(a)">
+              <div v-for="a in modalAccList" :key="a._key" class="acc-modal-item" :aria-pressed="!!accCodes[a._key]" :class="{ checked: accCodes[a._key] }" role="button" tabindex="0" @click="toggleAccInModal(a)" @keydown.enter.prevent="toggleAccInModal(a)" @keydown.space.prevent="toggleAccInModal(a)">
                 <div class="acc-modal-check" v-html="accCodes[a._key] ? CHECK_ICON : ''"></div>
                 <div v-if="accImgSrc(a.name)" class="acc-modal-img"><img :src="accImgSrc(a.name)" width="56" height="56" alt="" loading="lazy" role="button" tabindex="0" @click.stop="openLightbox(accImgSrc(a.name))" @keydown.enter.stop.prevent="openLightbox(accImgSrc(a.name))" @keydown.space.stop.prevent="openLightbox(accImgSrc(a.name))"></div>
                 <div class="acc-modal-info">
@@ -233,6 +233,7 @@
             </div>
           </div>
           <div class="acc-modal-footer">
+            <span class="be-count" aria-live="polite">{{ currentLang === 'en' ? 'Selected in group' : '本类已选' }} {{ groupCount }} / {{ accItems.length }}</span>
             <span class="acc-modal-hint">{{ t('accHint') }}</span>
             <button class="acc-modal-done" @click="closeAccModal">{{ t('accDone') }}</button>
           </div>
@@ -257,7 +258,7 @@ import { buildBomCatalogIndex } from '../services/bomCatalogIndex'
 import UiIcon from './UiIcon.vue'
 const CHECK_ICON = (window.uiIcon ? window.uiIcon('check') : '✓')
 
-const { t } = useI18n()
+const { t, currentLang } = useI18n()
 const accImgs = useGlobalData('ACC_IMGS')
 const productImgs = useGlobalData('PRODUCT_IMGS')
 const mappingData = useGlobalData('MAPPING_DATA')
@@ -760,6 +761,7 @@ const accAvailTex = computed(() => {
   })
   return CABLE_TEXTURES.filter((tt) => seen.indexOf(tt) !== -1)
 })
+const groupCount = computed(() => accItems.value.filter(item => accCodes.value[item._key]).length)
 const modalAccList = computed(() => {
   const fl = accLenFilter.value
   const ft = accTexFilter.value

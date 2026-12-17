@@ -48,7 +48,7 @@
                   <td><div class="skeleton-cell skeleton-pulse w120"></div></td>
                 </tr>
                 <tr v-else-if="filtered.length === 0"><td colspan="6" class="sc-empty"><UiIcon name="frown" /> {{ t('scNoMatch') }}</td></tr>
-                <tr v-else v-for="(item, index) in filtered" :key="item.name" :class="rowClass(item)" @click="copyName(item.name)">
+                <tr v-else v-for="(item, index) in filtered" :key="item.name" :class="rowClass(item)" tabindex="0" @keydown.enter.prevent="copyName(item.name)" @click="copyName(item.name)">
                   <td class="sc-col-idx">{{ index + 1 }}</td>
                   <td class="sc-col-cat"><span class="sc-cat-tag" :class="catClass(item.category)">{{ item.category }}</span></td>
                   <td class="sc-code-name">{{ item.name }}</td>

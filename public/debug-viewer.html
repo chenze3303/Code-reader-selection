@@ -817,6 +817,17 @@
       .summary-grid { grid-template-columns: 1fr; }
     }
   </style>
+  <style>
+    .app-shell :is(.panel,.metric-card,.drop-zone) { border-radius:16px; box-shadow:0 4px 14px #0a16280d; }
+    .app-shell :is(.tool-button,.primary-button) { border-radius:999px; }
+    .app-shell :is(.tool-button,.primary-button,.drop-zone,.result-row):focus-visible { outline:2px solid #f76504; outline-offset:2px; }
+    .app-shell .result-row:hover td:first-child { box-shadow:inset 3px 0 #f76504; }
+    @media(prefers-reduced-motion:no-preference) {
+      .app-shell :is(.tool-button,.primary-button,.drop-zone,.metric-card) { transition:scale 120ms cubic-bezier(.16,1,.3,1), box-shadow 180ms ease-out; }
+      .app-shell :is(.tool-button,.primary-button):active { scale:.97; }
+      .app-shell :is(.drop-zone,.metric-card):hover { box-shadow:0 6px 18px #0a16281a; }
+    }
+  </style>
 </head>
 <body>
   <main class="app-shell">

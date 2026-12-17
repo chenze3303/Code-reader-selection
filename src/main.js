@@ -1,6 +1,7 @@
 import { createApp } from 'vue'
 import '../css/style.css'
 import App from './App.vue'
+import '../css/beui.css'
 import { legacyDataBridge } from './services/legacyDataBridge'
 
 const app = createApp(App)

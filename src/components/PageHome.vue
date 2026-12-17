@@ -66,9 +66,12 @@
           <span class="home-section-label">{{ t('homeFeatures') }}</span>
           <span class="home-section-sub">FEATURES</span>
           <span class="home-section-line"></span>
+          <div class="be-segments" role="group" :aria-label="t('homeFeatures')">
+            <button v-for="(label, i) in taskLabels" :key="i" :aria-pressed="task === i" @click="task = i">{{ label }}</button>
+          </div>
         </div>
         <div class="home-grid">
-          <button class="home-card" data-goto="page-selection">
+          <button v-show="!task || task === 1" class="home-card" data-goto="page-selection">
             <div class="home-card-top">
               <div class="home-card-icon"><UiIcon name="zap" /></div>
               <div class="home-card-title">{{ t('tab1') }}</div>
@@ -79,7 +82,7 @@
               <span class="home-card-link">{{ t('homeAct1') }} <span class="home-card-link-arrow">→</span></span>
             </div>
           </button>
-          <button class="home-card" data-goto="page-stitch">
+          <button v-show="!task || task === 1" class="home-card" data-goto="page-stitch">
             <div class="home-card-top">
               <div class="home-card-icon"><UiIcon name="link" /></div>
               <div class="home-card-title">{{ t('tabStitch') }}</div>
@@ -90,7 +93,7 @@
               <span class="home-card-link">{{ t('homeActStitch') }} <span class="home-card-link-arrow">→</span></span>
             </div>
           </button>
-          <button class="home-card" data-goto="page-competitor">
+          <button v-show="!task || task === 1" class="home-card" data-goto="page-competitor">
             <div class="home-card-top">
               <div class="home-card-icon"><UiIcon name="microscope" /></div>
               <div class="home-card-title">{{ t('tab2') }}</div>
@@ -101,7 +104,7 @@
               <span class="home-card-link">{{ t('homeAct2') }} <span class="home-card-link-arrow">→</span></span>
             </div>
           </button>
-          <button class="home-card" data-goto="page-bom">
+          <button v-show="!task || task === 2" class="home-card" data-goto="page-bom">
             <div class="home-card-top">
               <div class="home-card-icon"><UiIcon name="clipboard" /></div>
               <div class="home-card-title">{{ t('tab3') }}</div>
@@ -112,7 +115,7 @@
               <span class="home-card-link">{{ t('homeAct3') }} <span class="home-card-link-arrow">→</span></span>
             </div>
           </button>
-          <button class="home-card" data-goto="page-mapping">
+          <button v-show="!task || task === 2" class="home-card" data-goto="page-mapping">
             <div class="home-card-top">
               <div class="home-card-icon"><UiIcon name="refresh" /></div>
               <div class="home-card-title">{{ t('tab4') }}</div>
@@ -123,7 +126,7 @@
               <span class="home-card-link">{{ t('homeAct4') }} <span class="home-card-link-arrow">→</span></span>
             </div>
           </button>
-          <button class="home-card" data-goto="page-statuscode">
+          <button v-show="!task || task === 3" class="home-card" data-goto="page-statuscode">
             <div class="home-card-top">
               <div class="home-card-icon"><UiIcon name="search" /></div>
               <div class="home-card-title">{{ t('tab5') }}</div>
@@ -134,7 +137,7 @@
               <span class="home-card-link">{{ t('homeAct5') }} <span class="home-card-link-arrow">→</span></span>
             </div>
           </button>
-          <button class="home-card" data-goto="page-pda">
+          <button v-show="!task || task === 1" class="home-card" data-goto="page-pda">
             <div class="home-card-top">
               <div class="home-card-icon"><UiIcon name="phone" /></div>
               <div class="home-card-title">{{ t('tabPDA') }}</div>
@@ -145,7 +148,7 @@
               <span class="home-card-link">{{ t('homeActPDA') }} <span class="home-card-link-arrow">→</span></span>
             </div>
           </button>
-          <button class="home-card" data-goto="page-solutions">
+          <button v-show="!task || task === 3" class="home-card" data-goto="page-solutions">
             <div class="home-card-top">
               <div class="home-card-icon"><UiIcon name="package" /></div>
               <div class="home-card-title">{{ t('tab6') }}</div>
@@ -172,6 +175,11 @@
 </template>
 
 <script setup>
+import { computed, ref } from 'vue'
+const task = ref(0)
+const taskLabels = computed(() => currentLang.value === 'en'
+  ? ['All', 'Selection', 'Products', 'Support']
+  : ['全部', '方案选型', '产品配单', '技术支持'])
 import { useI18n } from '../composables/useI18n'
 import UiIcon from './UiIcon.vue'
 const { currentLang, t } = useI18n()

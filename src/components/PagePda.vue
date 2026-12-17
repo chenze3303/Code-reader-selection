@@ -4,7 +4,7 @@
       <div class="pda-page">
 
         <div class="pda-filter-bar" id="pdaFilterBar">
-          <div class="pda-filter-item" v-for="f in filterDefs" :key="f.key">
+          <div class="pda-filter-item" :class="{ hasFilter: filters[f.key] }" v-for="f in filterDefs" :key="f.key">
             <label class="acc-filter-label">{{ t(f.label) }}</label>
             <select class="pda-filter-select" :value="filters[f.key]" @change="onFilterChange(f.key, $event.target.value)">
               <option value="">{{ t('pdaAll') }}</option>
@@ -20,7 +20,10 @@
 
         <div class="pda-table-wrap">
           <div class="pda-table-toolbar">
-            <span class="pda-table-count">{{ t('pdaCount', filteredModels.length) }}</span>
+            <span class="pda-table-count" aria-live="polite">{{ t('pdaCount', filteredModels.length) }}</span>
+            <button v-if="filterCount" class="be-reset" @click="resetFilters">
+              {{ currentLang === 'en' ? 'Clear filters' : '重置筛选' }} · {{ filterCount }}
+            </button>
           </div>
           <div class="pda-table-scroll" id="pdaTableScroll" ref="tableScrollRef">
             <table class="pda-table" id="pdaTable">
@@ -154,6 +157,11 @@ const filteredModels = computed(() => {
     return true
   })
 })
+
+const filterCount = computed(() => Object.values(filters).filter(Boolean).length)
+function resetFilters() {
+  for (const key of Object.keys(filters)) filters[key] = ''
+}
 
 function onFilterChange(key, value) {
   filters[key] = value
