@@ -8,8 +8,8 @@ const catalog = JSON.parse(fs.readFileSync(new URL('../public/data/runtime/id-se
 assert.equal(validateIdSeriesCatalog(catalog), catalog)
 assert.equal(catalog.schemaVersion, 1)
 assert.equal(catalog.totals.series, 13)
-assert.equal(catalog.totals.models, 686)
-assert.equal(catalog.totals.accessories, 434)
+assert.equal(catalog.totals.models, 722)
+assert.equal(catalog.totals.accessories, 479)
 assert.deepEqual(catalog.series.map((group) => group.name), [
   'ID800系列', 'ID2013EM系列', 'ID2000M系列', 'ID2000XM系列', 'ID3000PM系列',
   'ID3000XM系列', 'ID5000M系列', 'ID5000XM系列', '行业型号', '物流读码器',
@@ -25,7 +25,11 @@ assert.ok(id800.rows.some((row) => row.kind === 'accessory' && row.code === '310
 
 const allRows = catalog.series.flatMap((group) => group.rows)
 assert.ok(allRows.every((row) => row.name && row.code))
-assert.equal(allRows.filter((row) => row.kind === 'model').length, 686)
+const hosts = allRows.filter((row) => row.kind === 'model')
+assert.equal(hosts.length, catalog.totals.models)
+const bom = JSON.parse(fs.readFileSync(new URL('../public/data/bom-catalog.json', import.meta.url), 'utf8'))
+const keys = bom.models.map(m => [m.productCategory, m.productSeries, m.productModel, m.materialCode])
+assert.deepEqual(hosts.map(r => [r.category, r.series, r.name, r.code]).sort(), keys.sort())
 assert.deepEqual(normalizeIdSeriesCatalog(catalog).series[0].rows[0], id800.rows[0])
 
 console.log('✓ ID series data tests passed')

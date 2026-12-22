@@ -4,12 +4,12 @@
     "url": "https://cai0707-kiki.github.io/ID-BOM/",
     "cameraDataUrl": "https://cai0707-kiki.github.io/ID-BOM/scripts/id_camera_data.js",
     "accessoryDataUrl": "https://cai0707-kiki.github.io/ID-BOM/scripts/id_accessory_data.js",
-    "generatedAt": "2026-11-19T02:58:37.665Z"
+    "generatedAt": "2026-12-22T05:19:51.685Z"
   },
   "totals": {
     "series": 13,
-    "models": 686,
-    "accessories": 434
+    "models": 722,
+    "accessories": 479
   },
   "series": [
     {
@@ -23,7 +23,7 @@
           "series": "ID803系列U口",
           "name": "MV-ID803M-03S-WBN-SR-U(国内标配)",
           "code": "313201715",
-          "description": "0.3MP，3.1m镜头，1颗暖白LED，标准距离120mm，USB型号",
+          "description": "0.3MP，3.1mm镜头，1颗暖白LED，标准距离120mm，USB型号",
           "remark": "支持U口/串口线缆互换，经销型号不配线缆"
         },
         {
@@ -33,7 +33,7 @@
           "series": "ID803系列U口",
           "name": "MV-ID803M-03S-WBN-SR-U(国内中性)",
           "code": "313201712",
-          "description": "0.3MP，3.1m镜头，1颗暖白LED，标准距离120mm，USB型号",
+          "description": "0.3MP，3.1mm镜头，1颗暖白LED，标准距离120mm，USB型号",
           "remark": "支持U口/串口线缆互换，经销型号不配线缆"
         },
         {
@@ -43,7 +43,7 @@
           "series": "ID803系列U口",
           "name": "MV-ID803M-03S-WBP-SR-U(国内标配)",
           "code": "313202189",
-          "description": "0.3MP，3.1m镜头，1颗暖白LED，标准距离120mm，偏振前罩，USB型号",
+          "description": "0.3MP，3.1mm镜头，1颗暖白LED，标准距离120mm，偏振前罩，USB型号",
           "remark": "支持U口/串口线缆互换，经销型号不配线缆"
         },
         {
@@ -53,7 +53,7 @@
           "series": "ID803系列U口",
           "name": "MV-ID803M-03S-WBP-SR-U(国内中性)",
           "code": "313202191",
-          "description": "0.3MP，3.1m镜头，1颗暖白LED，标准距离120mm，偏振前罩，USB型号",
+          "description": "0.3MP，3.1mm镜头，1颗暖白LED，标准距离120mm，偏振前罩，USB型号",
           "remark": "支持U口/串口线缆互换，经销型号不配线缆"
         },
         {
@@ -63,7 +63,7 @@
           "series": "ID803系列串口",
           "name": "MV-ID803M-03S-WBN-SR-R(国内标配)",
           "code": "313201714",
-          "description": "0.3MP，3.1m镜头，1颗暖白LED，标准距离120mm，串口型号",
+          "description": "0.3MP，3.1mm镜头，1颗暖白LED，标准距离120mm，串口型号",
           "remark": "支持U口/串口线缆互换，经销型号不配线缆"
         },
         {
@@ -73,7 +73,7 @@
           "series": "ID803系列串口",
           "name": "MV-ID803M-03S-WBN-SR-R(国内中性)",
           "code": "313201713",
-          "description": "0.3MP，3.1m镜头，1颗暖白LED，标准距离120mm，串口型号",
+          "description": "0.3MP，3.1mm镜头，1颗暖白LED，标准距离120mm，串口型号",
           "remark": "支持U口/串口线缆互换，经销型号不配线缆"
         },
         {
@@ -83,7 +83,7 @@
           "series": "ID803系列串口",
           "name": "MV-ID803M-03S-WBP-SR-R(国内标配)",
           "code": "313202193",
-          "description": "0.3MP，3.1m镜头，1颗暖白LED，标准距离120mm，偏振前罩，串口型号",
+          "description": "0.3MP，3.1mm镜头，1颗暖白LED，标准距离120mm，偏振前罩，串口型号",
           "remark": "支持U口/串口线缆互换，经销型号不配线缆"
         },
         {
@@ -93,7 +93,7 @@
           "series": "ID803系列串口",
           "name": "MV-ID803M-03S-WBP-SR-R(国内中性)",
           "code": "313202192",
-          "description": "0.3MP，3.1m镜头，1颗暖白LED，标准距离120mm，偏振前罩，串口型号",
+          "description": "0.3MP，3.1mm镜头，1颗暖白LED，标准距离120mm，偏振前罩，串口型号",
           "remark": "支持U口/串口线缆互换，经销型号不配线缆"
         },
         {
@@ -103,7 +103,7 @@
           "series": "ID803系列网口",
           "name": "MV-ID803M-03S-WBN-SR(国内标配)",
           "code": "313202187",
-          "description": "0.3MP，3.1m镜头，1颗暖白LED，标准距离120mm，网口型号",
+          "description": "0.3MP，3.1mm镜头，1颗暖白LED，标准距离120mm，网口型号",
           "remark": "标配网口母头，自行搭配网线使用"
         },
         {
@@ -113,7 +113,7 @@
           "series": "ID803系列网口",
           "name": "MV-ID803M-03S-WBN-SR(国内中性)",
           "code": "313202188",
-          "description": "0.3MP，3.1m镜头，1颗暖白LED，标准距离120mm，网口型号",
+          "description": "0.3MP，3.1mm镜头，1颗暖白LED，标准距离120mm，网口型号",
           "remark": "标配网口母头，自行搭配网线使用"
         },
         {
@@ -123,7 +123,7 @@
           "series": "ID803系列网口",
           "name": "MV-ID803M-03S-WBP-SR(国内标配)",
           "code": "313202286",
-          "description": "0.3MP，3.1m镜头，1颗暖白LED，标准距离120mm，偏振前罩，网口型号",
+          "description": "0.3MP，3.1mm镜头，1颗暖白LED，标准距离120mm，偏振前罩，网口型号",
           "remark": "标配网口母头，自行搭配网线使用"
         },
         {
@@ -133,7 +133,7 @@
           "series": "ID803系列网口",
           "name": "MV-ID803M-03S-WBP-SR(国内中性)",
           "code": "313202287",
-          "description": "0.3MP，3.1m镜头，1颗暖白LED，标准距离120mm，偏振前罩，网口型号",
+          "description": "0.3MP，3.1mm镜头，1颗暖白LED，标准距离120mm，偏振前罩，网口型号",
           "remark": "标配网口母头，自行搭配网线使用"
         },
         {
@@ -143,7 +143,7 @@
           "series": "ID813系列U口",
           "name": "MV-ID813M-05S-WBN-SR-U(国内标配)",
           "code": "313201493",
-          "description": "1.3MP，4.9m镜头，1颗暖白LED，标准距离120mm，USB型号",
+          "description": "1.3MP，4.9mm镜头，1颗暖白LED，标准距离120mm，USB型号",
           "remark": "支持U口/串口线缆互换，经销型号不配线缆"
         },
         {
@@ -153,7 +153,7 @@
           "series": "ID813系列U口",
           "name": "MV-ID813M-05S-WBN-SR-U(国内中性)",
           "code": "313201518",
-          "description": "1.3MP，4.9m镜头，1颗暖白LED，标准距离120mm，USB型号",
+          "description": "1.3MP，4.9mm镜头，1颗暖白LED，标准距离120mm，USB型号",
           "remark": "支持U口/串口线缆互换，经销型号不配线缆"
         },
         {
@@ -163,7 +163,7 @@
           "series": "ID813系列U口",
           "name": "MV-ID813M-05S-WBP-SR-U(国内标配)",
           "code": "313202198",
-          "description": "1.3MP，4.9m镜头，1颗暖白LED，标准距离120mm，偏振前罩，USB型号",
+          "description": "1.3MP，4.9mm镜头，1颗暖白LED，标准距离120mm，偏振前罩，USB型号",
           "remark": "支持U口/串口线缆互换，经销型号不配线缆"
         },
         {
@@ -173,7 +173,7 @@
           "series": "ID813系列U口",
           "name": "MV-ID813M-05S-WBP-SR-U(国内中性)",
           "code": "313202200",
-          "description": "1.3MP，4.9m镜头，1颗暖白LED，标准距离120mm，偏振前罩，USB型号",
+          "description": "1.3MP，4.9mm镜头，1颗暖白LED，标准距离120mm，偏振前罩，USB型号",
           "remark": "支持U口/串口线缆互换，经销型号不配线缆"
         },
         {
@@ -183,7 +183,7 @@
           "series": "ID813系列U口",
           "name": "MV-ID813M-05S-WBN-NR-U(国内标配)",
           "code": "313201494",
-          "description": "1.3MP，4.9m镜头，1颗暖白LED，近焦距离70mm，USB型号",
+          "description": "1.3MP，4.9mm镜头，1颗暖白LED，近焦距离70mm，USB型号",
           "remark": "支持U口/串口线缆互换，经销型号不配线缆"
         },
         {
@@ -193,7 +193,7 @@
           "series": "ID813系列U口",
           "name": "MV-ID813M-05S-WBN-NR-U(国内中性)",
           "code": "313201519",
-          "description": "1.3MP，4.9m镜头，1颗暖白LED，近焦距离70mm，USB型号",
+          "description": "1.3MP，4.9mm镜头，1颗暖白LED，近焦距离70mm，USB型号",
           "remark": "支持U口/串口线缆互换，经销型号不配线缆"
         },
         {
@@ -203,7 +203,7 @@
           "series": "ID813系列U口",
           "name": "MV-ID813M-05S-WBP-NR-U(国内标配)",
           "code": "313202197",
-          "description": "1.3MP，4.9m镜头，1颗暖白LED，近焦距离70mm，偏振前罩，USB型号",
+          "description": "1.3MP，4.9mm镜头，1颗暖白LED，近焦距离70mm，偏振前罩，USB型号",
           "remark": "支持U口/串口线缆互换，经销型号不配线缆"
         },
         {
@@ -213,7 +213,7 @@
           "series": "ID813系列U口",
           "name": "MV-ID813M-05S-WBP-NR-U(国内中性)",
           "code": "313202196",
-          "description": "1.3MP，4.9m镜头，1颗暖白LED，近焦距离70mm，偏振前罩，USB型号",
+          "description": "1.3MP，4.9mm镜头，1颗暖白LED，近焦距离70mm，偏振前罩，USB型号",
           "remark": "支持U口/串口线缆互换，经销型号不配线缆"
         },
         {
@@ -223,7 +223,7 @@
           "series": "ID813系列串口",
           "name": "MV-ID813M-05S-WBN-SR-R(国内标配)",
           "code": "313201495",
-          "description": "1.3MP，4.9m镜头，1颗暖白LED，标准距离120mm，串口型号",
+          "description": "1.3MP，4.9mm镜头，1颗暖白LED，标准距离120mm，串口型号",
           "remark": "支持U口/串口线缆互换，经销型号不配线缆"
         },
         {
@@ -233,7 +233,7 @@
           "series": "ID813系列串口",
           "name": "MV-ID813M-05S-WBN-SR-R(国内中性)",
           "code": "313201520",
-          "description": "1.3MP，4.9m镜头，1颗暖白LED，标准距离120mm，串口型号",
+          "description": "1.3MP，4.9mm镜头，1颗暖白LED，标准距离120mm，串口型号",
           "remark": "支持U口/串口线缆互换，经销型号不配线缆"
         },
         {
@@ -243,7 +243,7 @@
           "series": "ID813系列串口",
           "name": "MV-ID813M-05S-WBP-SR-R(国内标配)",
           "code": "313202204",
-          "description": "1.3MP，4.9m镜头，1颗暖白LED，标准距离120mm，偏振前罩，串口型号",
+          "description": "1.3MP，4.9mm镜头，1颗暖白LED，标准距离120mm，偏振前罩，串口型号",
           "remark": "支持U口/串口线缆互换，经销型号不配线缆"
         },
         {
@@ -253,7 +253,7 @@
           "series": "ID813系列串口",
           "name": "MV-ID813M-05S-WBP-SR-R(国内中性)",
           "code": "313202205",
-          "description": "1.3MP，4.9m镜头，1颗暖白LED，标准距离120mm，偏振前罩，串口型号",
+          "description": "1.3MP，4.9mm镜头，1颗暖白LED，标准距离120mm，偏振前罩，串口型号",
           "remark": "支持U口/串口线缆互换，经销型号不配线缆"
         },
         {
@@ -263,7 +263,7 @@
           "series": "ID813系列串口",
           "name": "MV-ID813M-05S-WBN-NR-R(国内标配)",
           "code": "313201496",
-          "description": "1.3MP，4.9m镜头，1颗暖白LED，近焦距离70mm，串口型号",
+          "description": "1.3MP，4.9mm镜头，1颗暖白LED，近焦距离70mm，串口型号",
           "remark": "支持U口/串口线缆互换，经销型号不配线缆"
         },
         {
@@ -273,7 +273,7 @@
           "series": "ID813系列串口",
           "name": "MV-ID813M-05S-WBN-NR-R(国内中性)",
           "code": "313201521",
-          "description": "1.3MP，4.9m镜头，1颗暖白LED，近焦距离70mm，串口型号",
+          "description": "1.3MP，4.9mm镜头，1颗暖白LED，近焦距离70mm，串口型号",
           "remark": "支持U口/串口线缆互换，经销型号不配线缆"
         },
         {
@@ -283,7 +283,7 @@
           "series": "ID813系列串口",
           "name": "MV-ID813M-05S-WBP-NR-R(国内标配)",
           "code": "313202203",
-          "description": "1.3MP，4.9m镜头，1颗暖白LED，近焦距离70mm，偏振前罩，串口型号",
+          "description": "1.3MP，4.9mm镜头，1颗暖白LED，近焦距离70mm，偏振前罩，串口型号",
           "remark": "支持U口/串口线缆互换，经销型号不配线缆"
         },
         {
@@ -293,7 +293,7 @@
           "series": "ID813系列串口",
           "name": "MV-ID813M-05S-WBP-NR-R(国内中性)",
           "code": "313202201",
-          "description": "1.3MP，4.9m镜头，1颗暖白LED，近焦距离70mm，偏振前罩，串口型号",
+          "description": "1.3MP，4.9mm镜头，1颗暖白LED，近焦距离70mm，偏振前罩，串口型号",
           "remark": "支持U口/串口线缆互换，经销型号不配线缆"
         },
         {
@@ -303,7 +303,7 @@
           "series": "ID813系列网口",
           "name": "MV-ID813M-05S-WBN-SR(国内标配)",
           "code": "313202251",
-          "description": "1.3MP，4.9m镜头，1颗暖白LED，标准距离120mm，网口型号",
+          "description": "1.3MP，4.9mm镜头，1颗暖白LED，标准距离120mm，网口型号",
           "remark": "标配网口母头，自行搭配网线使用"
         },
         {
@@ -313,7 +313,7 @@
           "series": "ID813系列网口",
           "name": "MV-ID813M-05S-WBN-SR(国内中性)",
           "code": "313202252",
-          "description": "1.3MP，4.9m镜头，1颗暖白LED，标准距离120mm，网口型号",
+          "description": "1.3MP，4.9mm镜头，1颗暖白LED，标准距离120mm，网口型号",
           "remark": "标配网口母头，自行搭配网线使用"
         },
         {
@@ -323,7 +323,7 @@
           "series": "ID813系列网口",
           "name": "MV-ID813M-05S-WBP-SR(国内标配)",
           "code": "313202259",
-          "description": "1.3MP，4.9m镜头，1颗暖白LED，标准距离120mm，偏振前罩，网口型号",
+          "description": "1.3MP，4.9mm镜头，1颗暖白LED，标准距离120mm，偏振前罩，网口型号",
           "remark": "标配网口母头，自行搭配网线使用"
         },
         {
@@ -333,7 +333,7 @@
           "series": "ID813系列网口",
           "name": "MV-ID813M-05S-WBP-SR(国内中性)",
           "code": "313202260",
-          "description": "1.3MP，4.9m镜头，1颗暖白LED，标准距离120mm，偏振前罩，网口型号",
+          "description": "1.3MP，4.9mm镜头，1颗暖白LED，标准距离120mm，偏振前罩，网口型号",
           "remark": "标配网口母头，自行搭配网线使用"
         },
         {
@@ -343,7 +343,7 @@
           "series": "ID813系列网口",
           "name": "MV-ID813M-05S-WBN-NR(国内标配)",
           "code": "313202253",
-          "description": "1.3MP，4.9m镜头，1颗暖白LED，近焦距离70mm，网口型号",
+          "description": "1.3MP，4.9mm镜头，1颗暖白LED，近焦距离70mm，网口型号",
           "remark": "标配网口母头，自行搭配网线使用"
         },
         {
@@ -353,7 +353,7 @@
           "series": "ID813系列网口",
           "name": "MV-ID813M-05S-WBN-NR(国内中性)",
           "code": "313202254",
-          "description": "1.3MP，4.9m镜头，1颗暖白LED，近焦距离70mm，网口型号",
+          "description": "1.3MP，4.9mm镜头，1颗暖白LED，近焦距离70mm，网口型号",
           "remark": "标配网口母头，自行搭配网线使用"
         },
         {
@@ -363,7 +363,7 @@
           "series": "ID813系列网口",
           "name": "MV-ID813M-05S-WBP-NR(国内标配)",
           "code": "313202261",
-          "description": "1.3MP，4.9m镜头，1颗暖白LED，近焦距离70mm，偏振前罩，网口型号",
+          "description": "1.3MP，4.9mm镜头，1颗暖白LED，近焦距离70mm，偏振前罩，网口型号",
           "remark": "标配网口母头，自行搭配网线使用"
         },
         {
@@ -373,7 +373,7 @@
           "series": "ID813系列网口",
           "name": "MV-ID813M-05S-WBP-NR(国内中性)",
           "code": "313202262",
-          "description": "1.3MP，4.9m镜头，1颗暖白LED，近焦距离70mm，偏振前罩，网口型号",
+          "description": "1.3MP，4.9mm镜头，1颗暖白LED，近焦距离70mm，偏振前罩，网口型号",
           "remark": "标配网口母头，自行搭配网线使用"
         },
         {
@@ -720,7 +720,7 @@
     },
     {
       "name": "ID2013EM系列",
-      "count": 144,
+      "count": 146,
       "rows": [
         {
           "kind": "model",
@@ -880,6 +880,26 @@
           "name": "MV-ID2013EMI-03N-RBP(国内中性)V2.0",
           "code": "313202500",
           "description": "1.3MP，3mm镜头，4颗红色LED，近焦距离70mm，偏振前罩，网口型号",
+          "remark": ""
+        },
+        {
+          "kind": "model",
+          "type": "主机",
+          "category": "ID2013EM系列",
+          "series": "ID2013EMI V2.0 网口",
+          "name": "MV-ID2013EMI-03N-RBP-S(国内标配)",
+          "code": "313202881",
+          "description": "1.3MP，3mm镜头，4颗红色LED，近焦距离70mm，偏振前罩，侧出网口型号",
+          "remark": ""
+        },
+        {
+          "kind": "model",
+          "type": "主机",
+          "category": "ID2013EM系列",
+          "series": "ID2013EMI V2.0 网口",
+          "name": "MV-ID2013EMI-03N-RBP-S(国内中性)",
+          "code": "313202882",
+          "description": "1.3MP，3mm镜头，4颗红色LED，近焦距离70mm，偏振前罩，侧出网口型号",
           "remark": ""
         },
         {
@@ -1169,7 +1189,7 @@
           "series": "ID2013EMI V2.0 U口",
           "name": "MV-ID2013EMI-05-RBN-SU(国内标配)V2.0",
           "code": "313202283",
-          "description": "1.3MP，4.63mm镜头，4颗红色LED，标准距离120mm，侧出线U口型号",
+          "description": "1.3MP，4.63mm镜头，4颗红色LED，标准距离120mm，侧出U口型号",
           "remark": ""
         },
         {
@@ -1179,7 +1199,7 @@
           "series": "ID2013EMI V2.0 U口",
           "name": "MV-ID2013EMI-05-RBN-SU(国内中性)V2.0",
           "code": "313202435",
-          "description": "1.3MP，4.63mm镜头，4颗红色LED，标准距离120mm，侧出线U口型号",
+          "description": "1.3MP，4.63mm镜头，4颗红色LED，标准距离120mm，侧出U口型号",
           "remark": ""
         },
         {
@@ -1189,7 +1209,7 @@
           "series": "ID2013EMI V2.0 U口",
           "name": "MV-ID2013EMI-05-RBP-SU(国内标配)V2.0",
           "code": "313202437",
-          "description": "1.3MP，4.63mm镜头，4颗红色LED，标准距离120mm，偏振前罩，侧出线U口型号",
+          "description": "1.3MP，4.63mm镜头，4颗红色LED，标准距离120mm，偏振前罩，侧出U口型号",
           "remark": ""
         },
         {
@@ -1199,7 +1219,7 @@
           "series": "ID2013EMI V2.0 U口",
           "name": "MV-ID2013EMI-05-RBP-SU(国内中性)V2.0",
           "code": "313202436",
-          "description": "1.3MP，4.63mm镜头，4颗红色LED，标准距离120mm，偏振前罩，侧出线U口型号",
+          "description": "1.3MP，4.63mm镜头，4颗红色LED，标准距离120mm，偏振前罩，侧出U口型号",
           "remark": ""
         },
         {
@@ -1209,7 +1229,7 @@
           "series": "ID2013EMI V2.0 U口",
           "name": "MV-ID2013EMI-05N-RBN-SU(国内标配)V2.0",
           "code": "313202488",
-          "description": "1.3MP，4.63mm镜头，4颗红色LED，近焦距离70mm，侧出线U口型号",
+          "description": "1.3MP，4.63mm镜头，4颗红色LED，近焦距离70mm，侧出U口型号",
           "remark": "ID2013EMI V2.0出货配置为偏振罩，订单中备注：删除：190615470, 添加：102206063；增加偏振检测"
         },
         {
@@ -1219,7 +1239,7 @@
           "series": "ID2013EMI V2.0 U口",
           "name": "MV-ID2013EMI-05N-RBN-SU(国内中性)V2.0",
           "code": "313202486",
-          "description": "1.3MP，4.63mm镜头，4颗红色LED，近焦距离70mm，侧出线U口型号",
+          "description": "1.3MP，4.63mm镜头，4颗红色LED，近焦距离70mm，侧出U口型号",
           "remark": "ID2013EMI V2.0出货配置为偏振罩，订单中备注：删除：190615470, 添加：102206063；增加偏振检测"
         },
         {
@@ -1229,7 +1249,7 @@
           "series": "ID2013EMI V2.0 U口",
           "name": "MV-ID2013EMI-05H-RBN-SU(国内标配)V2.0",
           "code": "313202473",
-          "description": "1.3MP，4.63mm镜头，4颗红色LED，高密距离40mm，侧出线U口型号",
+          "description": "1.3MP，4.63mm镜头，4颗红色LED，高密距离40mm，侧出U口型号",
           "remark": "ID2013EMI V2.0出货配置为偏振罩，订单中备注：删除：190615470, 添加：102206063；增加偏振检测"
         },
         {
@@ -1239,7 +1259,7 @@
           "series": "ID2013EMI V2.0 U口",
           "name": "MV-ID2013EMI-05H-RBN-SU(国内中性)V2.0",
           "code": "313202471",
-          "description": "1.3MP，4.63mm镜头，4颗红色LED，高密距离40mm，侧出线U口型号",
+          "description": "1.3MP，4.63mm镜头，4颗红色LED，高密距离40mm，侧出U口型号",
           "remark": "ID2013EMI V2.0出货配置为偏振罩，订单中备注：删除：190615470, 添加：102206063；增加偏振检测"
         },
         {
@@ -2109,7 +2129,7 @@
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
-          "description": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM系列",
+          "description": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
           "remark": ""
         },
         {
@@ -2166,7 +2186,7 @@
     },
     {
       "name": "ID2000M系列",
-      "count": 98,
+      "count": 100,
       "rows": [
         {
           "kind": "model",
@@ -2175,7 +2195,7 @@
           "series": "ID2004M基础款网口",
           "name": "MV-ID2004M-06S-RBN(国内标配)V4.0",
           "code": "313202597",
-          "description": "0.4MP，6.7mm镜头，4颗红色LED，工作距离40~120mm，基础款网口",
+          "description": "0.4MP，6.7mm镜头，4颗红色LED，工作距离40~120mm，全透前罩，基础款网口",
           "remark": ""
         },
         {
@@ -2185,7 +2205,7 @@
           "series": "ID2004M基础款网口",
           "name": "MV-ID2004M-06S-RBN(国内中性)V4.0",
           "code": "313202600",
-          "description": "0.4MP，6.7mm镜头，4颗红色LED，工作距离40~120mm，基础款网口",
+          "description": "0.4MP，6.7mm镜头，4颗红色LED，工作距离40~120mm，全透前罩，基础款网口",
           "remark": ""
         },
         {
@@ -2195,7 +2215,7 @@
           "series": "ID2004M基础款网口",
           "name": "MV-ID2004M-06S-WBN(国内标配)V4.0",
           "code": "313202599",
-          "description": "0.4MP，6.7mm镜头，4颗白色LED，工作距离40~120mm，基础款网口",
+          "description": "0.4MP，6.7mm镜头，4颗白色LED，工作距离40~120mm，全透前罩，基础款网口",
           "remark": ""
         },
         {
@@ -2205,7 +2225,7 @@
           "series": "ID2004M基础款网口",
           "name": "MV-ID2004M-06S-WBN(国内中性)V4.0",
           "code": "313202602",
-          "description": "0.4MP，6.7mm镜头，4颗白色LED，工作距离40~120mm，基础款网口",
+          "description": "0.4MP，6.7mm镜头，4颗白色LED，工作距离40~120mm，全透前罩，基础款网口",
           "remark": ""
         },
         {
@@ -2215,7 +2235,7 @@
           "series": "ID2004M基础款网口",
           "name": "MV-ID2004M-06S-BBN(国内标配)V4.0",
           "code": "313202598",
-          "description": "0.4MP，6.7mm镜头，4颗蓝色LED，工作距离40~120mm，基础款网口",
+          "description": "0.4MP，6.7mm镜头，4颗蓝色LED，工作距离40~120mm，全透前罩，基础款网口",
           "remark": ""
         },
         {
@@ -2225,7 +2245,7 @@
           "series": "ID2004M基础款网口",
           "name": "MV-ID2004M-06S-BBN(国内中性)V4.0",
           "code": "313202601",
-          "description": "0.4MP，6.7mm镜头，4颗蓝色LED，工作距离40~120mm，基础款网口",
+          "description": "0.4MP，6.7mm镜头，4颗蓝色LED，工作距离40~120mm，全透前罩，基础款网口",
           "remark": ""
         },
         {
@@ -2235,7 +2255,7 @@
           "series": "ID2004M调焦款网口",
           "name": "MV-ID2004M-16T-RBN(国内标配)V4.0",
           "code": "313202603",
-          "description": "0.4MP，16mm镜头，4颗红色LED，工作距离100~400mm，固态调焦",
+          "description": "0.4MP，16mm镜头，4颗红色LED，工作距离100~400mm，全透前罩，固态调焦",
           "remark": "可配置全偏镜头罩下单"
         },
         {
@@ -2245,7 +2265,7 @@
           "series": "ID2004M调焦款网口",
           "name": "MV-ID2004M-16T-RBN(国内中性)V4.0",
           "code": "313202604",
-          "description": "0.4MP，16mm镜头，4颗红色LED，工作距离100~400mm，固态调焦",
+          "description": "0.4MP，16mm镜头，4颗红色LED，工作距离100~400mm，全透前罩，固态调焦",
           "remark": "可配置全偏镜头罩下单"
         },
         {
@@ -2255,7 +2275,7 @@
           "series": "ID2004M基础款U口",
           "name": "MV-ID2004M-06S-RBN-U(国内标配)V2.0",
           "code": "313201686",
-          "description": "0.4MP，6.7mm镜头，4颗红色LED，工作距离40~120mm，基础款U口",
+          "description": "0.4MP，6.7mm镜头，4颗红色LED，工作距离40~120mm，全透前罩，基础款U口",
           "remark": ""
         },
         {
@@ -2265,7 +2285,7 @@
           "series": "ID2004M基础款U口",
           "name": "MV-ID2004M-06S-RBN-U(国内中性)V2.0",
           "code": "313201687",
-          "description": "0.4MP，6.7mm镜头，4颗红色LED，工作距离40~120mm，基础款U口",
+          "description": "0.4MP，6.7mm镜头，4颗红色LED，工作距离40~120mm，全透前罩，基础款U口",
           "remark": ""
         },
         {
@@ -2275,7 +2295,7 @@
           "series": "ID2004M基础款U口",
           "name": "MV-ID2004M-06S-WBN-U(国内标配)V2.0",
           "code": "313202288",
-          "description": "0.4MP，6.7mm镜头，4颗白色LED，工作距离40~120mm，基础款U口",
+          "description": "0.4MP，6.7mm镜头，4颗白色LED，工作距离40~120mm，全透前罩，基础款U口",
           "remark": ""
         },
         {
@@ -2285,7 +2305,7 @@
           "series": "ID2004M基础款U口",
           "name": "MV-ID2004M-06S-WBN-U(国内中性)V2.0",
           "code": "313201690",
-          "description": "0.4MP，6.7mm镜头，4颗白色LED，工作距离40~120mm，基础款U口",
+          "description": "0.4MP，6.7mm镜头，4颗白色LED，工作距离40~120mm，全透前罩，基础款U口",
           "remark": ""
         },
         {
@@ -2295,7 +2315,7 @@
           "series": "ID2004M基础款U口",
           "name": "MV-ID2004M-06S-BBN-U(国内标配)V2.0",
           "code": "313201688",
-          "description": "0.4MP，6.7mm镜头，4颗蓝色LED，工作距离40~120mm，基础款U口",
+          "description": "0.4MP，6.7mm镜头，4颗蓝色LED，工作距离40~120mm，全透前罩，基础款U口",
           "remark": ""
         },
         {
@@ -2305,7 +2325,7 @@
           "series": "ID2004M基础款U口",
           "name": "MV-ID2004M-06S-BBN-U(国内中性)V2.0",
           "code": "313201689",
-          "description": "0.4MP，6.7mm镜头，4颗蓝色LED，工作距离40~120mm，基础款U口",
+          "description": "0.4MP，6.7mm镜头，4颗蓝色LED，工作距离40~120mm，全透前罩，基础款U口",
           "remark": ""
         },
         {
@@ -2315,7 +2335,7 @@
           "series": "ID2013M基础款网口",
           "name": "MV-ID2013M-06S-RBN(国内标配)V4.0",
           "code": "313202620",
-          "description": "1.3MP，6.7mm镜头，4颗红色LED，工作距离40~120mm，基础款网口",
+          "description": "1.3MP，6.7mm镜头，4颗红色LED，工作距离40~120mm，全透前罩，基础款网口",
           "remark": ""
         },
         {
@@ -2325,7 +2345,7 @@
           "series": "ID2013M基础款网口",
           "name": "MV-ID2013M-06S-RBN(国内中性)V4.0",
           "code": "313202629",
-          "description": "1.3MP，6.7mm镜头，4颗红色LED，工作距离40~120mm，基础款网口",
+          "description": "1.3MP，6.7mm镜头，4颗红色LED，工作距离40~120mm，全透前罩，基础款网口",
           "remark": ""
         },
         {
@@ -2355,7 +2375,7 @@
           "series": "ID2013M基础款网口",
           "name": "MV-ID2013M-06S-WBN(国内标配)V4.0",
           "code": "313202622",
-          "description": "1.3MP，6.7mm镜头，4颗白色LED，工作距离40~120mm，基础款网口",
+          "description": "1.3MP，6.7mm镜头，4颗白色LED，工作距离40~120mm，全透前罩，基础款网口",
           "remark": ""
         },
         {
@@ -2365,7 +2385,7 @@
           "series": "ID2013M基础款网口",
           "name": "MV-ID2013M-06S-WBN(国内中性)V4.0",
           "code": "313202626",
-          "description": "1.3MP，6.7mm镜头，4颗白色LED，工作距离40~120mm，基础款网口",
+          "description": "1.3MP，6.7mm镜头，4颗白色LED，工作距离40~120mm，全透前罩，基础款网口",
           "remark": ""
         },
         {
@@ -2395,7 +2415,7 @@
           "series": "ID2013M基础款网口",
           "name": "MV-ID2013M-06S-BBN(国内标配)V4.0",
           "code": "313202624",
-          "description": "1.3MP，6.7mm镜头，4颗蓝色LED，工作距离40~120mm，基础款网口",
+          "description": "1.3MP，6.7mm镜头，4颗蓝色LED，工作距离40~120mm，全透前罩，基础款网口",
           "remark": ""
         },
         {
@@ -2405,7 +2425,7 @@
           "series": "ID2013M基础款网口",
           "name": "MV-ID2013M-06S-BBN(国内中性)V4.0",
           "code": "313202628",
-          "description": "1.3MP，6.7mm镜头，4颗蓝色LED，工作距离40~120mm，基础款网口",
+          "description": "1.3MP，6.7mm镜头，4颗蓝色LED，工作距离40~120mm，全透前罩，基础款网口",
           "remark": ""
         },
         {
@@ -2415,7 +2435,7 @@
           "series": "ID2013M基础款网口",
           "name": "MV-ID2013M-06S-RBN-YAG(国内中性)V4.0",
           "code": "313202630",
-          "description": "1.3MP，6.7mm镜头，4颗红色LED，工作距离40~120mm，YAG防护，基础款网口",
+          "description": "1.3MP，6.7mm镜头，4颗红色LED，工作距离40~120mm，YAG防护，全透前罩，基础款网口",
           "remark": ""
         },
         {
@@ -2435,7 +2455,7 @@
           "series": "ID2013M长焦款网口",
           "name": "MV-ID2013M-16S-RBN(国内标配)V4.0",
           "code": "313202636",
-          "description": "1.3MP，16mm镜头，6颗红色LED，工作距离105~130mm，长焦款网口",
+          "description": "1.3MP，16mm镜头，6颗红色LED，工作距离105~130mm，全透前罩，长焦款网口",
           "remark": ""
         },
         {
@@ -2445,7 +2465,7 @@
           "series": "ID2013M长焦款网口",
           "name": "MV-ID2013M-16S-RBN(国内中性)V4.0",
           "code": "313202635",
-          "description": "1.3MP，16mm镜头，6颗红色LED，工作距离105~130mm，长焦款网口",
+          "description": "1.3MP，16mm镜头，6颗红色LED，工作距离105~130mm，全透前罩，长焦款网口",
           "remark": ""
         },
         {
@@ -2455,7 +2475,7 @@
           "series": "ID2013M长焦款网口",
           "name": "MV-ID2013M-16S-RBN-YAG(国内中性)V4.0",
           "code": "313202637",
-          "description": "1.3MP，16mm镜头，6颗红色LED，工作距离105~130mm，YAG防护，长焦款网口",
+          "description": "1.3MP，16mm镜头，6颗红色LED，工作距离105~130mm，YAG防护，全透前罩，长焦款网口",
           "remark": ""
         },
         {
@@ -2465,7 +2485,7 @@
           "series": "ID2013M长焦款网口",
           "name": "MV-ID2013M-25S-RBN(国内标配)V4.0",
           "code": "313202633",
-          "description": "1.3MP，25mm镜头，6颗红色LED，工作距离170~200mm，长焦款网口",
+          "description": "1.3MP，25mm镜头，6颗红色LED，工作距离170~200mm，全透前罩，长焦款网口",
           "remark": ""
         },
         {
@@ -2475,7 +2495,7 @@
           "series": "ID2013M长焦款网口",
           "name": "MV-ID2013M-25S-RBN(国内中性)V4.0",
           "code": "313202632",
-          "description": "1.3MP，25mm镜头，6颗红色LED，工作距离170~200mm，长焦款网口",
+          "description": "1.3MP，25mm镜头，6颗红色LED，工作距离170~200mm，全透前罩，长焦款网口",
           "remark": ""
         },
         {
@@ -2485,7 +2505,7 @@
           "series": "ID2013M长焦款网口",
           "name": "MV-ID2013M-25S-RBN-YAG(国内中性)V4.0",
           "code": "313202634",
-          "description": "1.3MP，25mm镜头，6颗红色LED，工作距离170~200mm，YAG防护，长焦款网口",
+          "description": "1.3MP，25mm镜头，6颗红色LED，工作距离170~200mm，YAG防护，全透前罩，长焦款网口",
           "remark": ""
         },
         {
@@ -2495,7 +2515,7 @@
           "series": "ID2016M基础款网口",
           "name": "MV-ID2016M-06S-RBN(国内标配)V4.0",
           "code": "313202588",
-          "description": "1.6MP，6.7mm镜头，4颗红色LED，工作距离40~120mm，基础款网口",
+          "description": "1.6MP，6.7mm镜头，4颗红色LED，工作距离40~120mm，全透前罩，基础款网口",
           "remark": ""
         },
         {
@@ -2505,7 +2525,7 @@
           "series": "ID2016M基础款网口",
           "name": "MV-ID2016M-06S-RBN(国内中性)V4.0",
           "code": "313202589",
-          "description": "1.6MP，6.7mm镜头，4颗红色LED，工作距离40~120mm，基础款网口",
+          "description": "1.6MP，6.7mm镜头，4颗红色LED，工作距离40~120mm，全透前罩，基础款网口",
           "remark": ""
         },
         {
@@ -2535,7 +2555,7 @@
           "series": "ID2016M基础款网口",
           "name": "MV-ID2016M-06S-WBN(国内标配)V4.0",
           "code": "313202584",
-          "description": "1.6MP，6.7mm镜头，4颗白色LED，工作距离40~120mm，基础款网口",
+          "description": "1.6MP，6.7mm镜头，4颗白色LED，工作距离40~120mm，全透前罩，基础款网口",
           "remark": ""
         },
         {
@@ -2545,7 +2565,7 @@
           "series": "ID2016M基础款网口",
           "name": "MV-ID2016M-06S-WBN(国内中性)V4.0",
           "code": "313202585",
-          "description": "1.6MP，6.7mm镜头，4颗白色LED，工作距离40~120mm，基础款网口",
+          "description": "1.6MP，6.7mm镜头，4颗白色LED，工作距离40~120mm，全透前罩，基础款网口",
           "remark": ""
         },
         {
@@ -2575,7 +2595,7 @@
           "series": "ID2016M基础款网口",
           "name": "MV-ID2016M-06S-BBN(国内标配)V4.0",
           "code": "313202586",
-          "description": "1.6MP，6.7mm镜头，4颗蓝色LED，工作距离40~120mm，基础款网口",
+          "description": "1.6MP，6.7mm镜头，4颗蓝色LED，工作距离40~120mm，全透前罩，基础款网口",
           "remark": ""
         },
         {
@@ -2585,7 +2605,7 @@
           "series": "ID2016M基础款网口",
           "name": "MV-ID2016M-06S-BBN(国内中性)V4.0",
           "code": "313202587",
-          "description": "1.6MP，6.7mm镜头，4颗蓝色LED，工作距离40~120mm，基础款网口",
+          "description": "1.6MP，6.7mm镜头，4颗蓝色LED，工作距离40~120mm，全透前罩，基础款网口",
           "remark": ""
         },
         {
@@ -2635,7 +2655,7 @@
           "series": "ID2016M调焦款网口",
           "name": "MV-ID2016M-16T-RBN(国内标配)V4.0",
           "code": "313202615",
-          "description": "1.6MP，16mm镜头，4颗红色LED，工作距离100~400mm，固态调焦",
+          "description": "1.6MP，16mm镜头，4颗红色LED，工作距离100~400mm，全透前罩，固态调焦",
           "remark": "偏振型号：313203309，可直接下单"
         },
         {
@@ -2645,7 +2665,7 @@
           "series": "ID2016M调焦款网口",
           "name": "MV-ID2016M-16T-RBN(国内中性)V4.0",
           "code": "313202616",
-          "description": "1.6MP，16mm镜头，4颗红色LED，工作距离100~400mm，固态调焦",
+          "description": "1.6MP，16mm镜头，4颗红色LED，工作距离100~400mm，全透前罩，固态调焦",
           "remark": "偏振型号：313203318，可直接下单"
         },
         {
@@ -2675,7 +2695,7 @@
           "series": "ID2016M长焦款网口",
           "name": "MV-ID2016M-16S-RBN(国内标配)V4.0",
           "code": "313202907",
-          "description": "1.6MP，16mm镜头，6颗红色LED，工作距离105~130mm，长焦款网口",
+          "description": "1.6MP，16mm镜头，6颗红色LED，工作距离105~130mm，全透前罩，长焦款网口",
           "remark": ""
         },
         {
@@ -2685,7 +2705,7 @@
           "series": "ID2016M长焦款网口",
           "name": "MV-ID2016M-16S-RBN(国内中性)V4.0",
           "code": "313202908",
-          "description": "1.6MP，16mm镜头，6颗红色LED，工作距离105~130mm，长焦款网口",
+          "description": "1.6MP，16mm镜头，6颗红色LED，工作距离105~130mm，全透前罩，长焦款网口",
           "remark": ""
         },
         {
@@ -2695,7 +2715,7 @@
           "series": "ID2016M长焦款网口",
           "name": "MV-ID2016M-25S-RBN(国内标配)V4.0",
           "code": "313202909",
-          "description": "1.6MP，25mm镜头，6颗红色LED，工作距离170~200mm，长焦款网口",
+          "description": "1.6MP，25mm镜头，6颗红色LED，工作距离170~200mm，全透前罩，长焦款网口",
           "remark": ""
         },
         {
@@ -2705,7 +2725,7 @@
           "series": "ID2016M长焦款网口",
           "name": "MV-ID2016M-25S-RBN(国内中性)V4.0",
           "code": "313202910",
-          "description": "1.6MP，25mm镜头，6颗红色LED，工作距离170~200mm，长焦款网口",
+          "description": "1.6MP，25mm镜头，6颗红色LED，工作距离170~200mm，全透前罩，长焦款网口",
           "remark": ""
         },
         {
@@ -2715,7 +2735,7 @@
           "series": "ID2016M基础款U口",
           "name": "MV-ID2016M-06S-RBN-U(国内标配)V2.0",
           "code": "313201556",
-          "description": "1.6MP，6.7mm镜头，4颗红色LED，工作距离40~120mm，基础款U口",
+          "description": "1.6MP，6.7mm镜头，4颗红色LED，工作距离40~120mm，全透前罩，基础款U口",
           "remark": ""
         },
         {
@@ -2725,7 +2745,7 @@
           "series": "ID2016M基础款U口",
           "name": "MV-ID2016M-06S-RBN-U(国内中性)V2.0",
           "code": "313201557",
-          "description": "1.6MP，6.7mm镜头，4颗红色LED，工作距离40~120mm，基础款U口",
+          "description": "1.6MP，6.7mm镜头，4颗红色LED，工作距离40~120mm，全透前罩，基础款U口",
           "remark": ""
         },
         {
@@ -2735,7 +2755,7 @@
           "series": "ID2016M基础款U口",
           "name": "MV-ID2016M-06S-BBN-U(国内标配)V2.0",
           "code": "313201560",
-          "description": "1.6MP，6.7mm镜头，4颗蓝色LED，工作距离40~120mm，基础款U口",
+          "description": "1.6MP，6.7mm镜头，4颗蓝色LED，工作距离40~120mm，全透前罩，基础款U口",
           "remark": ""
         },
         {
@@ -2745,7 +2765,7 @@
           "series": "ID2016M基础款U口",
           "name": "MV-ID2016M-06S-BBN-U(国内中性)V2.0",
           "code": "313202317",
-          "description": "1.6MP，6.7mm镜头，4颗蓝色LED，工作距离40~120mm，基础款U口",
+          "description": "1.6MP，6.7mm镜头，4颗蓝色LED，工作距离40~120mm，全透前罩，基础款U口",
           "remark": ""
         },
         {
@@ -2755,7 +2775,7 @@
           "series": "ID2016M基础款U口",
           "name": "MV-ID2016M-06S-WBN-U(国内标配)V2.0",
           "code": "313201574",
-          "description": "1.6MP，6.7mm镜头，4颗白色LED，工作距离40~120mm，基础款U口",
+          "description": "1.6MP，6.7mm镜头，4颗白色LED，工作距离40~120mm，全透前罩，基础款U口",
           "remark": ""
         },
         {
@@ -2765,7 +2785,7 @@
           "series": "ID2016M基础款U口",
           "name": "MV-ID2016M-06S-WBN-U(国内中性)V2.0",
           "code": "313201575",
-          "description": "1.6MP，6.7mm镜头，4颗白色LED，工作距离40~120mm，基础款U口",
+          "description": "1.6MP，6.7mm镜头，4颗白色LED，工作距离40~120mm，全透前罩，基础款U口",
           "remark": ""
         },
         {
@@ -3085,7 +3105,7 @@
           "series": "隔离支架",
           "name": "ID2000M隔离支架",
           "code": "190234947",
-          "description": "V-读码器035-隔离支架适配ID2000系列基线型号使用，配合安装支架使用，相机孔位M2",
+          "description": "V-读码器035-隔离支架，适配ID2000系列基线型号使用，配合安装支架使用，相机孔位M2",
           "remark": ""
         },
         {
@@ -3097,6 +3117,16 @@
           "code": "310102404",
           "description": "适配ID2000M系列网口型号使用，内嵌光耦隔离IO，8路IO",
           "remark": "单独包装物料：310102379"
+        },
+        {
+          "kind": "accessory",
+          "type": "POE供电模块",
+          "category": "扩展配件",
+          "series": "POE供电模块",
+          "name": "MV-IDA-POE-M12A8M-A17pM-0.5(全球通中性)",
+          "code": "310103292",
+          "description": "专为17pin航空头读码器/视觉传感器设计，最大输出功率24W，适配ID2000系列网口系列",
+          "remark": "需要搭配8pin转RJ45公头千兆网线使用，配单表搜索MV-IDA-E-M12A8pF-RJ45"
         },
         {
           "kind": "accessory",
@@ -3116,6 +3146,16 @@
           "name": "泡棉EPE-ID2000M",
           "code": "194407684",
           "description": "197X192X130,机器视觉ID2000相机IO盒子EPE，适配ID2000M系列",
+          "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "螺丝包",
+          "category": "扩展配件",
+          "series": "螺丝包",
+          "name": "螺丝包M3×6",
+          "code": "193100773",
+          "description": "螺丝包(3_PSF0M3×6-SUS、绿色PE袋)，适配ID800/ID2013EM/ID2000XM/ID3000XM系列",
           "remark": ""
         },
         {
@@ -3152,7 +3192,7 @@
     },
     {
       "name": "ID2000XM系列",
-      "count": 167,
+      "count": 191,
       "rows": [
         {
           "kind": "model",
@@ -3512,6 +3552,26 @@
           "name": "MV-ID2016XM-16M-RBN(国内中性)",
           "code": "313202970",
           "description": "1.6MP，16mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
+          "remark": "不配线缆，需额外下单"
+        },
+        {
+          "kind": "model",
+          "type": "主机",
+          "category": "ID2000XM系列",
+          "series": "ID2016XM系列网口",
+          "name": "MV-ID2016XM-16M-WHN(国内标配)",
+          "code": "313203526",
+          "description": "1.6MP，16mm镜头，20颗高亮白光，全透镜头罩，机械调焦，网口型号",
+          "remark": "不配线缆，需额外下单"
+        },
+        {
+          "kind": "model",
+          "type": "主机",
+          "category": "ID2000XM系列",
+          "series": "ID2016XM系列网口",
+          "name": "MV-ID2016XM-16M-WHN(国内中性)",
+          "code": "313203596",
+          "description": "1.6MP，16mm镜头，20颗高亮白光，全透镜头罩，机械调焦，网口型号",
           "remark": "不配线缆，需额外下单"
         },
         {
@@ -3922,7 +3982,7 @@
           "name": "MV-ID2023XM-05M-RBN(国内标配)",
           "code": "313202681",
           "description": "2.4MP，5mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-          "remark": "配置红外灯板需要删除与添加的前端组件，删除：202408231；添加：202408955"
+          "remark": "不配线缆，需额外下单。配置红外灯板需要删除与添加的前端组件，删除：202408231；添加：202408955"
         },
         {
           "kind": "model",
@@ -3932,7 +3992,7 @@
           "name": "MV-ID2023XM-05M-RBN(国内中性)",
           "code": "313202792",
           "description": "2.4MP，5mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-          "remark": "配置红外灯板需要删除与添加的前端组件，删除：202408231；添加：202408955"
+          "remark": "不配线缆，需额外下单。配置红外灯板需要删除与添加的前端组件，删除：202408231；添加：202408955"
         },
         {
           "kind": "model",
@@ -3942,7 +4002,7 @@
           "name": "MV-ID2023XM-08M-RBN(国内标配)",
           "code": "313202342",
           "description": "2.4MP，8mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-          "remark": "配置红外灯板需要删除与添加的前端组件，删除：202407730；添加：202408957"
+          "remark": "不配线缆，需额外下单。配置红外灯板需要删除与添加的前端组件，删除：202407730；添加：202408957"
         },
         {
           "kind": "model",
@@ -3952,7 +4012,7 @@
           "name": "MV-ID2023XM-08M-RBN(国内中性)",
           "code": "313202793",
           "description": "2.4MP，8mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-          "remark": "配置红外灯板需要删除与添加的前端组件，删除：202407730；添加：202408957"
+          "remark": "不配线缆，需额外下单。配置红外灯板需要删除与添加的前端组件，删除：202407730；添加：202408957"
         },
         {
           "kind": "model",
@@ -3962,7 +4022,7 @@
           "name": "MV-ID2023XM-12M-RBN(国内标配)",
           "code": "313202827",
           "description": "2.4MP，12mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-          "remark": "配置红外灯板需要删除与添加的前端组件，删除：202408442；添加：202408951"
+          "remark": "不配线缆，需额外下单。配置红外灯板需要删除与添加的前端组件，删除：202408442；添加：202408951"
         },
         {
           "kind": "model",
@@ -3972,7 +4032,7 @@
           "name": "MV-ID2023XM-12M-RBN(国内中性)",
           "code": "313202824",
           "description": "2.4MP，12mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-          "remark": "配置红外灯板需要删除与添加的前端组件，删除：202408442；添加：202408951"
+          "remark": "不配线缆，需额外下单。配置红外灯板需要删除与添加的前端组件，删除：202408442；添加：202408951"
         },
         {
           "kind": "model",
@@ -3982,7 +4042,7 @@
           "name": "MV-ID2023XM-16M-RBN(国内标配)",
           "code": "313202683",
           "description": "2.4MP，16mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-          "remark": "配置红外灯板需要删除与添加的前端组件，删除：202408230；添加：202408956"
+          "remark": "不配线缆，需额外下单。配置红外灯板需要删除与添加的前端组件，删除：202408230；添加：202408956"
         },
         {
           "kind": "model",
@@ -3992,7 +4052,47 @@
           "name": "MV-ID2023XM-16M-RBN(国内中性)",
           "code": "313202794",
           "description": "2.4MP，16mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-          "remark": "配置红外灯板需要删除与添加的前端组件，删除：202408230；添加：202408956"
+          "remark": "不配线缆，需额外下单。配置红外灯板需要删除与添加的前端组件，删除：202408230；添加：202408956"
+        },
+        {
+          "kind": "model",
+          "type": "主机",
+          "category": "ID2000XM系列",
+          "series": "ID2023XM系列网口",
+          "name": "MV-ID2023XM-16M-WHN(国内标配)",
+          "code": "313203314",
+          "description": "2.4MP，16mm镜头，20颗高亮白光，全透镜头罩，机械调焦，网口型号",
+          "remark": "不配线缆，需额外下单"
+        },
+        {
+          "kind": "model",
+          "type": "主机",
+          "category": "ID2000XM系列",
+          "series": "ID2023XM系列网口",
+          "name": "MV-ID2023XM-16M-WHN(国内中性)",
+          "code": "313203516",
+          "description": "2.4MP，16mm镜头，20颗高亮白光，全透镜头罩，机械调焦，网口型号",
+          "remark": "不配线缆，需额外下单"
+        },
+        {
+          "kind": "model",
+          "type": "主机",
+          "category": "ID2000XM系列",
+          "series": "ID2023XM系列网口",
+          "name": "MV-ID2023XM-16M-WHP(国内标配)",
+          "code": "313203519",
+          "description": "2.4MP，16mm镜头，20颗高亮白光，全偏镜头罩，机械调焦，网口型号",
+          "remark": "不配线缆，需额外下单"
+        },
+        {
+          "kind": "model",
+          "type": "主机",
+          "category": "ID2000XM系列",
+          "series": "ID2023XM系列网口",
+          "name": "MV-ID2023XM-16M-WHP(国内中性)",
+          "code": "313203520",
+          "description": "2.4MP，16mm镜头，20颗高亮白光，全偏镜头罩，机械调焦，网口型号",
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -4002,7 +4102,7 @@
           "name": "MV-ID2023XM-08L-RBN(国内标配)",
           "code": "313202754",
           "description": "2.4MP，8mm镜头，4颗红色LED，半偏镜头罩，液态调焦，网口型号",
-          "remark": "配置红外灯板需要删除与添加的前端组件，删除：202408317；添加：202408954"
+          "remark": "不配线缆，需额外下单。配置红外灯板需要删除与添加的前端组件，删除：202408317；添加：202408954"
         },
         {
           "kind": "model",
@@ -4012,7 +4112,7 @@
           "name": "MV-ID2023XM-08L-RBN(国内中性)",
           "code": "313202920",
           "description": "2.4MP，8mm镜头，4颗红色LED，半偏镜头罩，液态调焦，网口型号",
-          "remark": "配置红外灯板需要删除与添加的前端组件，删除：202408317；添加：202408954"
+          "remark": "不配线缆，需额外下单。配置红外灯板需要删除与添加的前端组件，删除：202408317；添加：202408954"
         },
         {
           "kind": "model",
@@ -4022,7 +4122,7 @@
           "name": "MV-ID2023XM-12L-RBN(国内标配)",
           "code": "313202755",
           "description": "2.4MP，12mm镜头，4颗红色LED，半偏镜头罩，液态调焦，网口型号",
-          "remark": "配置红外灯板需要删除与添加的前端组件，删除：202408318；添加：202408953"
+          "remark": "不配线缆，需额外下单。配置红外灯板需要删除与添加的前端组件，删除：202408318；添加：202408953"
         },
         {
           "kind": "model",
@@ -4032,7 +4132,7 @@
           "name": "MV-ID2023XM-12L-RBN(国内中性)",
           "code": "313202928",
           "description": "2.4MP，12mm镜头，4颗红色LED，半偏镜头罩，液态调焦，网口型号",
-          "remark": "配置红外灯板需要删除与添加的前端组件，删除：202408318；添加：202408953"
+          "remark": "不配线缆，需额外下单。配置红外灯板需要删除与添加的前端组件，删除：202408318；添加：202408953"
         },
         {
           "kind": "model",
@@ -4042,7 +4142,7 @@
           "name": "MV-ID2023XM-16L-RBN(国内标配)",
           "code": "313202756",
           "description": "2.4MP，16mm镜头，4颗红色LED，半偏镜头罩，液态调焦，网口型号",
-          "remark": "配置红外灯板需要删除与添加的前端组件，删除：202408319；添加：202408952"
+          "remark": "不配线缆，需额外下单。配置红外灯板需要删除与添加的前端组件，删除：202408319；添加：202408952"
         },
         {
           "kind": "model",
@@ -4052,7 +4152,7 @@
           "name": "MV-ID2023XM-16L-RBN(国内中性)",
           "code": "313202930",
           "description": "2.4MP，16mm镜头，4颗红色LED，半偏镜头罩，液态调焦，网口型号",
-          "remark": "配置红外灯板需要删除与添加的前端组件，删除：202408319；添加：202408952"
+          "remark": "不配线缆，需额外下单。配置红外灯板需要删除与添加的前端组件，删除：202408319；添加：202408952"
         },
         {
           "kind": "model",
@@ -4061,8 +4161,8 @@
           "series": "ID2023XM系列U口",
           "name": "MV-ID2023XM-05M-RBN-U(国内标配)",
           "code": "313202682",
-          "description": "2.4MP，5mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-          "remark": "U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408231；添加：202408955"
+          "description": "2.4MP，5mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
+          "remark": "不配线缆，需额外下单，U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408231；添加：202408955"
         },
         {
           "kind": "model",
@@ -4072,7 +4172,7 @@
           "name": "MV-ID2023XM-05M-RBN-U(国内中性)",
           "code": "313202795",
           "description": "2.4MP，5mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-          "remark": "U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408231；添加：202408955"
+          "remark": "不配线缆，需额外下单，U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408231；添加：202408955"
         },
         {
           "kind": "model",
@@ -4082,7 +4182,7 @@
           "name": "MV-ID2023XM-08M-RBN-U(国内标配)",
           "code": "313202427",
           "description": "2.4MP，8mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-          "remark": "U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202407730；添加：202408957"
+          "remark": "不配线缆，需额外下单，U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202407730；添加：202408957"
         },
         {
           "kind": "model",
@@ -4092,7 +4192,7 @@
           "name": "MV-ID2023XM-08M-RBN-U(国内中性)",
           "code": "313202796",
           "description": "2.4MP，8mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-          "remark": "U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202407730；添加：202408957"
+          "remark": "不配线缆，需额外下单，U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202407730；添加：202408957"
         },
         {
           "kind": "model",
@@ -4102,7 +4202,7 @@
           "name": "MV-ID2023XM-12M-RBN-U(国内标配)",
           "code": "313202826",
           "description": "2.4MP，12mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-          "remark": "U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408442；添加：202408951"
+          "remark": "不配线缆，需额外下单，U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408442；添加：202408951"
         },
         {
           "kind": "model",
@@ -4112,7 +4212,7 @@
           "name": "MV-ID2023XM-12M-RBN-U(国内中性)",
           "code": "313202829",
           "description": "2.4MP，12mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-          "remark": "U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408442；添加：202408951"
+          "remark": "不配线缆，需额外下单，U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408442；添加：202408951"
         },
         {
           "kind": "model",
@@ -4122,7 +4222,7 @@
           "name": "MV-ID2023XM-16M-RBN-U(国内标配)",
           "code": "313202684",
           "description": "2.4MP，16mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-          "remark": "U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408230；添加：202408956"
+          "remark": "不配线缆，需额外下单，U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408230；添加：202408956"
         },
         {
           "kind": "model",
@@ -4132,7 +4232,7 @@
           "name": "MV-ID2023XM-16M-RBN-U(国内中性)",
           "code": "313202797",
           "description": "2.4MP，16mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-          "remark": "U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408230；添加：202408956"
+          "remark": "不配线缆，需额外下单，U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408230；添加：202408956"
         },
         {
           "kind": "model",
@@ -4142,7 +4242,7 @@
           "name": "MV-ID2023XM-08L-RBN-U(国内标配)",
           "code": "313202783",
           "description": "2.4MP，8mm镜头，4颗红色LED，半偏镜头罩，液态调焦，U口型号",
-          "remark": "U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408317；添加：202408954"
+          "remark": "不配线缆，需额外下单，U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408317；添加：202408954"
         },
         {
           "kind": "model",
@@ -4152,7 +4252,7 @@
           "name": "MV-ID2023XM-08L-RBN-U(国内中性)",
           "code": "313202927",
           "description": "2.4MP，8mm镜头，4颗红色LED，半偏镜头罩，液态调焦，U口型号",
-          "remark": "U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408317；添加：202408954"
+          "remark": "不配线缆，需额外下单，U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408317；添加：202408954"
         },
         {
           "kind": "model",
@@ -4162,7 +4262,7 @@
           "name": "MV-ID2023XM-12L-RBN-U(国内标配)",
           "code": "313202785",
           "description": "2.4MP，12mm镜头，4颗红色LED，半偏镜头罩，液态调焦，U口型号",
-          "remark": "U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408318；添加：202408953"
+          "remark": "不配线缆，需额外下单，U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408318；添加：202408953"
         },
         {
           "kind": "model",
@@ -4172,7 +4272,7 @@
           "name": "MV-ID2023XM-12L-RBN-U(国内中性)",
           "code": "313202929",
           "description": "2.4MP，12mm镜头，4颗红色LED，半偏镜头罩，液态调焦，U口型号",
-          "remark": "U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408318；添加：202408953"
+          "remark": "不配线缆，需额外下单，U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408318；添加：202408953"
         },
         {
           "kind": "model",
@@ -4182,7 +4282,7 @@
           "name": "MV-ID2023XM-16L-RBN-U(国内标配)",
           "code": "313202786",
           "description": "2.4MP，16mm镜头，4颗红色LED，半偏镜头罩，液态调焦，U口型号",
-          "remark": "U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408319；添加：202408952"
+          "remark": "不配线缆，需额外下单，U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408319；添加：202408952"
         },
         {
           "kind": "model",
@@ -4192,7 +4292,7 @@
           "name": "MV-ID2023XM-16L-RBN-U(国内中性)",
           "code": "313202931",
           "description": "2.4MP，16mm镜头，4颗红色LED，半偏镜头罩，液态调焦，U口型号",
-          "remark": "U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408319；添加：202408952"
+          "remark": "不配线缆，需额外下单，U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408319；添加：202408952"
         },
         {
           "kind": "accessory",
@@ -4488,6 +4588,56 @@
           "kind": "accessory",
           "type": "灯板",
           "category": "灯板",
+          "series": "扩展光源高亮白光灯板",
+          "name": "MV-26050(V1.0)-W",
+          "code": "202409058",
+          "description": "20颗高亮白光灯板，色温6500K，适配ID2000XM/ID3000XM扩展光源型号配置",
+          "remark": "扩展光源型号标配"
+        },
+        {
+          "kind": "accessory",
+          "type": "灯板",
+          "category": "灯板",
+          "series": "扩展光源高亮红光灯板",
+          "name": "MV-26050(V1.0)-R",
+          "code": "202409494",
+          "description": "20颗高亮红光灯板，光源波长620nm~630nm，适配ID2000XM/ID3000XM扩展光源型号配置",
+          "remark": "删除：202409058，添加：202409494"
+        },
+        {
+          "kind": "accessory",
+          "type": "灯板",
+          "category": "灯板",
+          "series": "扩展光源高亮蓝光灯板",
+          "name": "MV-26050(V1.0)-B",
+          "code": "202410018",
+          "description": "20颗高亮蓝光灯板，光源波长465nm~475nm，适配ID2000XM/ID3000XM扩展光源型号配置",
+          "remark": "删除：202409058，添加：202410018"
+        },
+        {
+          "kind": "accessory",
+          "type": "灯板",
+          "category": "灯板",
+          "series": "扩展光源高亮红外灯板",
+          "name": "MV-26050(V1.0)-IR",
+          "code": "202410440",
+          "description": "20颗高亮红外光灯板，光源波长850nm，适配ID2000XM/ID3000XM扩展光源型号配置",
+          "remark": "删除：202409058，添加：202410440"
+        },
+        {
+          "kind": "accessory",
+          "type": "灯板",
+          "category": "灯板",
+          "series": "扩展光源高亮紫外灯板",
+          "name": "MV-26050(V1.0)-UV",
+          "code": "202410463",
+          "description": "20颗高亮紫外光灯板，光源波长365nm，适配ID2000XM/ID3000XM扩展光源型号配置",
+          "remark": "删除：202409058，添加：202410463"
+        },
+        {
+          "kind": "accessory",
+          "type": "灯板",
+          "category": "灯板",
           "series": "ID2000XM红光灯板",
           "name": "MV-IDA-L-4-46-25.5-R(国内中性)",
           "code": "310102934",
@@ -4611,7 +4761,7 @@
           "series": "ID2000XM半偏镜头罩",
           "name": "MV-IDA-C-Y-51.5-31.5-HP(国内中性)",
           "code": "310102930",
-          "description": "ID2000XM半偏镜头罩",
+          "description": "ID2000XM半偏镜头罩，波长400~700nm",
           "remark": "半成品物料：202408180（下配置订单请备注半成品物料号）"
         },
         {
@@ -4621,7 +4771,7 @@
           "series": "ID2000XM全偏镜头罩",
           "name": "MV-IDA-C-Y-51.5-31.5-P(国内中性)",
           "code": "310102929",
-          "description": "ID2000XM全偏镜头罩",
+          "description": "ID2000XM全偏镜头罩，波长400~700nm",
           "remark": "删除：202408180，添加：202408532"
         },
         {
@@ -4631,8 +4781,88 @@
           "series": "ID2000XM全透镜头罩",
           "name": "MV-IDA-C-Y-51.5-31.5-T(国内中性)",
           "code": "310102931",
-          "description": "ID2000XM全透镜头罩",
+          "description": "ID2000XM全透镜头罩，波长380~1100nm",
           "remark": "删除：202408180，添加：202407731"
+        },
+        {
+          "kind": "accessory",
+          "type": "镜头罩",
+          "category": "镜头罩",
+          "series": "扩展光源半偏镜头罩",
+          "name": "MV-IDA-CL-A-WHP-TOF上盖点胶组件/半偏/透镜1",
+          "code": "202409499",
+          "description": "扩展光源半偏镜头罩，适配12/16/25mm焦距段的ID2000XM/ID3000XM扩展光源型号配置",
+          "remark": "基于全透型号配置，删除：202409203，添加：202409499"
+        },
+        {
+          "kind": "accessory",
+          "type": "镜头罩",
+          "category": "镜头罩",
+          "series": "扩展光源半偏镜头罩",
+          "name": "MV-IDA-CL-A-WHN-TOF上盖点胶组件/半偏/透镜3",
+          "code": "202410691",
+          "description": "扩展光源半偏镜头罩，适配5/8mm焦距段的ID2000XM/ID3000XM扩展光源型号配置",
+          "remark": "基于全透型号配置，删除：202409203，添加：202410691"
+        },
+        {
+          "kind": "accessory",
+          "type": "镜头罩",
+          "category": "镜头罩",
+          "series": "扩展光源全偏镜头罩",
+          "name": "MV-IDA-CL-A-WHP-TOF上盖点胶组件/全偏/透镜1",
+          "code": "202409498",
+          "description": "扩展光源全偏镜头罩，适配12/16/25mm焦距段的ID2000XM/ID3000XM扩展光源型号配置",
+          "remark": "偏振型号标配"
+        },
+        {
+          "kind": "accessory",
+          "type": "镜头罩",
+          "category": "镜头罩",
+          "series": "扩展光源全偏镜头罩",
+          "name": "MV-IDA-CL-A-WHP-TOF上盖点胶组件/全偏/透镜3",
+          "code": "202410387",
+          "description": "扩展光源全偏镜头罩，适配5/8mm焦距段的ID2000XM/ID3000XM扩展光源型号配置",
+          "remark": "基于全透型号配置，删除：202409203，添加：202410387"
+        },
+        {
+          "kind": "accessory",
+          "type": "镜头罩",
+          "category": "镜头罩",
+          "series": "扩展光源全透镜头罩",
+          "name": "MV-IDA-CL-A-WHN-TOF上盖点胶组件/全透/透镜1",
+          "code": "202409203",
+          "description": "扩展光源全透镜头罩，适配12/16/25mm焦距段的ID2000XM/ID3000XM扩展光源型号配置",
+          "remark": "全透型号标配"
+        },
+        {
+          "kind": "accessory",
+          "type": "镜头罩",
+          "category": "镜头罩",
+          "series": "扩展光源全透镜头罩",
+          "name": "MV-IDA-CL-A-WHN-TOF上盖点胶组件/全透/透镜3",
+          "code": "202410099",
+          "description": "扩展光源全透镜头罩，适配5/8mm焦距段的ID2000XM/ID3000XM扩展光源型号配置",
+          "remark": "基于全透型号配置，删除：202409203，添加：202410099"
+        },
+        {
+          "kind": "accessory",
+          "type": "镜头罩",
+          "category": "镜头罩",
+          "series": "扩展光源红外镜头罩",
+          "name": "MV-IDA-CL-A-IRHN-TOF上盖点胶组件/全透/透镜1",
+          "code": "202410512",
+          "description": "扩展光源红外镜头罩，适配12/16/25mm焦距段的ID2000XM/ID3000XM扩展光源型号配置，5/8mm焦距段的组件待建",
+          "remark": "基于全透型号配置，删除：202409203，添加：202410512"
+        },
+        {
+          "kind": "accessory",
+          "type": "镜头罩",
+          "category": "镜头罩",
+          "series": "扩展光源紫外镜头罩",
+          "name": "MV-IDA-CL-A-UV365HN565-TOF上盖点胶组件",
+          "code": "202410504",
+          "description": "扩展光源紫外镜头罩，适配5/8/12/16/25mm焦距段的ID2000XM/ID3000XM扩展光源型号配置",
+          "remark": "基于全透型号配置，删除：202409203，添加：202410504"
         },
         {
           "kind": "accessory",
@@ -4676,63 +4906,13 @@
         },
         {
           "kind": "accessory",
-          "type": "红色全透拓展光源",
+          "type": "POE供电模块",
           "category": "扩展配件",
-          "series": "红色全透拓展光源",
-          "name": "MV-IDA-BCL-A-RHN-TOF(全球通中性)",
-          "code": "310103294",
-          "description": "红色20颗补光灯，全透镜头罩，亮度最大可达自带光源的2.5倍以上，仅适配ID2000XM/RM机械型号使用，不适配SE版本",
-          "remark": ""
-        },
-        {
-          "kind": "accessory",
-          "type": "红色偏振拓展光源",
-          "category": "扩展配件",
-          "series": "红色偏振拓展光源",
-          "name": "MV-IDA-BCL-A-RHP-TOF(全球通中性)",
-          "code": "310103295",
-          "description": "红色20颗补光灯，偏振镜头罩，亮度最大可达自带光源的2.5倍以上，仅适配ID2000XM/RM机械型号使用，不适配SE版本",
-          "remark": ""
-        },
-        {
-          "kind": "accessory",
-          "type": "白色全透拓展光源",
-          "category": "扩展配件",
-          "series": "白色全透拓展光源",
-          "name": "MV-IDA-BCL-A-WHN-TOF(全球通中性)",
-          "code": "310103168",
-          "description": "白色20颗补光灯，全透镜头罩，亮度最大可达自带光源的2.5倍以上，仅适配ID2000XM/RM机械型号使用，不适配SE版本",
-          "remark": ""
-        },
-        {
-          "kind": "accessory",
-          "type": "白色偏振拓展光源",
-          "category": "扩展配件",
-          "series": "白色偏振拓展光源",
-          "name": "MV-IDA-BCL-A-WHP-TOF(全球通中性)",
-          "code": "310103293",
-          "description": "白色20颗补光灯，偏振镜头罩，亮度最大可达自带光源的2.5倍以上，仅适配ID2000XM/RM机械型号使用，不适配SE版本",
-          "remark": ""
-        },
-        {
-          "kind": "accessory",
-          "type": "蓝色全透拓展光源",
-          "category": "扩展配件",
-          "series": "蓝色全透拓展光源",
-          "name": "MV-IDA-BCL-A-BHN-TOF(全球通中性)",
-          "code": "310103339",
-          "description": "蓝色20颗补光灯，全透镜头罩，亮度最大可达自带光源的2.5倍以上，仅适配ID2000XM/RM机械型号使用，不适配SE版本",
-          "remark": ""
-        },
-        {
-          "kind": "accessory",
-          "type": "蓝色偏振拓展光源",
-          "category": "扩展配件",
-          "series": "蓝色偏振拓展光源",
-          "name": "MV-IDA-BCL-A-BHP-TOF(全球通中性)",
-          "code": "310103338",
-          "description": "蓝色20颗补光灯，偏振镜头罩，亮度最大可达自带光源的2.5倍以上，仅适配ID2000XM/RM机械型号使用，不适配SE版本",
-          "remark": ""
+          "series": "POE供电模块",
+          "name": "MV-IDA-POE-M12A8M-A17pM-0.5(全球通中性)",
+          "code": "310103292",
+          "description": "专为17pin航空头读码器/视觉传感器设计，最大输出功率24W，适配ID2000系列网口系列",
+          "remark": "需要搭配8pin转RJ45公头千兆网线使用，配单表搜索MV-IDA-E-M12A8pF-RJ45"
         },
         {
           "kind": "accessory",
@@ -4751,7 +4931,87 @@
           "series": "ESD防护罩",
           "name": "MV-IDA-C-Y-51.5-31.5-ESD(国内中性)",
           "code": "310103028",
-          "description": "静电防护罩，复合IEC61340-5-1：2016防静电要求",
+          "description": "静电防护罩，复合IEC61340-5-1：2016防静电要求，适配ID2000XM/RM系列",
+          "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "红色全透扩展光源",
+          "category": "扩展配件",
+          "series": "红色全透扩展光源",
+          "name": "MV-IDA-BCL-A-RHN-TOF(全球通中性)",
+          "code": "310103294",
+          "description": "红色20颗补光灯，全透镜头罩，亮度最大可达自带光源的2.5倍以上，仅适配ID2000XM/RM机械型号使用，不适配SE版本",
+          "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "红色偏振扩展光源",
+          "category": "扩展配件",
+          "series": "红色偏振扩展光源",
+          "name": "MV-IDA-BCL-A-RHP-TOF(全球通中性)",
+          "code": "310103295",
+          "description": "红色20颗补光灯，偏振镜头罩，亮度最大可达自带光源的2.5倍以上，仅适配ID2000XM/RM机械型号使用，不适配SE版本",
+          "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "白色全透扩展光源",
+          "category": "扩展配件",
+          "series": "白色全透扩展光源",
+          "name": "MV-IDA-BCL-A-WHN-TOF(全球通中性)",
+          "code": "310103168",
+          "description": "白色20颗补光灯，全透镜头罩，亮度最大可达自带光源的2.5倍以上，仅适配ID2000XM/RM机械型号使用，不适配SE版本",
+          "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "白色偏振扩展光源",
+          "category": "扩展配件",
+          "series": "白色偏振扩展光源",
+          "name": "MV-IDA-BCL-A-WHP-TOF(全球通中性)",
+          "code": "310103293",
+          "description": "白色20颗补光灯，偏振镜头罩，亮度最大可达自带光源的2.5倍以上，仅适配ID2000XM/RM机械型号使用，不适配SE版本",
+          "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "蓝色全透扩展光源",
+          "category": "扩展配件",
+          "series": "蓝色全透扩展光源",
+          "name": "MV-IDA-BCL-A-BHN-TOF(全球通中性)",
+          "code": "310103339",
+          "description": "蓝色20颗补光灯，全透镜头罩，亮度最大可达自带光源的2.5倍以上，仅适配ID2000XM/RM机械型号使用，不适配SE版本",
+          "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "蓝色偏振扩展光源",
+          "category": "扩展配件",
+          "series": "蓝色偏振扩展光源",
+          "name": "MV-IDA-BCL-A-BHP-TOF(全球通中性)",
+          "code": "310103338",
+          "description": "蓝色20颗补光灯，偏振镜头罩，亮度最大可达自带光源的2.5倍以上，仅适配ID2000XM/RM机械型号使用，不适配SE版本",
+          "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "红外扩展光源",
+          "category": "扩展配件",
+          "series": "红外扩展光源",
+          "name": "MV-IDA-BCL-A-IRHN-TOF(全球通中性)",
+          "code": "310103423",
+          "description": "红外20颗补光灯，红外专用镜头罩，亮度最大可达自带光源的2.5倍以上，仅适配ID2000XM/RM机械型号使用，不适配SE版本",
+          "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "紫外扩展光源",
+          "category": "扩展配件",
+          "series": "紫外扩展光源",
+          "name": "MV-IDA-BCL-A-UV365HN565-TOF(全球通中性)",
+          "code": "310103425",
+          "description": "紫外20颗补光灯，紫外专用镜头罩，亮度最大可达自带光源的2.5倍以上，仅适配ID2000XM/RM机械型号使用，不适配SE版本",
           "remark": ""
         },
         {
@@ -4772,6 +5032,16 @@
           "name": "泡棉EPE-ID2000XM/ID3000XM",
           "code": "194407130",
           "description": "192X140X80,ID3000XM读码器EPE，适配ID2000XM/ID3000XM系列",
+          "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "泡棉EPE",
+          "category": "扩展配件",
+          "series": "泡棉EPE",
+          "name": "泡棉EPE-ID2000XM/ID3000XM扩展光源",
+          "code": "194411916",
+          "description": "192×140×80,机器视觉2000X/3000X扩展光源整机-EPE，适配ID2000XM/ID3000XM扩展光源整机系列",
           "remark": ""
         },
         {
@@ -4823,12 +5093,22 @@
           "code": "194300023",
           "description": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
           "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "防尘袋",
+          "category": "扩展配件",
+          "series": "防尘袋",
+          "name": "透明PE防尘袋",
+          "code": "194200010",
+          "description": "防尘袋6/250mm*145mm，扩展光源型号专用",
+          "remark": ""
         }
       ]
     },
     {
       "name": "ID3000PM系列",
-      "count": 87,
+      "count": 89,
       "rows": [
         {
           "kind": "model",
@@ -5397,8 +5677,8 @@
           "series": "红外灯板-14灯珠",
           "name": "MV-IDA-L-14-55-55-IR(国内中性)",
           "code": "310100792",
-          "description": "14颗粒LED红外光，光源波长850nm，仅适配14灯珠款",
-          "remark": "删除：202403882，添加：202402649，更换红外灯板；删除：202402547，添加：202402542，更换全透镜头罩"
+          "description": "14颗粒LED红外光，光源波长850nm，仅适配14灯珠款，通常搭配红外全透/偏振镜头罩使用",
+          "remark": "删除：202403882，添加：202402649"
         },
         {
           "kind": "accessory",
@@ -5408,7 +5688,7 @@
           "name": "MV-IDA-L-14-55-55-UV(国内中性)",
           "code": "310102554",
           "description": "14颗粒LED紫外光，光源波长360nm~370nm，紫外光会损伤皮肤、眼睛等，请避免长时间接触！！仅适配14灯珠款",
-          "remark": "删除数量2：191300506；删除：202403882，添加：202407522；删除：202402547，添加：202402542；备注上线需要ME联系项目经理修改维护对应的高清ID"
+          "remark": "删除数量2：191300506；删除：202403882，添加：202407522；备注上线需要ME联系项目经理修改维护对应的高清ID"
         },
         {
           "kind": "accessory",
@@ -5487,7 +5767,7 @@
           "series": "半偏镜头罩-14灯珠",
           "name": "MV-IDA-C-Y-62-62-HP(国内中性)",
           "code": "310100787",
-          "description": "ID3013PM/ID3050PM/ID5050M半偏镜头罩",
+          "description": "ID3013PM/ID3050PM/ID5050M半偏镜头罩，波长400~700nm",
           "remark": "半成品物料：202402547（下配置订单请备注半成品物料号）"
         },
         {
@@ -5497,7 +5777,7 @@
           "series": "全偏镜头罩-14灯珠",
           "name": "MV-IDA-C-Y-62-62-P(国内中性)",
           "code": "310100785",
-          "description": "ID3013PM/ID3050PM/ID5050M全偏镜头罩",
+          "description": "ID3013PM/ID3050PM/ID5050M全偏镜头罩，波长400~700nm",
           "remark": "删除：202402547，添加：202402673"
         },
         {
@@ -5507,7 +5787,7 @@
           "series": "全透镜头罩-14灯珠",
           "name": "MV-IDA-C-Y-62-62-T(国内中性)",
           "code": "310100788",
-          "description": "ID3013PM/ID3050PM/ID5050M全透镜头罩",
+          "description": "ID3013PM/ID3050PM/ID5050M全透镜头罩，波长380~1100nm；可搭配紫外灯板使用，适合荧光反应激发位白光的场景",
           "remark": "删除：202402547，添加：202402542"
         },
         {
@@ -5517,18 +5797,28 @@
           "series": "扩散镜头罩-14灯珠",
           "name": "MV-IDA-C-Y-62-62-K(国内中性)",
           "code": "310101825",
-          "description": "ID3013PM/ID3050PM/ID5050M扩散镜头罩",
+          "description": "ID3013PM/ID3050PM/ID5050M扩散镜头罩，波长400~700nm",
           "remark": "删除：202402547，添加：202404885"
         },
         {
           "kind": "accessory",
           "type": "镜头罩",
           "category": "镜头罩",
-          "series": "长波通镜头罩-14灯珠",
+          "series": "红外全透镜头罩-14灯珠",
           "name": "MV-IDA-C-Y-62-62-IR775(国内中性)",
           "code": "310102605",
-          "description": "ID3013PM/ID3050PM/ID5050M长波通镜头罩，775nm长波通，用于屏蔽工厂内部环境光干扰，通常搭配红外灯板使用",
+          "description": "ID3013PM/ID3050PM/ID5050M红外全透镜头罩，波长775~1100nm，用于屏蔽工厂内部环境光干扰，通常搭配红外灯板使用",
           "remark": "删除：202402547，添加：202407776"
+        },
+        {
+          "kind": "accessory",
+          "type": "镜头罩",
+          "category": "镜头罩",
+          "series": "红外偏振镜头罩-14灯珠",
+          "name": "MV-IDA-C-Y-62-62-IRP(全球通中性)",
+          "code": "310103389",
+          "description": "ID3013PM/ID3050PM/ID5050M红外偏振镜头罩，波长850nm，用于屏蔽工厂内部环境光干扰，通常搭配红外灯板使用",
+          "remark": "删除：202402547，添加：202410344"
         },
         {
           "kind": "accessory",
@@ -5537,7 +5827,7 @@
           "series": "紫外T565镜头罩-14灯珠",
           "name": "MV-IDA-C-Y-62-62-T565nm(国内中性)",
           "code": "310103225",
-          "description": "ID3013PM/ID3050PM/ID5050M紫外T565镜头罩，过滤565nm以下波段光源，通常搭配紫外灯板使用，用于提升隐形码的对比度",
+          "description": "ID3013PM/ID3050PM/ID5050M紫外T565镜头罩，波长565~1100nm，通常搭配紫外灯板使用，适合荧光反应激发位红光的场景，用于提升隐形码的对比度",
           "remark": "删除：202402547，添加：202409870"
         },
         {
@@ -5567,7 +5857,7 @@
           "series": "全透镜头罩-8灯珠",
           "name": "MV-IDA-C-N-62-62-T(国内中性)",
           "code": "190214704",
-          "description": "ID3013PM-8/ID3016PM透明镜头罩",
+          "description": "ID3013PM-8/ID3016PM透明镜头罩，波长380~1100nm",
           "remark": "半成品物料：190214704（下配置订单请备注半成品物料号）"
         },
         {
@@ -5577,7 +5867,7 @@
           "series": "全偏镜头罩-8灯珠",
           "name": "MV-IDA-C-N-62-62-P(国内中性)",
           "code": "310100046",
-          "description": "ID3013PM-8/ID3016PM偏振镜头罩",
+          "description": "ID3013PM-8/ID3016PM偏振镜头罩，波长400~700nm",
           "remark": "删除：190214704，添加：202402640"
         },
         {
@@ -5608,6 +5898,16 @@
           "name": "BHP1256-12S",
           "code": "102202753",
           "description": "焦距12mm，光圈F5.6，12百万像素，M12接口镜头",
+          "remark": "无法配置下单，仅用于临时更换测试"
+        },
+        {
+          "kind": "accessory",
+          "type": "镜头",
+          "category": "镜头",
+          "series": "M12镜头",
+          "name": "BHYB0640-12S",
+          "code": "102204520",
+          "description": "焦距6mm，光圈F4.0，一千两百万像素，M12接口镜头",
           "remark": "无法配置下单，仅用于临时更换测试"
         },
         {
@@ -5704,7 +6004,7 @@
     },
     {
       "name": "ID3000XM系列",
-      "count": 141,
+      "count": 187,
       "rows": [
         {
           "kind": "model",
@@ -5764,6 +6064,46 @@
           "name": "MV-ID3016XM-16M-RBN(国内中性)V3.0",
           "code": "313203113",
           "description": "1.6MP，16mm镜头，4颗红色LED+白色扩散光源，半偏镜头罩，机械调焦",
+          "remark": ""
+        },
+        {
+          "kind": "model",
+          "type": "主机",
+          "category": "ID3000XM系列",
+          "series": "ID3016XM系列V3.0",
+          "name": "MV-ID3016XM-16M-WHN(国内标配)",
+          "code": "313203315",
+          "description": "1.6MP，16mm镜头，20颗高亮白光，全透镜头罩，机械调焦，网口型号",
+          "remark": ""
+        },
+        {
+          "kind": "model",
+          "type": "主机",
+          "category": "ID3000XM系列",
+          "series": "ID3016XM系列V3.0",
+          "name": "MV-ID3016XM-16M-WHN(国内中性)",
+          "code": "313203579",
+          "description": "1.6MP，16mm镜头，20颗高亮白光，全透镜头罩，机械调焦，网口型号",
+          "remark": ""
+        },
+        {
+          "kind": "model",
+          "type": "主机",
+          "category": "ID3000XM系列",
+          "series": "ID3016XM系列V3.0",
+          "name": "MV-ID3016XM-16M-WHP(国内标配)",
+          "code": "313203642",
+          "description": "1.6MP，16mm镜头，20颗高亮白光，全偏镜头罩，机械调焦，网口型号",
+          "remark": ""
+        },
+        {
+          "kind": "model",
+          "type": "主机",
+          "category": "ID3000XM系列",
+          "series": "ID3016XM系列V3.0",
+          "name": "MV-ID3016XM-16M-WHP(国内中性)",
+          "code": "313203663",
+          "description": "1.6MP，16mm镜头，20颗高亮白光，全偏镜头罩，机械调焦，网口型号",
           "remark": ""
         },
         {
@@ -5911,6 +6251,46 @@
           "type": "主机",
           "category": "ID3000XM系列",
           "series": "ID3030XM系列V3.0",
+          "name": "MV-ID3030XM-16M-WHN(国内标配)",
+          "code": "313203414",
+          "description": "3.1MP，16mm镜头，20颗高亮白光，全透镜头罩，机械调焦，网口型号",
+          "remark": ""
+        },
+        {
+          "kind": "model",
+          "type": "主机",
+          "category": "ID3000XM系列",
+          "series": "ID3030XM系列V3.0",
+          "name": "MV-ID3030XM-16M-WHN(国内中性)",
+          "code": "313203580",
+          "description": "3.1MP，16mm镜头，20颗高亮白光，全透镜头罩，机械调焦，网口型号",
+          "remark": ""
+        },
+        {
+          "kind": "model",
+          "type": "主机",
+          "category": "ID3000XM系列",
+          "series": "ID3030XM系列V3.0",
+          "name": "MV-ID3030XM-16M-WHP(国内标配)",
+          "code": "313203643",
+          "description": "3.1MP，16mm镜头，20颗高亮白光，全偏镜头罩，机械调焦，网口型号",
+          "remark": ""
+        },
+        {
+          "kind": "model",
+          "type": "主机",
+          "category": "ID3000XM系列",
+          "series": "ID3030XM系列V3.0",
+          "name": "MV-ID3030XM-16M-WHP(国内中性)",
+          "code": "313203666",
+          "description": "3.1MP，16mm镜头，20颗高亮白光，全偏镜头罩，机械调焦，网口型号",
+          "remark": ""
+        },
+        {
+          "kind": "model",
+          "type": "主机",
+          "category": "ID3000XM系列",
+          "series": "ID3030XM系列V3.0",
           "name": "MV-ID3030XM-25M-RBN(国内标配)V3.0",
           "code": "313203126",
           "description": "3.1MP，25mm镜头，4颗红色LED+白色扩散光源，半偏镜头罩，机械调焦",
@@ -5953,7 +6333,7 @@
           "series": "ID3030XM系列V3.0",
           "name": "MV-ID3030XM-12L-RBN(国内标配)V3.0",
           "code": "313203154",
-          "description": "3.1MP，16mm镜头，4颗红色LED+白色扩散光源，半偏镜头罩，液态调焦",
+          "description": "3.1MP，12mm镜头，4颗红色LED+白色扩散光源，半偏镜头罩，液态调焦",
           "remark": ""
         },
         {
@@ -5963,7 +6343,7 @@
           "series": "ID3030XM系列V3.0",
           "name": "MV-ID3030XM-12L-RBN(国内中性)V3.0",
           "code": "313203156",
-          "description": "3.1MP，16mm镜头，4颗红色LED+白色扩散光源，半偏镜头罩，液态调焦",
+          "description": "3.1MP，12mm镜头，4颗红色LED+白色扩散光源，半偏镜头罩，液态调焦",
           "remark": ""
         },
         {
@@ -5973,7 +6353,7 @@
           "series": "ID3030XM系列V3.0",
           "name": "MV-ID3030XM-16L-RBN(国内标配)V3.0",
           "code": "313202946",
-          "description": "3.1MP，25mm镜头，4颗红色LED+白色扩散光源，半偏镜头罩，液态调焦",
+          "description": "3.1MP，16mm镜头，4颗红色LED+白色扩散光源，半偏镜头罩，液态调焦",
           "remark": ""
         },
         {
@@ -5983,7 +6363,7 @@
           "series": "ID3030XM系列V3.0",
           "name": "MV-ID3030XM-16L-RBN(国内中性)V3.0",
           "code": "313203158",
-          "description": "3.1MP，25mm镜头，4颗红色LED+白色扩散光源，半偏镜头罩，液态调焦",
+          "description": "3.1MP，16mm镜头，4颗红色LED+白色扩散光源，半偏镜头罩，液态调焦",
           "remark": ""
         },
         {
@@ -6051,6 +6431,46 @@
           "type": "主机",
           "category": "ID3000XM系列",
           "series": "ID3050XM系列V3.0",
+          "name": "MV-ID3050XM-16M-WHN(国内标配)",
+          "code": "313203413",
+          "description": "5MP，16mm镜头，20颗高亮白光，全透镜头罩，机械调焦，网口型号",
+          "remark": ""
+        },
+        {
+          "kind": "model",
+          "type": "主机",
+          "category": "ID3000XM系列",
+          "series": "ID3050XM系列V3.0",
+          "name": "MV-ID3050XM-16M-WHN(国内中性)",
+          "code": "313203581",
+          "description": "5MP，16mm镜头，20颗高亮白光，全透镜头罩，机械调焦，网口型号",
+          "remark": ""
+        },
+        {
+          "kind": "model",
+          "type": "主机",
+          "category": "ID3000XM系列",
+          "series": "ID3050XM系列V3.0",
+          "name": "MV-ID3050XM-16M-WHP(国内标配)",
+          "code": "313203644",
+          "description": "5MP，16mm镜头，20颗高亮白光，全偏镜头罩，机械调焦，网口型号",
+          "remark": ""
+        },
+        {
+          "kind": "model",
+          "type": "主机",
+          "category": "ID3000XM系列",
+          "series": "ID3050XM系列V3.0",
+          "name": "MV-ID3050XM-16M-WHP(国内中性)",
+          "code": "313203669",
+          "description": "5MP，16mm镜头，20颗高亮白光，全偏镜头罩，机械调焦，网口型号",
+          "remark": ""
+        },
+        {
+          "kind": "model",
+          "type": "主机",
+          "category": "ID3000XM系列",
+          "series": "ID3050XM系列V3.0",
           "name": "MV-ID3050XM-25M-RBN(国内标配)V3.0",
           "code": "313203136",
           "description": "5MP，25mm镜头，4颗红色LED+白色扩散光源，半偏镜头罩，机械调焦",
@@ -6093,7 +6513,7 @@
           "series": "ID3050XM系列V3.0",
           "name": "MV-ID3050XM-12L-RBN(国内标配)V3.0",
           "code": "313203147",
-          "description": "5MP，16mm镜头，4颗红色LED+白色扩散光源，半偏镜头罩，液态调焦",
+          "description": "5MP，12mm镜头，4颗红色LED+白色扩散光源，半偏镜头罩，液态调焦",
           "remark": ""
         },
         {
@@ -6103,7 +6523,7 @@
           "series": "ID3050XM系列V3.0",
           "name": "MV-ID3050XM-12L-RBN(国内中性)V3.0",
           "code": "313203149",
-          "description": "5MP，16mm镜头，4颗红色LED+白色扩散光源，半偏镜头罩，液态调焦",
+          "description": "5MP，12mm镜头，4颗红色LED+白色扩散光源，半偏镜头罩，液态调焦",
           "remark": ""
         },
         {
@@ -6113,7 +6533,7 @@
           "series": "ID3050XM系列V3.0",
           "name": "MV-ID3050XM-16L-RBN(国内标配)V3.0",
           "code": "313202945",
-          "description": "5MP，25mm镜头，4颗红色LED+白色扩散光源，半偏镜头罩，液态调焦",
+          "description": "5MP，16mm镜头，4颗红色LED+白色扩散光源，半偏镜头罩，液态调焦",
           "remark": ""
         },
         {
@@ -6123,7 +6543,7 @@
           "series": "ID3050XM系列V3.0",
           "name": "MV-ID3050XM-16L-RBN(国内中性)V3.0",
           "code": "313203151",
-          "description": "5MP，25mm镜头，4颗红色LED+白色扩散光源，半偏镜头罩，液态调焦",
+          "description": "5MP，16mm镜头，4颗红色LED+白色扩散光源，半偏镜头罩，液态调焦",
           "remark": ""
         },
         {
@@ -6134,7 +6554,7 @@
           "name": "MV-ID3040RM-08M-RBN(国内标配)",
           "code": "313202816",
           "description": "4MP，8mm镜头，4颗红色LED，半偏镜头罩，机械调焦",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -6144,7 +6564,7 @@
           "name": "MV-ID3040RM-08M-RBN(国内中性)",
           "code": "313202819",
           "description": "4MP，8mm镜头，4颗红色LED，半偏镜头罩，机械调焦",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -6154,7 +6574,7 @@
           "name": "MV-ID3040RM-12M-RBN(国内标配)",
           "code": "313202564",
           "description": "4MP，12mm镜头，4颗红色LED，半偏镜头罩，机械调焦",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -6164,7 +6584,7 @@
           "name": "MV-ID3040RM-12M-RBN(国内中性)",
           "code": "313202565",
           "description": "4MP，12mm镜头，4颗红色LED，半偏镜头罩，机械调焦",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -6174,7 +6594,7 @@
           "name": "MV-ID3040RM-16M-RBN(国内标配)",
           "code": "313202817",
           "description": "4MP，16mm镜头，4颗红色LED，半偏镜头罩，机械调焦",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -6184,7 +6604,47 @@
           "name": "MV-ID3040RM-16M-RBN(国内中性)",
           "code": "313202820",
           "description": "4MP，16mm镜头，4颗红色LED，半偏镜头罩，机械调焦",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
+        },
+        {
+          "kind": "model",
+          "type": "主机",
+          "category": "ID3000XM系列",
+          "series": "ID3040RM系列",
+          "name": "MV-ID3040RM-16M-WHN(国内标配)",
+          "code": "313203647",
+          "description": "4MP，16mm镜头，20颗高亮白光，全透镜头罩，机械调焦，网口型号",
+          "remark": "不配线缆，需额外下单"
+        },
+        {
+          "kind": "model",
+          "type": "主机",
+          "category": "ID3000XM系列",
+          "series": "ID3040RM系列",
+          "name": "MV-ID3040RM-16M-WHN(国内中性)",
+          "code": "313203675",
+          "description": "4MP，16mm镜头，20颗高亮白光，全透镜头罩，机械调焦，网口型号",
+          "remark": "不配线缆，需额外下单"
+        },
+        {
+          "kind": "model",
+          "type": "主机",
+          "category": "ID3000XM系列",
+          "series": "ID3040RM系列",
+          "name": "MV-ID3040RM-16M-WHP(国内标配)",
+          "code": "313203649",
+          "description": "4MP，16mm镜头，20颗高亮白光，全偏镜头罩，机械调焦，网口型号",
+          "remark": "不配线缆，需额外下单"
+        },
+        {
+          "kind": "model",
+          "type": "主机",
+          "category": "ID3000XM系列",
+          "series": "ID3040RM系列",
+          "name": "MV-ID3040RM-16M-WHP(国内中性)",
+          "code": "313203684",
+          "description": "4MP，16mm镜头，20颗高亮白光，全偏镜头罩，机械调焦，网口型号",
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -6194,7 +6654,7 @@
           "name": "MV-ID3040RM-25M-RBN(国内标配)",
           "code": "313202818",
           "description": "4MP，25mm镜头，4颗红色LED，半偏镜头罩，机械调焦",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -6204,7 +6664,47 @@
           "name": "MV-ID3040RM-25M-RBN(国内中性)",
           "code": "313202821",
           "description": "4MP，25mm镜头，4颗红色LED，半偏镜头罩，机械调焦",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
+        },
+        {
+          "kind": "model",
+          "type": "主机",
+          "category": "ID3000XM系列",
+          "series": "ID3040RM系列",
+          "name": "MV-ID3040RM-25M-WHN(国内标配)",
+          "code": "313203415",
+          "description": "4MP，25mm镜头，20颗高亮白光，全透镜头罩，机械调焦，网口型号",
+          "remark": "不配线缆，需额外下单"
+        },
+        {
+          "kind": "model",
+          "type": "主机",
+          "category": "ID3000XM系列",
+          "series": "ID3040RM系列",
+          "name": "MV-ID3040RM-25M-WHN(国内中性)",
+          "code": "313203574",
+          "description": "4MP，25mm镜头，20颗高亮白光，全透镜头罩，机械调焦，网口型号",
+          "remark": "不配线缆，需额外下单"
+        },
+        {
+          "kind": "model",
+          "type": "主机",
+          "category": "ID3000XM系列",
+          "series": "ID3040RM系列",
+          "name": "MV-ID3040RM-25M-WHP(国内标配)",
+          "code": "313203645",
+          "description": "4MP，25mm镜头，20颗高亮白光，全偏镜头罩，机械调焦，网口型号",
+          "remark": "不配线缆，需额外下单"
+        },
+        {
+          "kind": "model",
+          "type": "主机",
+          "category": "ID3000XM系列",
+          "series": "ID3040RM系列",
+          "name": "MV-ID3040RM-25M-WHP(国内中性)",
+          "code": "313203681",
+          "description": "4MP，25mm镜头，20颗高亮白光，全偏镜头罩，机械调焦，网口型号",
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -6214,7 +6714,7 @@
           "name": "MV-ID3040RM-00C-NNN(国内标配)",
           "code": "313202863",
           "description": "4MP，卷帘快门，无镜头，无自带光源",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -6224,7 +6724,7 @@
           "name": "MV-ID3040RM-00C-NNN(国内中性)",
           "code": "313203012",
           "description": "4MP，卷帘快门，无镜头，无自带光源",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -6234,7 +6734,7 @@
           "name": "MV-ID3060RM-08M-RBN(国内标配)",
           "code": "313202810",
           "description": "6MP，8mm镜头，4颗红色LED，半偏镜头罩，机械调焦",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -6244,7 +6744,7 @@
           "name": "MV-ID3060RM-08M-RBN(国内中性)",
           "code": "313202813",
           "description": "6MP，8mm镜头，4颗红色LED，半偏镜头罩，机械调焦",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -6254,7 +6754,7 @@
           "name": "MV-ID3060RM-12M-RBN(国内标配)",
           "code": "313202530",
           "description": "6MP，12mm镜头，4颗红色LED，半偏镜头罩，机械调焦",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -6264,7 +6764,7 @@
           "name": "MV-ID3060RM-12M-RBN(国内中性)",
           "code": "313202540",
           "description": "6MP，12mm镜头，4颗红色LED，半偏镜头罩，机械调焦",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -6274,7 +6774,7 @@
           "name": "MV-ID3060RM-16M-RBN(国内标配)",
           "code": "313202811",
           "description": "6MP，16mm镜头，4颗红色LED，半偏镜头罩，机械调焦",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -6284,7 +6784,47 @@
           "name": "MV-ID3060RM-16M-RBN(国内中性)",
           "code": "313202814",
           "description": "6MP，16mm镜头，4颗红色LED，半偏镜头罩，机械调焦",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
+        },
+        {
+          "kind": "model",
+          "type": "主机",
+          "category": "ID3000XM系列",
+          "series": "ID3060RM系列",
+          "name": "MV-ID3060RM-16M-WHN(国内标配)",
+          "code": "313203648",
+          "description": "6MP，16mm镜头，20颗高亮白光，全透镜头罩，机械调焦，网口型号",
+          "remark": "不配线缆，需额外下单"
+        },
+        {
+          "kind": "model",
+          "type": "主机",
+          "category": "ID3000XM系列",
+          "series": "ID3060RM系列",
+          "name": "MV-ID3060RM-16M-WHN(国内中性)",
+          "code": "313203678",
+          "description": "6MP，16mm镜头，20颗高亮白光，全透镜头罩，机械调焦，网口型号",
+          "remark": "不配线缆，需额外下单"
+        },
+        {
+          "kind": "model",
+          "type": "主机",
+          "category": "ID3000XM系列",
+          "series": "ID3060RM系列",
+          "name": "MV-ID3060RM-16M-WHP(国内标配)",
+          "code": "313203650",
+          "description": "6MP，16mm镜头，20颗高亮白光，全偏镜头罩，机械调焦，网口型号",
+          "remark": "不配线缆，需额外下单"
+        },
+        {
+          "kind": "model",
+          "type": "主机",
+          "category": "ID3000XM系列",
+          "series": "ID3060RM系列",
+          "name": "MV-ID3060RM-16M-WHP(国内中性)",
+          "code": "313203690",
+          "description": "6MP，16mm镜头，20颗高亮白光，全偏镜头罩，机械调焦，网口型号",
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -6294,7 +6834,7 @@
           "name": "MV-ID3060RM-25M-RBN(国内标配)",
           "code": "313202812",
           "description": "6MP，25mm镜头，4颗红色LED，半偏镜头罩，机械调焦",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -6304,7 +6844,47 @@
           "name": "MV-ID3060RM-25M-RBN(国内中性)",
           "code": "313202815",
           "description": "6MP，25mm镜头，4颗红色LED，半偏镜头罩，机械调焦",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
+        },
+        {
+          "kind": "model",
+          "type": "主机",
+          "category": "ID3000XM系列",
+          "series": "ID3060RM系列",
+          "name": "MV-ID3060RM-25M-WHN(国内标配)",
+          "code": "313203317",
+          "description": "6MP，25mm镜头，20颗高亮白光，全透镜头罩，机械调焦，网口型号",
+          "remark": "不配线缆，需额外下单"
+        },
+        {
+          "kind": "model",
+          "type": "主机",
+          "category": "ID3000XM系列",
+          "series": "ID3060RM系列",
+          "name": "MV-ID3060RM-25M-WHN(国内中性)",
+          "code": "313203605",
+          "description": "6MP，25mm镜头，20颗高亮白光，全透镜头罩，机械调焦，网口型号",
+          "remark": "不配线缆，需额外下单"
+        },
+        {
+          "kind": "model",
+          "type": "主机",
+          "category": "ID3000XM系列",
+          "series": "ID3060RM系列",
+          "name": "MV-ID3060RM-25M-WHP(国内标配)",
+          "code": "313203646",
+          "description": "6MP，25mm镜头，20颗高亮白光，全偏镜头罩，机械调焦，网口型号",
+          "remark": "不配线缆，需额外下单"
+        },
+        {
+          "kind": "model",
+          "type": "主机",
+          "category": "ID3000XM系列",
+          "series": "ID3060RM系列",
+          "name": "MV-ID3060RM-25M-WHP(国内中性)",
+          "code": "313203687",
+          "description": "6MP，25mm镜头，20颗高亮白光，全偏镜头罩，机械调焦，网口型号",
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -6314,7 +6894,7 @@
           "name": "MV-ID3060RM-00C-NNN(国内标配)",
           "code": "313202862",
           "description": "6MP，卷帘快门，无镜头，无自带光源",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -6324,7 +6904,7 @@
           "name": "MV-ID3060RM-00C-NNN(国内中性)",
           "code": "313203010",
           "description": "6MP，卷帘快门，无镜头，无自带光源",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "accessory",
@@ -6650,6 +7230,56 @@
           "kind": "accessory",
           "type": "灯板",
           "category": "灯板",
+          "series": "扩展光源高亮白光灯板",
+          "name": "MV-26050(V1.0)-W",
+          "code": "202409058",
+          "description": "20颗高亮白光灯板，色温6500K，适配ID2000XM/ID3000XM扩展光源型号配置",
+          "remark": "扩展光源型号标配"
+        },
+        {
+          "kind": "accessory",
+          "type": "灯板",
+          "category": "灯板",
+          "series": "扩展光源高亮红光灯板",
+          "name": "MV-26050(V1.0)-R",
+          "code": "202409494",
+          "description": "20颗高亮红光灯板，光源波长620nm~630nm，适配ID2000XM/ID3000XM扩展光源型号配置",
+          "remark": "删除：202409058，添加：202409494"
+        },
+        {
+          "kind": "accessory",
+          "type": "灯板",
+          "category": "灯板",
+          "series": "扩展光源高亮蓝光灯板",
+          "name": "MV-26050(V1.0)-B",
+          "code": "202410018",
+          "description": "20颗高亮蓝光灯板，光源波长465nm~475nm，适配ID2000XM/ID3000XM扩展光源型号配置",
+          "remark": "删除：202409058，添加：202410018"
+        },
+        {
+          "kind": "accessory",
+          "type": "灯板",
+          "category": "灯板",
+          "series": "扩展光源高亮红外灯板",
+          "name": "MV-26050(V1.0)-IR",
+          "code": "202410440",
+          "description": "20颗高亮红外光灯板，光源波长850nm，适配ID2000XM/ID3000XM扩展光源型号配置",
+          "remark": "删除：202409058，添加：202410440"
+        },
+        {
+          "kind": "accessory",
+          "type": "灯板",
+          "category": "灯板",
+          "series": "扩展光源高亮紫外灯板",
+          "name": "MV-26050(V1.0)-UV",
+          "code": "202410463",
+          "description": "20颗高亮紫外光灯板，光源波长365nm，适配ID2000XM/ID3000XM扩展光源型号配置",
+          "remark": "删除：202409058，添加：202410463"
+        },
+        {
+          "kind": "accessory",
+          "type": "灯板",
+          "category": "灯板",
           "series": "ID3000XM红光灯板",
           "name": "MV-25194(V1.0)-R-W",
           "code": "202404629",
@@ -6780,6 +7410,86 @@
           "kind": "accessory",
           "type": "镜头罩",
           "category": "镜头罩",
+          "series": "扩展光源半偏镜头罩",
+          "name": "MV-IDA-CL-A-WHP-TOF上盖点胶组件/半偏/透镜1",
+          "code": "202409499",
+          "description": "扩展光源半偏镜头罩，适配12/16/25mm焦距段的ID2000XM/ID3000XM扩展光源型号配置",
+          "remark": "基于全透型号配置，删除：202409203，添加：202409499"
+        },
+        {
+          "kind": "accessory",
+          "type": "镜头罩",
+          "category": "镜头罩",
+          "series": "扩展光源半偏镜头罩",
+          "name": "MV-IDA-CL-A-WHN-TOF上盖点胶组件/半偏/透镜3",
+          "code": "202410691",
+          "description": "扩展光源半偏镜头罩，适配5/8mm焦距段的ID2000XM/ID3000XM扩展光源型号配置",
+          "remark": "基于全透型号配置，删除：202409203，添加：202410691"
+        },
+        {
+          "kind": "accessory",
+          "type": "镜头罩",
+          "category": "镜头罩",
+          "series": "扩展光源全偏镜头罩",
+          "name": "MV-IDA-CL-A-WHP-TOF上盖点胶组件/全偏/透镜1",
+          "code": "202409498",
+          "description": "扩展光源全偏镜头罩，适配12/16/25mm焦距段的ID2000XM/ID3000XM扩展光源型号配置",
+          "remark": "偏振型号标配"
+        },
+        {
+          "kind": "accessory",
+          "type": "镜头罩",
+          "category": "镜头罩",
+          "series": "扩展光源全偏镜头罩",
+          "name": "MV-IDA-CL-A-WHP-TOF上盖点胶组件/全偏/透镜3",
+          "code": "202410387",
+          "description": "扩展光源全偏镜头罩，适配5/8mm焦距段的ID2000XM/ID3000XM扩展光源型号配置",
+          "remark": "基于全透型号配置，删除：202409203，添加：202410387"
+        },
+        {
+          "kind": "accessory",
+          "type": "镜头罩",
+          "category": "镜头罩",
+          "series": "扩展光源全透镜头罩",
+          "name": "MV-IDA-CL-A-WHN-TOF上盖点胶组件/全透/透镜1",
+          "code": "202409203",
+          "description": "扩展光源全透镜头罩，适配12/16/25mm焦距段的ID2000XM/ID3000XM扩展光源型号配置",
+          "remark": "全透型号标配"
+        },
+        {
+          "kind": "accessory",
+          "type": "镜头罩",
+          "category": "镜头罩",
+          "series": "扩展光源全透镜头罩",
+          "name": "MV-IDA-CL-A-WHN-TOF上盖点胶组件/全透/透镜3",
+          "code": "202410099",
+          "description": "扩展光源全透镜头罩，适配5/8mm焦距段的ID2000XM/ID3000XM扩展光源型号配置",
+          "remark": "基于全透型号配置，删除：202409203，添加：202410099"
+        },
+        {
+          "kind": "accessory",
+          "type": "镜头罩",
+          "category": "镜头罩",
+          "series": "扩展光源红外镜头罩",
+          "name": "MV-IDA-CL-A-IRHN-TOF上盖点胶组件/全透/透镜1",
+          "code": "202410512",
+          "description": "扩展光源红外镜头罩，适配12/16/25mm焦距段的ID2000XM/ID3000XM扩展光源型号配置，5/8mm焦距段的组件待建",
+          "remark": "基于全透型号配置，删除：202409203，添加：202410512"
+        },
+        {
+          "kind": "accessory",
+          "type": "镜头罩",
+          "category": "镜头罩",
+          "series": "扩展光源紫外镜头罩",
+          "name": "MV-IDA-CL-A-UV365HN565-TOF上盖点胶组件",
+          "code": "202410504",
+          "description": "扩展光源紫外镜头罩，适配5/8/12/16/25mm焦距段的ID2000XM/ID3000XM扩展光源型号配置",
+          "remark": "基于全透型号配置，删除：202409203，添加：202410504"
+        },
+        {
+          "kind": "accessory",
+          "type": "镜头罩",
+          "category": "镜头罩",
           "series": "ID3000XM半偏镜头罩",
           "name": "V-读码器018-上盖3点胶组件/半偏振",
           "code": "202408451",
@@ -6901,6 +7611,16 @@
           "type": "镜头",
           "category": "镜头",
           "series": "M12镜头",
+          "name": "BHYB0640-12S",
+          "code": "102204520",
+          "description": "焦距6mm，光圈F4.0，一千两百万像素，M12接口镜头",
+          "remark": "无法配置下单，仅用于临时更换测试"
+        },
+        {
+          "kind": "accessory",
+          "type": "镜头",
+          "category": "镜头",
+          "series": "M12镜头",
           "name": "BHYB0856-12S",
           "code": "102203387",
           "description": "焦距8mm，光圈F5.6，六百万像素，M12接口镜头",
@@ -6978,9 +7698,9 @@
         },
         {
           "kind": "accessory",
-          "type": "红色全透拓展光源",
+          "type": "红色全透扩展光源",
           "category": "扩展配件",
-          "series": "红色全透拓展光源",
+          "series": "红色全透扩展光源",
           "name": "MV-IDA-CCL-A-RHN-TOF(全球通中性)",
           "code": "310103296",
           "description": "红色20颗补光灯，全透镜头罩，亮度最大可达自带光源的2.5倍以上，仅适配ID3000XM V3.0/RM机械型号使用",
@@ -6988,9 +7708,9 @@
         },
         {
           "kind": "accessory",
-          "type": "红色偏振拓展光源",
+          "type": "红色偏振扩展光源",
           "category": "扩展配件",
-          "series": "红色偏振拓展光源",
+          "series": "红色偏振扩展光源",
           "name": "MV-IDA-CCL-A-RHP-TOF(全球通中性)",
           "code": "310103297",
           "description": "红色20颗补光灯，偏振镜头罩，亮度最大可达自带光源的2.5倍以上，仅适配ID3000XM V3.0/RM机械型号使用",
@@ -6998,9 +7718,9 @@
         },
         {
           "kind": "accessory",
-          "type": "白色全透拓展光源",
+          "type": "白色全透扩展光源",
           "category": "扩展配件",
-          "series": "白色全透拓展光源",
+          "series": "白色全透扩展光源",
           "name": "MV-IDA-CCL-A-WHN-TOF(全球通中性)",
           "code": "310103169",
           "description": "白色20颗补光灯，全透镜头罩，亮度最大可达自带光源的2.5倍以上，仅适配ID3000XM V3.0/RM机械型号使用",
@@ -7008,9 +7728,9 @@
         },
         {
           "kind": "accessory",
-          "type": "白色偏振拓展光源",
+          "type": "白色偏振扩展光源",
           "category": "扩展配件",
-          "series": "白色偏振拓展光源",
+          "series": "白色偏振扩展光源",
           "name": "MV-IDA-CCL-A-WHP-TOF(全球通中性)",
           "code": "310103284",
           "description": "白色20颗补光灯，偏振镜头罩，亮度最大可达自带光源的2.5倍以上，仅适配ID3000XM V3.0/RM机械型号使用",
@@ -7018,9 +7738,9 @@
         },
         {
           "kind": "accessory",
-          "type": "蓝色全透拓展光源",
+          "type": "蓝色全透扩展光源",
           "category": "扩展配件",
-          "series": "蓝色全透拓展光源",
+          "series": "蓝色全透扩展光源",
           "name": "MV-IDA-CCL-A-BHN-TOF(全球通中性)",
           "code": "310103336",
           "description": "蓝色20颗补光灯，全透镜头罩，亮度最大可达自带光源的2.5倍以上，仅适配ID3000XM V3.0/RM机械型号使用",
@@ -7028,12 +7748,32 @@
         },
         {
           "kind": "accessory",
-          "type": "蓝色偏振拓展光源",
+          "type": "蓝色偏振扩展光源",
           "category": "扩展配件",
-          "series": "蓝色偏振拓展光源",
+          "series": "蓝色偏振扩展光源",
           "name": "MV-IDA-CCL-A-BHP-TOF(全球通中性)",
           "code": "310103337",
           "description": "蓝色20颗补光灯，偏振镜头罩，亮度最大可达自带光源的2.5倍以上，仅适配ID3000XM V3.0/RM机械型号使用",
+          "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "红外扩展光源",
+          "category": "扩展配件",
+          "series": "红外扩展光源",
+          "name": "MV-IDA-CCL-A-IRHN-TOF(全球通中性)",
+          "code": "310103424",
+          "description": "红外20颗补光灯，红外专用镜头罩，亮度最大可达自带光源的2.5倍以上，仅适配ID3000XM V3.0/RM机械型号使用",
+          "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "紫外扩展光源",
+          "category": "扩展配件",
+          "series": "紫外扩展光源",
+          "name": "MV-IDA-CCL-A-UV365HN565-TOF(全球通中性)",
+          "code": "310103426",
+          "description": "紫外20颗补光灯，紫外专用镜头罩，亮度最大可达自带光源的2.5倍以上，仅适配ID3000XM V3.0/RM机械型号使用",
           "remark": ""
         },
         {
@@ -7054,6 +7794,16 @@
           "name": "泡棉EPE-ID2000XM/ID3000XM",
           "code": "194407130",
           "description": "192X140X80,ID3000XM读码器EPE，适配ID2000XM/ID3000XM系列",
+          "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "泡棉EPE",
+          "category": "扩展配件",
+          "series": "泡棉EPE",
+          "name": "泡棉EPE-ID2000XM/ID3000XM扩展光源",
+          "code": "194411916",
+          "description": "192×140×80,机器视觉2000X/3000X扩展光源整机-EPE，适配ID2000XM/ID3000XM扩展光源整机系列",
           "remark": ""
         },
         {
@@ -7115,12 +7865,22 @@
           "code": "194200851",
           "description": "防尘袋-31(370X180)",
           "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "防尘袋",
+          "category": "扩展配件",
+          "series": "防尘袋",
+          "name": "透明PE防尘袋",
+          "code": "194200010",
+          "description": "防尘袋6/250mm*145mm，扩展光源型号专用",
+          "remark": ""
         }
       ]
     },
     {
       "name": "ID5000M系列",
-      "count": 131,
+      "count": 134,
       "rows": [
         {
           "kind": "model",
@@ -7550,7 +8310,7 @@
           "name": "MV-ID5250PM-00C-NNN(国内标配)V2.0",
           "code": "313201792",
           "description": "25MP，全局快门，无镜头，无自带光源",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -7560,7 +8320,7 @@
           "name": "MV-ID5250PM-00C-NNN(国内中性)V2.0",
           "code": "313201793",
           "description": "25MP，全局快门，无镜头，无自带光源",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "accessory",
@@ -7929,8 +8689,8 @@
           "series": "红外灯板-14灯珠",
           "name": "MV-IDA-L-14-55-55-IR(国内中性)",
           "code": "310100792",
-          "description": "14颗粒LED红外光，光源波长850nm，仅适配14灯珠款",
-          "remark": "删除：202403882，添加：202402649，更换红外灯板；删除：202402547，添加：202402542，更换全透镜头罩"
+          "description": "14颗粒LED红外光，光源波长850nm，仅适配14灯珠款，通常搭配红外全透/偏振镜头罩使用",
+          "remark": "删除：202403882，添加：202402649"
         },
         {
           "kind": "accessory",
@@ -7940,7 +8700,7 @@
           "name": "MV-IDA-L-14-55-55-UV(国内中性)",
           "code": "310102554",
           "description": "14颗粒LED紫外光，光源波长360nm~370nm，紫外光会损伤皮肤、眼睛等，请避免长时间接触！！仅适配14灯珠款",
-          "remark": "删除数量2：191300506；删除：202403882，添加：202407522；删除：202402547，添加：202402542；备注上线需要ME联系项目经理修改维护对应的高清ID"
+          "remark": "删除数量2：191300506；删除：202403882，添加：202407522；备注上线需要ME联系项目经理修改维护对应的高清ID"
         },
         {
           "kind": "accessory",
@@ -7960,7 +8720,7 @@
           "name": "MV-IDA-L-8-68-68-R(国内中性)",
           "code": "310100455",
           "description": "8颗粒LED红光，光源波长620nm~630nm，仅适配ID5060M",
-          "remark": "删除：202401337，添加：202401329"
+          "remark": "基于白光型号配置，删除：202401337，添加：202401329"
         },
         {
           "kind": "accessory",
@@ -7970,7 +8730,7 @@
           "name": "MV-IDA-L-8-68-68-B(国内中性)",
           "code": "310100457",
           "description": "8颗粒LED蓝光，光源波长465nm~475nm，仅适配ID5060M",
-          "remark": "删除：202401337，添加：202401338"
+          "remark": "基于白光型号配置，删除：202401337，添加：202401338"
         },
         {
           "kind": "accessory",
@@ -7980,7 +8740,7 @@
           "name": "MV-IDA-L-8-68-68-IR(国内中性)",
           "code": "310100456",
           "description": "8颗粒LED红外，光源波长850nm，仅适配ID5060M",
-          "remark": "删除：202401337，添加：202401610"
+          "remark": "基于白光型号配置，删除：202401337，添加：202401610"
         },
         {
           "kind": "accessory",
@@ -7989,7 +8749,7 @@
           "series": "半偏镜头罩-14灯珠",
           "name": "MV-IDA-C-Y-62-62-HP(国内中性)",
           "code": "310100787",
-          "description": "ID3013PM/ID3050PM/ID5050M半偏镜头罩",
+          "description": "ID3013PM/ID3050PM/ID5050M半偏镜头罩，波长400~700nm",
           "remark": "半成品物料：202402547（下配置订单请备注半成品物料号）"
         },
         {
@@ -7999,7 +8759,7 @@
           "series": "全偏镜头罩-14灯珠",
           "name": "MV-IDA-C-Y-62-62-P(国内中性)",
           "code": "310100785",
-          "description": "ID3013PM/ID3050PM/ID5050M全偏镜头罩",
+          "description": "ID3013PM/ID3050PM/ID5050M全偏镜头罩，波长400~700nm",
           "remark": "删除：202402547，添加：202402673"
         },
         {
@@ -8009,7 +8769,7 @@
           "series": "全透镜头罩-14灯珠",
           "name": "MV-IDA-C-Y-62-62-T(国内中性)",
           "code": "310100788",
-          "description": "ID3013PM/ID3050PM/ID5050M全透镜头罩",
+          "description": "ID3013PM/ID3050PM/ID5050M全透镜头罩，波长380~1100nm；可搭配紫外灯板使用，适合荧光反应激发位白光的场景",
           "remark": "删除：202402547，添加：202402542"
         },
         {
@@ -8019,18 +8779,28 @@
           "series": "扩散镜头罩-14灯珠",
           "name": "MV-IDA-C-Y-62-62-K(国内中性)",
           "code": "310101825",
-          "description": "ID3013PM/ID3050PM/ID5050M扩散镜头罩",
+          "description": "ID3013PM/ID3050PM/ID5050M扩散镜头罩，波长400~700nm",
           "remark": "删除：202402547，添加：202404885"
         },
         {
           "kind": "accessory",
           "type": "镜头罩",
           "category": "镜头罩",
-          "series": "长波通镜头罩-14灯珠",
+          "series": "红外全透镜头罩-14灯珠",
           "name": "MV-IDA-C-Y-62-62-IR775(国内中性)",
           "code": "310102605",
-          "description": "ID3013PM/ID3050PM/ID5050M长波通镜头罩，775nm长波通，用于屏蔽工厂内部环境光干扰，通常搭配红外灯板使用",
+          "description": "ID3013PM/ID3050PM/ID5050M红外全透镜头罩，波长775~1100nm，用于屏蔽工厂内部环境光干扰，通常搭配红外灯板使用",
           "remark": "删除：202402547，添加：202407776"
+        },
+        {
+          "kind": "accessory",
+          "type": "镜头罩",
+          "category": "镜头罩",
+          "series": "红外偏振镜头罩-14灯珠",
+          "name": "MV-IDA-C-Y-62-62-IRP(全球通中性)",
+          "code": "310103389",
+          "description": "ID3013PM/ID3050PM/ID5050M红外偏振镜头罩，波长850nm，用于屏蔽工厂内部环境光干扰，通常搭配红外灯板使用",
+          "remark": "删除：202402547，添加：202410344"
         },
         {
           "kind": "accessory",
@@ -8039,7 +8809,7 @@
           "series": "紫外T565镜头罩-14灯珠",
           "name": "MV-IDA-C-Y-62-62-T565nm(国内中性)",
           "code": "310103225",
-          "description": "ID3013PM/ID3050PM/ID5050M紫外T565镜头罩，过滤565nm以下波段光源，通常搭配紫外灯板使用，用于提升隐形码的对比度",
+          "description": "ID3013PM/ID3050PM/ID5050M紫外T565镜头罩，波长565~1100nm，通常搭配紫外灯板使用，适合荧光反应激发位红光的场景，用于提升隐形码的对比度",
           "remark": "删除：202402547，添加：202409870"
         },
         {
@@ -8069,7 +8839,7 @@
           "series": "ID5060M全透镜头罩",
           "name": "MV-IDA-C-N-78-78-T",
           "code": "190240954",
-          "description": "ID5060M全透镜头罩",
+          "description": "ID5060M全透镜头罩，波长380~1100nm",
           "remark": ""
         },
         {
@@ -8079,7 +8849,7 @@
           "series": "ID5060M全偏镜头罩",
           "name": "MV-IDA-C-N-78-78-P",
           "code": "310100454",
-          "description": "ID5060M全偏镜头罩",
+          "description": "ID5060M全偏镜头罩，波长400~700nm",
           "remark": "删除：190240954，添加：190219579"
         },
         {
@@ -8089,7 +8859,7 @@
           "series": "ID5060M扩散镜头罩",
           "name": "MV-IDA-C-N-78-78-K",
           "code": "310102438",
-          "description": "ID5060M扩散镜头罩",
+          "description": "ID5060M扩散镜头罩，波长400~700nm",
           "remark": "删除：190240954，添加：102203992"
         },
         {
@@ -8099,7 +8869,7 @@
           "series": "ID5060M偏振扩散镜头罩",
           "name": "MV-IDA-C-N-78-78-PK",
           "code": "102205250",
-          "description": "ID5060M偏振扩散镜头罩",
+          "description": "ID5060M偏振扩散镜头罩，波长400~700nm",
           "remark": "删除：190240954，添加：102205250"
         },
         {
@@ -8221,6 +8991,16 @@
           "code": "310102036",
           "description": "50mm焦距，12MP分辨率镜头，1.1‘’，F2.8，C接口",
           "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "镜头",
+          "category": "镜头",
+          "series": "M12镜头",
+          "name": "BHYB0640-12S",
+          "code": "102204520",
+          "description": "焦距6mm，光圈F4.0，一千两百万像素，M12接口镜头",
+          "remark": "无法配置下单，仅用于临时更换测试"
         },
         {
           "kind": "accessory",
@@ -8387,9 +9167,19 @@
           "type": "泡棉EPE",
           "category": "扩展配件",
           "series": "泡棉EPE",
+          "name": "泡棉EPE-ID5250PM",
+          "code": "194404025",
+          "description": "203x172x110 机器视觉 读码器 EPE，适配ID5250PM系列",
+          "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "泡棉EPE",
+          "category": "扩展配件",
+          "series": "泡棉EPE",
           "name": "泡棉EPE-ID5000M-00C",
           "code": "194410044",
-          "description": "203X172X110,机器视觉 ID5120读码器 线缆 EPE，适配ID5000M-00C系列",
+          "description": "203X172X110,机器视觉 读码器 线缆 EPE，适配ID5000M-00C系列",
           "remark": ""
         },
         {
@@ -8436,7 +9226,7 @@
     },
     {
       "name": "ID5000XM系列",
-      "count": 125,
+      "count": 126,
       "rows": [
         {
           "kind": "model",
@@ -8446,7 +9236,7 @@
           "name": "MV-ID5050XM-08M-RBN(国内标配)V2.0",
           "code": "313202289",
           "description": "5MP，8mm镜头，8颗红色LED，半偏镜头罩，机械调焦，带OLED屏",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -8456,7 +9246,7 @@
           "name": "MV-ID5050XM-08M-RBN(国内中性)V2.0",
           "code": "313202545",
           "description": "5MP，8mm镜头，8颗红色LED，半偏镜头罩，机械调焦，带OLED屏",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -8466,7 +9256,7 @@
           "name": "MV-ID5050XM-12M-RBN(国内标配)V2.0",
           "code": "313202290",
           "description": "5MP，12mm镜头，8颗红色LED，半偏镜头罩，机械调焦，带OLED屏",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -8476,7 +9266,7 @@
           "name": "MV-ID5050XM-12M-RBN(国内中性)V2.0",
           "code": "313202547",
           "description": "5MP，12mm镜头，8颗红色LED，半偏镜头罩，机械调焦，带OLED屏",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -8486,7 +9276,7 @@
           "name": "MV-ID5050XM-16M-RBN(国内标配)V2.0",
           "code": "313202291",
           "description": "5MP，16mm镜头，8颗红色LED，半偏镜头罩，机械调焦，带OLED屏",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -8496,7 +9286,7 @@
           "name": "MV-ID5050XM-16M-RBN(国内中性)V2.0",
           "code": "313202549",
           "description": "5MP，16mm镜头，8颗红色LED，半偏镜头罩，机械调焦，带OLED屏",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -8506,7 +9296,7 @@
           "name": "MV-ID5050XM-25M-RBN(国内标配)V2.0",
           "code": "313202292",
           "description": "5MP，25mm镜头，8颗红色LED，半偏镜头罩，机械调焦，带OLED屏",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -8516,7 +9306,7 @@
           "name": "MV-ID5050XM-25M-RBN(国内中性)V2.0",
           "code": "313202551",
           "description": "5MP，25mm镜头，8颗红色LED，半偏镜头罩，机械调焦，带OLED屏",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -8526,7 +9316,7 @@
           "name": "MV-ID5050XM-08L-RBN(国内标配)V2.0",
           "code": "313202293",
           "description": "5MP，8mm镜头，8颗红色LED，半偏镜头罩，液态调焦，带OLED屏",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -8536,7 +9326,7 @@
           "name": "MV-ID5050XM-08L-RBN(国内中性)V2.0",
           "code": "313202553",
           "description": "5MP，8mm镜头，8颗红色LED，半偏镜头罩，液态调焦，带OLED屏",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -8546,7 +9336,7 @@
           "name": "MV-ID5050XM-12L-RBN(国内标配)V2.0",
           "code": "313202294",
           "description": "5MP，12mm镜头，8颗红色LED，半偏镜头罩，液态调焦，带OLED屏",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -8556,7 +9346,7 @@
           "name": "MV-ID5050XM-12L-RBN(国内中性)V2.0",
           "code": "313202557",
           "description": "5MP，12mm镜头，8颗红色LED，半偏镜头罩，液态调焦，带OLED屏",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -8566,7 +9356,7 @@
           "name": "MV-ID5050XM-16L-RBN(国内标配)V2.0",
           "code": "313202295",
           "description": "5MP，16mm镜头，8颗红色LED，半偏镜头罩，液态调焦，带OLED屏",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -8576,7 +9366,7 @@
           "name": "MV-ID5050XM-16L-RBN(国内中性)V2.0",
           "code": "313202555",
           "description": "5MP，16mm镜头，8颗红色LED，半偏镜头罩，液态调焦，带OLED屏",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -8586,7 +9376,7 @@
           "name": "MV-ID5050XM-00C-NNN(国内标配)",
           "code": "313202673",
           "description": "5MP，全局快门，无镜头，无自带光源",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -8596,7 +9386,7 @@
           "name": "MV-ID5050XM-00C-NNN(国内中性)",
           "code": "313202674",
           "description": "5MP，全局快门，无镜头，无自带光源",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -8605,8 +9395,8 @@
           "series": "ID5050XM系列V2.0",
           "name": "MV-ID5050XM-08M-XBN(国内标配)",
           "code": "313202951",
-          "description": "多色型号，5MP，8mm镜头，8颗四色光源(红/绿/蓝/白)，全透镜头罩，机械调焦，带OLED屏",
-          "remark": ""
+          "description": "多色型号，5MP，8mm镜头，8颗四色光源(红/绿/蓝/白)，全偏镜头罩，机械调焦，带OLED屏",
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -8615,8 +9405,8 @@
           "series": "ID5050XM系列V2.0",
           "name": "MV-ID5050XM-08M-XBN(国内中性)",
           "code": "313203201",
-          "description": "多色型号，5MP，8mm镜头，8颗四色光源(红/绿/蓝/白)，全透镜头罩，机械调焦，带OLED屏",
-          "remark": ""
+          "description": "多色型号，5MP，8mm镜头，8颗四色光源(红/绿/蓝/白)，全偏镜头罩，机械调焦，带OLED屏",
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -8626,7 +9416,7 @@
           "name": "MV-ID5050XM-16M-BVS(国内标配)",
           "code": "313203301",
           "description": "条码验证器，5MP，16mm镜头，搭配专用光源(红色)，四象限分控照明，照明区分为30°、45°、同轴光",
-          "remark": "推荐搭配条码验证器支架使用，在安装板配件中选择"
+          "remark": "推荐搭配条码验证器支架使用，在安装板配件中选择，不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -8636,7 +9426,7 @@
           "name": "MV-ID5050XM-16M-BVS(国内中性)",
           "code": "313203302",
           "description": "条码验证器，5MP，16mm镜头，搭配专用光源(红色)，四象限分控照明，照明区分为30°、45°、同轴光",
-          "remark": "推荐搭配条码验证器支架使用，在安装板配件中选择"
+          "remark": "推荐搭配条码验证器支架使用，在安装板配件中选择，不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -8646,7 +9436,7 @@
           "name": "MV-ID5050XM-25M-BVS(国内标配)",
           "code": "313203303",
           "description": "条码验证器，5MP，25mm镜头，搭配专用光源(红色)，四象限分控照明，照明区分为30°、45°、同轴光",
-          "remark": "推荐搭配条码验证器支架使用，在安装板配件中选择"
+          "remark": "推荐搭配条码验证器支架使用，在安装板配件中选择，不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -8656,7 +9446,7 @@
           "name": "MV-ID5050XM-25M-BVS(国内中性)",
           "code": "313203304",
           "description": "条码验证器，5MP，25mm镜头，搭配专用光源(红色)，四象限分控照明，照明区分为30°、45°、同轴光",
-          "remark": "推荐搭配条码验证器支架使用，在安装板配件中选择"
+          "remark": "推荐搭配条码验证器支架使用，在安装板配件中选择，不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -8666,7 +9456,7 @@
           "name": "MV-ID5120XM-00C-NNN(国内标配)",
           "code": "313202675",
           "description": "12MP，全局快门，无镜头，无自带光源",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -8676,7 +9466,7 @@
           "name": "MV-ID5120XM-00C-NNN(国内中性)",
           "code": "313202676",
           "description": "12MP，全局快门，无镜头，无自带光源",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -8686,7 +9476,7 @@
           "name": "MV-ID5120RM-08M-RBN(国内标配)",
           "code": "313202900",
           "description": "12MP，8mm镜头，8颗红色LED，半偏镜头罩，机械调焦，带OLED屏",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -8696,7 +9486,7 @@
           "name": "MV-ID5120RM-08M-RBN(国内中性)",
           "code": "313202990",
           "description": "12MP，8mm镜头，8颗红色LED，半偏镜头罩，机械调焦，带OLED屏",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -8706,7 +9496,7 @@
           "name": "MV-ID5120RM-12M-RBN(国内标配)",
           "code": "313202901",
           "description": "12MP，12mm镜头，8颗红色LED，半偏镜头罩，机械调焦，带OLED屏",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -8716,7 +9506,7 @@
           "name": "MV-ID5120RM-12M-RBN(国内中性)",
           "code": "313202996",
           "description": "12MP，12mm镜头，8颗红色LED，半偏镜头罩，机械调焦，带OLED屏",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -8726,7 +9516,7 @@
           "name": "MV-ID5120RM-16M-RBN(国内标配)",
           "code": "313202902",
           "description": "12MP，16mm镜头，8颗红色LED，半偏镜头罩，机械调焦，带OLED屏",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -8736,7 +9526,7 @@
           "name": "MV-ID5120RM-16M-RBN(国内中性)",
           "code": "313203002",
           "description": "12MP，16mm镜头，8颗红色LED，半偏镜头罩，机械调焦，带OLED屏",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -8746,7 +9536,7 @@
           "name": "MV-ID5120RM-25M-RBN(国内标配)",
           "code": "313202903",
           "description": "12MP，25mm镜头，8颗红色LED，半偏镜头罩，机械调焦，带OLED屏",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -8756,7 +9546,7 @@
           "name": "MV-ID5120RM-25M-RBN(国内中性)",
           "code": "313203005",
           "description": "12MP，25mm镜头，8颗红色LED，半偏镜头罩，机械调焦，带OLED屏",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -8766,7 +9556,7 @@
           "name": "MV-ID5120RM-08L-RBN(国内标配)",
           "code": "313202904",
           "description": "12MP，8mm镜头，8颗红色LED，半偏镜头罩，液态调焦，带OLED屏",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -8776,7 +9566,7 @@
           "name": "MV-ID5120RM-08L-RBN(国内中性)",
           "code": "313202954",
           "description": "12MP，8mm镜头，8颗红色LED，半偏镜头罩，液态调焦，带OLED屏",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -8786,7 +9576,7 @@
           "name": "MV-ID5120RM-12L-RBN(国内标配)",
           "code": "313202905",
           "description": "12MP，12mm镜头，8颗红色LED，半偏镜头罩，液态调焦，带OLED屏",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -8796,7 +9586,7 @@
           "name": "MV-ID5120RM-12L-RBN(国内中性)",
           "code": "313202993",
           "description": "12MP，12mm镜头，8颗红色LED，半偏镜头罩，液态调焦，带OLED屏",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -8806,7 +9596,7 @@
           "name": "MV-ID5120RM-16L-RBN(国内标配)",
           "code": "313202906",
           "description": "12MP，16mm镜头，8颗红色LED，半偏镜头罩，液态调焦，带OLED屏",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -8816,7 +9606,7 @@
           "name": "MV-ID5120RM-16L-RBN(国内中性)",
           "code": "313202999",
           "description": "12MP，16mm镜头，8颗红色LED，半偏镜头罩，液态调焦，带OLED屏",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -8826,7 +9616,7 @@
           "name": "MV-ID5120RM-00C-NNN(国内标配)",
           "code": "313202899",
           "description": "12MP，卷帘快门，无镜头，无自带光源",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "model",
@@ -8836,7 +9626,7 @@
           "name": "MV-ID5120RM-00C-NNN(国内中性)",
           "code": "313203343",
           "description": "12MP，卷帘快门，无镜头，无自带光源",
-          "remark": ""
+          "remark": "不配线缆，需额外下单"
         },
         {
           "kind": "accessory",
@@ -9215,7 +10005,7 @@
           "series": "ID5000XM半偏镜头罩",
           "name": "MV-IDA-C-Y-41-56-H",
           "code": "202406694",
-          "description": "ID5000XM标配半偏镜头罩",
+          "description": "ID5000XR自动调焦款标配半偏镜头罩",
           "remark": ""
         },
         {
@@ -9225,7 +10015,7 @@
           "series": "ID5000XM全偏镜头罩",
           "name": "MV-IDA-C-Y-41-56-P(国内中性)",
           "code": "310102293",
-          "description": "ID5000XR全偏镜头罩",
+          "description": "ID5000XR全偏镜头罩，波长400~700nm",
           "remark": "删除：202406694，添加：202406695"
         },
         {
@@ -9235,7 +10025,7 @@
           "series": "ID5000XM全透镜头罩",
           "name": "MV-IDA-C-Y-41-56-T(国内中性)",
           "code": "310102294",
-          "description": "ID5000XR透明镜头罩",
+          "description": "ID5000XR透明镜头罩，波长380~1100nm",
           "remark": "删除：202406694，添加：202406696"
         },
         {
@@ -9363,6 +10153,16 @@
           "type": "镜头",
           "category": "镜头",
           "series": "M12镜头",
+          "name": "BHYB0640-12S",
+          "code": "102204520",
+          "description": "焦距6mm，光圈F4.0，一千两百万像素，M12接口镜头",
+          "remark": "无法配置下单，仅用于临时更换测试"
+        },
+        {
+          "kind": "accessory",
+          "type": "镜头",
+          "category": "镜头",
+          "series": "M12镜头",
           "name": "BHYB0856-12S",
           "code": "102203387",
           "description": "焦距8mm，光圈F5.6，六百万像素，M12接口镜头",
@@ -9405,7 +10205,7 @@
           "series": "ESD防护罩",
           "name": "MV-IDA-C-Y-41-56-ESD(国内中性)",
           "code": "310102292",
-          "description": "静电防护罩，复合IEC61340-5-1：2016防静电要求",
+          "description": "静电防护罩，复合IEC61340-5-1：2016防静电要求，适配ID5000XM/RM系列",
           "remark": ""
         },
         {
@@ -9762,7 +10562,7 @@
           "name": "MV-IDM-B08(国内标配)V3.0",
           "code": "313202264",
           "description": "B08一体机，200万像素，6mm机械调焦镜头，预设参数，即插即用;智能语音播报，高度可调(340~440mm)，默认360mm",
-          "remark": "一体化1m甩线"
+          "remark": ""
         },
         {
           "kind": "model",
@@ -9772,7 +10572,7 @@
           "name": "MV-IDM-B08(国内中性)V3.0",
           "code": "313202265",
           "description": "B08一体机，200万像素，6mm机械调焦镜头，预设参数，即插即用;智能语音播报，高度可调(340~440mm)，默认360mm",
-          "remark": "一体化1m甩线"
+          "remark": ""
         },
         {
           "kind": "model",
@@ -9782,7 +10582,7 @@
           "name": "MV-IDM-C08(国内标配)V3.0",
           "code": "313202269",
           "description": "C08一体机，200万像素，6mm机械调焦镜头，预设参数，即插即用;智能语音播报，高度可调(340~440mm)，默认380mm",
-          "remark": "一体化1m甩线"
+          "remark": ""
         },
         {
           "kind": "model",
@@ -9792,7 +10592,7 @@
           "name": "MV-IDM-C08(国内中性)V3.0",
           "code": "313202268",
           "description": "C08一体机，200万像素，6mm机械调焦镜头，预设参数，即插即用;智能语音播报，高度可调(340~440mm)，默认380mm",
-          "remark": "一体化1m甩线"
+          "remark": ""
         },
         {
           "kind": "model",
@@ -9802,7 +10602,7 @@
           "name": "MV-IDM-C09(国内标配)V3.0",
           "code": "313202273",
           "description": "C09一体机，400万像素，8mm机械调焦镜头，预设参数，即插即用;智能语音播报，高度可调(340~440mm)，默认380mm",
-          "remark": "一体化1m甩线"
+          "remark": ""
         },
         {
           "kind": "model",
@@ -9812,7 +10612,7 @@
           "name": "MV-IDM-C09(国内中性)V3.0",
           "code": "313202272",
           "description": "C09一体机，400万像素，8mm机械调焦镜头，预设参数，即插即用;智能语音播报，高度可调(340~440mm)，默认380mm",
-          "remark": "一体化1m甩线"
+          "remark": ""
         },
         {
           "kind": "model",
@@ -9822,7 +10622,7 @@
           "name": "MV-IDM-E10(V2.0)(国内标配)",
           "code": "313202208",
           "description": "E10一体机，600万像素，8mm机械调焦镜头，预设参数，即插即用;智能语音播报，高度可调(560~660mm)，默认580mm",
-          "remark": "一体化1m甩线"
+          "remark": ""
         },
         {
           "kind": "model",
@@ -9832,7 +10632,7 @@
           "name": "MV-IDM-E10(V2.0)(国内中性)",
           "code": "313202153",
           "description": "E10一体机，600万像素，8mm机械调焦镜头，预设参数，即插即用;智能语音播报，高度可调(560~660mm)，默认580mm",
-          "remark": "一体化1m甩线"
+          "remark": ""
         },
         {
           "kind": "model",
@@ -9842,7 +10642,7 @@
           "name": "MV-HY-MED-B08-PD(国内中性)V3.0",
           "code": "313202266",
           "description": "B08套包，200万像素，6mm机械调焦镜头，预设参数，即插即用;包含单机、接口板、扬声器、状态指示灯、按键、适配器，1.5m Type-C线缆",
-          "remark": "一体化1m甩线"
+          "remark": ""
         },
         {
           "kind": "model",
@@ -9852,7 +10652,7 @@
           "name": "MV-HY-MED-C08-PD(国内中性)V3.0",
           "code": "313202270",
           "description": "C08套包，200万像素，6mm机械调焦镜头，预设参数，即插即用;包含单机、接口板、扬声器、状态指示灯、按键、适配器，1.5m Type-C线缆",
-          "remark": "一体化1m甩线"
+          "remark": ""
         },
         {
           "kind": "model",
@@ -9862,7 +10662,7 @@
           "name": "MV-HY-MED-C09-PD(国内中性)V3.0",
           "code": "313202274",
           "description": "C09套包，400万像素，8mm机械调焦镜头，预设参数，即插即用;包含单机、接口板、扬声器、状态指示灯、按键、适配器，1.5m Type-C线缆",
-          "remark": "一体化1m甩线"
+          "remark": ""
         },
         {
           "kind": "model",
@@ -9872,7 +10672,7 @@
           "name": "MV-HY-MED-E10-PD(国内中性)V2.0",
           "code": "313202154",
           "description": "E10套包，600万像素，8mm机械调焦镜头，预设参数，即插即用;包含单机、接口板、扬声器、状态指示灯、按键、适配器，1.5m Type-C线缆",
-          "remark": "一体化1m甩线"
+          "remark": ""
         },
         {
           "kind": "accessory",
@@ -9881,7 +10681,7 @@
           "series": "电源适配器(圆头)",
           "name": "ADS-25FSG-19 24024EPCN",
           "code": "101702114",
-          "description": "适配器,ADS-26FSG-12 12024EPCN,国标,12V2A,Φ2.1",
+          "description": "ADS-25FSG-19 24024EPCN,国标,24V1A,Φ2.1",
           "remark": ""
         },
         {
@@ -11014,18 +11814,8 @@
     },
     {
       "name": "IDH手持读码器",
-      "count": 179,
+      "count": 205,
       "rows": [
-        {
-          "kind": "model",
-          "type": "主机",
-          "category": "IDH手持读码器",
-          "series": "IDH2000(P)有线款",
-          "name": "MV-IDH2000P/13SR/05RN/U(国内中性)",
-          "code": "313202410",
-          "description": "1.3MP，4.9mm焦距，标准距离，配备红/白/蓝三色光源，USB口型号",
-          "remark": "标准距离，U口有线"
-        },
         {
           "kind": "model",
           "type": "主机",
@@ -11041,8 +11831,8 @@
           "type": "主机",
           "category": "IDH手持读码器",
           "series": "IDH2000(P)有线款",
-          "name": "MV-IDH2000P/13NR/05RN/U(国内中性)",
-          "code": "313202409",
+          "name": "MV-IDH2000P/13SR/05RN/U(国内中性)",
+          "code": "313202410",
           "description": "1.3MP，4.9mm焦距，标准距离，配备红/白/蓝三色光源，USB口型号",
           "remark": "标准距离，U口有线"
         },
@@ -11053,6 +11843,16 @@
           "series": "IDH2000(P)有线款",
           "name": "MV-IDH2000P/13NR/05RN/U(国内标配)",
           "code": "313202256",
+          "description": "1.3MP，4.9mm焦距，标准距离，配备红/白/蓝三色光源，USB口型号",
+          "remark": "标准距离，U口有线"
+        },
+        {
+          "kind": "model",
+          "type": "主机",
+          "category": "IDH手持读码器",
+          "series": "IDH2000(P)有线款",
+          "name": "MV-IDH2000P/13NR/05RN/U(国内中性)",
+          "code": "313202409",
           "description": "1.3MP，4.9mm焦距，标准距离，配备红/白/蓝三色光源，USB口型号",
           "remark": "标准距离，U口有线"
         },
@@ -11571,8 +12371,8 @@
           "type": "主机",
           "category": "IDH手持读码器",
           "series": "IDH3000B无线款",
-          "name": "MV-IDH3000B/13NR/05UVN/US(国内中性)套包V3.0",
-          "code": "313203070",
+          "name": "MV-IDH3000B/13NR/05UVN/US(国内标配)套包V3.0",
+          "code": "313203069",
           "description": "1.3MP，4.7mm焦距，近距离，配备紫外光源，U口底座以及U口线材，含适配器",
           "remark": "近距离，紫外光，蓝牙无线，U口套包"
         },
@@ -11581,8 +12381,8 @@
           "type": "主机",
           "category": "IDH手持读码器",
           "series": "IDH3000B无线款",
-          "name": "MV-IDH3000B/13NR/05UVN/US(国内标配)套包V3.0",
-          "code": "313203069",
+          "name": "MV-IDH3000B/13NR/05UVN/US(国内中性)套包V3.0",
+          "code": "313203070",
           "description": "1.3MP，4.7mm焦距，近距离，配备紫外光源，U口底座以及U口线材，含适配器",
           "remark": "近距离，紫外光，蓝牙无线，U口套包"
         },
@@ -11920,7 +12720,7 @@
           "kind": "model",
           "type": "主机",
           "category": "IDH手持读码器",
-          "series": "IDH7000P有线款",
+          "series": "IDH7000B无线款",
           "name": "MV-IDH7000B/10SR/07RN/US(国内标配)套包",
           "code": "313201186",
           "description": "1MP，6.7mm焦距，标准距离，配备白色点光和红色面光，含手持读码枪，U口底座以及U口线材，含适配器",
@@ -12250,7 +13050,7 @@
           "kind": "accessory",
           "type": "一体线",
           "category": "一体线",
-          "series": "ID2000有线-2mU口线缆",
+          "series": "IDH2000有线-2mU口线缆",
           "name": "MV-IDA-H20-N-S-RJ45-U-BR-2m",
           "code": "310102793",
           "description": "外甩线_四代把枪U口尾线,RJ45-M转USB-AM,2m,黑(带防弹丝)",
@@ -12260,7 +13060,7 @@
           "kind": "accessory",
           "type": "一体线",
           "category": "一体线",
-          "series": "ID2000有线-3mU口线缆",
+          "series": "IDH2000有线-3mU口线缆",
           "name": "MV-IDA-H20-N-S-RJ45-U-BR-3m",
           "code": "310102984",
           "description": "IDH2000有线型号单U口线缆3米",
@@ -12270,7 +13070,7 @@
           "kind": "accessory",
           "type": "一体线",
           "category": "一体线",
-          "series": "ID2000有线-2m串口线缆",
+          "series": "IDH2000有线-2m串口线缆",
           "name": "MV-IDA-H20-P-S-RJ45-RN-BR-2m",
           "code": "310102794",
           "description": "外甩线_四代把枪串口尾线,2m,黑(带防弹丝)",
@@ -12280,7 +13080,7 @@
           "kind": "accessory",
           "type": "一体线",
           "category": "一体线",
-          "series": "ID2000有线-3m串口线缆",
+          "series": "IDH2000有线-3m串口线缆",
           "name": "MV-IDA-H20-P-S-RJ45-RN-BR-3m",
           "code": "310102985",
           "description": "IDH2000有线型号单串口线缆3米,12V供电",
@@ -12290,7 +13090,7 @@
           "kind": "accessory",
           "type": "一体线",
           "category": "一体线",
-          "series": "ID2000有线-2m组合线缆",
+          "series": "IDH2000有线-2m组合线缆",
           "name": "MV-IDA-H20-P-S-RJ45-RNU-BR-2m",
           "code": "310102795",
           "description": "外甩线_四代把枪串口尾线,2m,黑(带防弹丝)，5V供电",
@@ -12300,7 +13100,7 @@
           "kind": "accessory",
           "type": "一体线",
           "category": "一体线",
-          "series": "ID2000有线-5m网口线缆",
+          "series": "IDH2000有线-5m网口线缆",
           "name": "MV-IDA-H20-P-S-RJ45-E-BR-5m",
           "code": "310102982",
           "description": "IDH2000有线型号单网口线缆5米",
@@ -12310,7 +13110,7 @@
           "kind": "accessory",
           "type": "一体线",
           "category": "一体线",
-          "series": "ID2000无线-2mU口线缆",
+          "series": "IDH2000无线-2mU口线缆",
           "name": "MV-IDA-H20B-N-S-USBB-U-ST-2m",
           "code": "310102797",
           "description": "Type-B充电线缆",
@@ -12320,7 +13120,7 @@
           "kind": "accessory",
           "type": "一体线",
           "category": "一体线",
-          "series": "ID3000有线-2.5mU口线缆",
+          "series": "IDH3000有线-2.5mU口线缆",
           "name": "MV-IDA-H30-P-S-RJ45-U-BR-2.5m",
           "code": "310102796",
           "description": "外甩线_三代把枪U口尾线2.5m黑色旋盖",
@@ -12330,7 +13130,7 @@
           "kind": "accessory",
           "type": "一体线",
           "category": "一体线",
-          "series": "ID3000有线-2.5m组合线缆",
+          "series": "IDH3000有线-2.5m组合线缆",
           "name": "MV-IDA-H30-P-S-RJ45-RNU-BR-2.5m",
           "code": "310102798",
           "description": "外甩线_三代把枪USB+串口尾线,2.5m,黑色旋盖",
@@ -12340,7 +13140,17 @@
           "kind": "accessory",
           "type": "一体线",
           "category": "一体线",
-          "series": "ID3000有线-3m网口线缆",
+          "series": "IDH3000有线-2m串口线缆",
+          "name": "MV-IDA-H30-P-S-RJ45-RN-BR-2m",
+          "code": "310102799",
+          "description": "外甩线_三代把枪_单串口尾线,黑色旋盖,2m,黑",
+          "remark": "删除：310102796，添加：310102799"
+        },
+        {
+          "kind": "accessory",
+          "type": "一体线",
+          "category": "一体线",
+          "series": "IDH3000有线-3m网口线缆",
           "name": "MV-IDA-H30-P-S-RJ45-RNE-BR-3m",
           "code": "310102800",
           "description": "外甩线_三代把枪网口+串口尾线,3m,黑色旋盖",
@@ -12350,17 +13160,7 @@
           "kind": "accessory",
           "type": "一体线",
           "category": "一体线",
-          "series": "ID3000有线-2m串口线缆",
-          "name": "MV-IDA-H30-P-S-RJ45-RN-BR-2m",
-          "code": "310102799",
-          "description": "外甩线_三代把枪_单串口尾线,黑色旋盖,2m,黑",
-          "remark": "删除：310102800，添加：310102799"
-        },
-        {
-          "kind": "accessory",
-          "type": "一体线",
-          "category": "一体线",
-          "series": "ID3000有线-5m网口线缆",
+          "series": "IDH3000有线-5m网口线缆",
           "name": "MV-IDA-H30-P-C-RJ45-RNE-BR-5m",
           "code": "310102500",
           "description": "外甩线_三代把枪网口+串口弹簧线，5m",
@@ -12370,7 +13170,7 @@
           "kind": "accessory",
           "type": "一体线",
           "category": "一体线",
-          "series": "ID3000无线-2.5mU口线缆",
+          "series": "IDH3000无线-2.5mU口线缆",
           "name": "MV-IDA-H30B-N-S-RJ45-U-BR-2.5m",
           "code": "310102801",
           "description": "外甩线_三代把枪底座U口线缆,2.5m,黑",
@@ -12380,7 +13180,17 @@
           "kind": "accessory",
           "type": "一体线",
           "category": "一体线",
-          "series": "ID3000无线-3m网口线缆",
+          "series": "IDH3000无线-2m串口线缆",
+          "name": "MV-IDA-H30B-N-S-RJ45-RN-BR-2m",
+          "code": "101527732",
+          "description": "外甩线_三代把枪底座串口线缆,2m,黑",
+          "remark": "删除：310102801，添加：101527732"
+        },
+        {
+          "kind": "accessory",
+          "type": "一体线",
+          "category": "一体线",
+          "series": "IDH3000无线-3m网口线缆",
           "name": "MV-IDA-H30B-N-S-RJ45-RNE-BR-3m",
           "code": "310102802",
           "description": "外甩线_三代把枪底座网口线缆,10P10C转RJ45/M+DB9F,3m,黑",
@@ -12390,7 +13200,7 @@
           "kind": "accessory",
           "type": "一体线",
           "category": "一体线",
-          "series": "ID3000无线-15m网口线缆",
+          "series": "IDH3000无线-15m网口线缆",
           "name": "MV-IDA-H30B-N-S-RJ45-RNE-BR-15m",
           "code": "310102803",
           "description": "外甩线_三代把枪底座网口定制线缆,10P10C转RJ45_M+DB9F,15m,黑",
@@ -12400,7 +13210,7 @@
           "kind": "accessory",
           "type": "一体线",
           "category": "一体线",
-          "series": "ID5000有线-3mU口线缆",
+          "series": "IDH5000P有线-3mU口线缆",
           "name": "MV-IDA-H50P-N-S-RJ45-U-BR-3m",
           "code": "310103038",
           "description": "IDH5000P系列单U口线缆3米（无DC）",
@@ -12410,17 +13220,27 @@
           "kind": "accessory",
           "type": "一体线",
           "category": "一体线",
-          "series": "ID5000有线-3mU口线缆",
+          "series": "IDH5000P有线-3mU口线缆",
           "name": "MV-IDA-H50P-P-S-RJ45-U-BR-3M",
           "code": "310103039",
           "description": "IDH5000P系列单U口线缆3米（有DC）",
-          "remark": "删除：310103038，添加："
+          "remark": "删除：310103038，添加：310103039"
         },
         {
           "kind": "accessory",
           "type": "一体线",
           "category": "一体线",
-          "series": "ID5000有线-3m网口线缆",
+          "series": "IDH5000P有线-3m串口线缆",
+          "name": "MV-IDA-H50P-P-S-RJ45-RN-BR-3m",
+          "code": "310103041",
+          "description": "IDH5000P系列单串口线缆3米",
+          "remark": "删除：310103038，添加：310103041"
+        },
+        {
+          "kind": "accessory",
+          "type": "一体线",
+          "category": "一体线",
+          "series": "IDH5000P有线-3m网口线缆",
           "name": "MV-IDA-H50P-P-S-RJ45-RNE-BR-3m",
           "code": "310103040",
           "description": "IDH5000P系列网口串口复合线缆3米",
@@ -12430,17 +13250,17 @@
           "kind": "accessory",
           "type": "一体线",
           "category": "一体线",
-          "series": "ID5000有线-3m网口线缆",
-          "name": "MV-IDA-H50P-P-S-RJ45-RN-BR-3m",
-          "code": "310103041",
-          "description": "IDH5000P系列单串口线缆3米",
-          "remark": "删除：310103040，添加：310103041"
+          "series": "IDH5000P有线-5m网口线缆",
+          "name": "MV-IDA-H50P-P-S-RJ45-RNE-BR-5m",
+          "code": "310103464",
+          "description": "IDH5000P系列网口串口复合线缆5米",
+          "remark": "删除：310103040，添加：310103464"
         },
         {
           "kind": "accessory",
           "type": "一体线",
           "category": "一体线",
-          "series": "ID7000有线-2.5mU口线缆",
+          "series": "IDH7000有线-2.5mU口线缆",
           "name": "MV-IDA-H70-P-S-RJ45-U-BR-2.5m",
           "code": "310102804",
           "description": "外甩线_二代把枪U口尾线,2.5m,黑",
@@ -12450,7 +13270,7 @@
           "kind": "accessory",
           "type": "一体线",
           "category": "一体线",
-          "series": "ID7000有线-3m串口线缆",
+          "series": "IDH7000有线-3m串口线缆",
           "name": "MV-IDA-H70-P-S-RJ45-RN-ST-3m",
           "code": "310102805",
           "description": "外甩线_二代把枪串口尾线,10P10C转DB9F(DC JACK),3m,黑色",
@@ -12460,7 +13280,7 @@
           "kind": "accessory",
           "type": "一体线",
           "category": "一体线",
-          "series": "ID7000有线-2.5mU口线缆",
+          "series": "IDH7000有线-2.5mU口线缆",
           "name": "MV-IDA-H70-P-C-RJ45-U-BR-2.5m",
           "code": "310102806",
           "description": "外甩线_二代把枪U口弹簧线，2.5m",
@@ -12470,7 +13290,7 @@
           "kind": "accessory",
           "type": "一体线",
           "category": "一体线",
-          "series": "ID7000有线-3m网口线缆",
+          "series": "IDH7000有线-3m网口线缆",
           "name": "MV-IDA-H70-P-S-RJ45-RNE-BR-3m",
           "code": "310102821",
           "description": "外甩线_二代把枪网口+串口尾线,3m,黑色",
@@ -12480,7 +13300,7 @@
           "kind": "accessory",
           "type": "一体线",
           "category": "一体线",
-          "series": "ID7000有线-3m网口线缆",
+          "series": "IDH7000有线-3m网口线缆",
           "name": "MV-IDA-H70-P-C-RJ45-RNE-BR-3m",
           "code": "310102811",
           "description": "外甩线_二代把枪网口+串口弹簧线, 3m",
@@ -12490,7 +13310,7 @@
           "kind": "accessory",
           "type": "一体线",
           "category": "一体线",
-          "series": "ID7000有线-5.75m网口线缆",
+          "series": "IDH7000有线-5.75m网口线缆",
           "name": "MV-IDA-H70-P-C-RJ45-RNE-BR-5.75m",
           "code": "310102812",
           "description": "外甩线_二代把枪网口+串口弹簧线, 5.75m",
@@ -12500,7 +13320,7 @@
           "kind": "accessory",
           "type": "一体线",
           "category": "一体线",
-          "series": "ID7000有线-5m网口线缆",
+          "series": "IDH7000有线-5m网口线缆",
           "name": "MV-IDA-H70-P-S-RJ45-RNE-BR-5m",
           "code": "310102823",
           "description": "外甩线_二代把枪网口+串口尾线,5m,黑色",
@@ -12510,7 +13330,7 @@
           "kind": "accessory",
           "type": "一体线",
           "category": "一体线",
-          "series": "ID7000有线-10m网口线缆",
+          "series": "IDH7000有线-10m网口线缆",
           "name": "MV-IDA-H70-P-S-RJ45-RNE-BR-10m",
           "code": "310102824",
           "description": "外甩线_二代把枪网口+串口尾线,10m,黑色",
@@ -12520,7 +13340,7 @@
           "kind": "accessory",
           "type": "一体线",
           "category": "一体线",
-          "series": "ID7000无线-2mU口线缆",
+          "series": "IDH7000无线-2.5mU口线缆",
           "name": "MV-IDA-H70B-P-S-RJ45-U-ST-2.5m",
           "code": "310102813",
           "description": "外甩线_无线把枪底座U口线缆,2.5m,黑",
@@ -12530,7 +13350,7 @@
           "kind": "accessory",
           "type": "一体线",
           "category": "一体线",
-          "series": "ID7000无线-3m网口线缆",
+          "series": "IDH7000无线-3m网口线缆",
           "name": "MV-IDA-H70B-P-S-RJ45-RNE-ST-3m",
           "code": "310102814",
           "description": "外甩线_无线把枪底座网口线缆,3m,黑",
@@ -12540,7 +13360,7 @@
           "kind": "accessory",
           "type": "一体线",
           "category": "一体线",
-          "series": "ID7000无线-8m网口线缆",
+          "series": "IDH7000无线-8m网口线缆",
           "name": "MV-IDA-H70B-P-S-RJ45-RNE-BR-8m",
           "code": "310102815",
           "description": "外甩线_无线把枪底座网口线缆,网口(8m)+串口(5m)",
@@ -12550,7 +13370,7 @@
           "kind": "accessory",
           "type": "一体线",
           "category": "一体线",
-          "series": "ID7000无线-10m网口线缆",
+          "series": "IDH7000无线-10m网口线缆",
           "name": "MV-IDA-H70B-P-S-RJ45-RNE-ST-10m",
           "code": "310102816",
           "description": "外甩线_无线把枪底座网口线缆,10m,黑",
@@ -12560,7 +13380,7 @@
           "kind": "accessory",
           "type": "一体线",
           "category": "一体线",
-          "series": "ID7000无线-2.5m网口线缆",
+          "series": "IDH7000无线-2.5m网口线缆",
           "name": "MV-IDA-H70B-P-S-RJ45-RNE-ST-2.5m",
           "code": "310102817",
           "description": "外甩线_无线把枪底座复合线缆,2.5m",
@@ -12570,7 +13390,7 @@
           "kind": "accessory",
           "type": "一体线",
           "category": "一体线",
-          "series": "ID9000-3m网口线缆",
+          "series": "IDH9000-3m网口线缆",
           "name": "MV-IDA-HIP-P-S-RJ45-RPE-BR-3m",
           "code": "310102819",
           "description": "10P10C转DB9F(DC-J)+RJ45M,3m,黑色",
@@ -12580,7 +13400,7 @@
           "kind": "accessory",
           "type": "一体线",
           "category": "一体线",
-          "series": "ID9000-3mU口线缆",
+          "series": "IDH9000-3mU口线缆",
           "name": "MV-IDA-HIP-P-S-RJ45-U-BR-3m",
           "code": "310102818",
           "description": "10P10C 转USB-AM+DC-J,3m,黑色",
@@ -12804,6 +13624,246 @@
           "name": "V-读码器017-立式支架-黑",
           "code": "190231199",
           "description": "巴枪立式支架，适配IDH3000和IDH7000",
+          "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "外包装",
+          "category": "扩展配件",
+          "series": "外包装",
+          "name": "包装盒-IDH2000(P)有线款",
+          "code": "194206010",
+          "description": "IPC产品黄包，C-5568V1.2_225×125×76，适配IDH2000(P)有线款",
+          "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "外包装",
+          "category": "扩展配件",
+          "series": "外包装",
+          "name": "包装盒-IDH2000(P)B无线款",
+          "code": "194213827",
+          "description": "195x145x135 机器视觉 黄包，适配IDH2000(P)B和IDH2000RF无线款",
+          "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "外包装",
+          "category": "扩展配件",
+          "series": "外包装",
+          "name": "包装盒-IDH3000有线款",
+          "code": "194223364",
+          "description": "275X137X126,机器视觉 三代巴枪黄包，适配IDH3000有线款",
+          "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "外包装",
+          "category": "扩展配件",
+          "series": "外包装",
+          "name": "包装盒-IDH3000B无线款",
+          "code": "194224914",
+          "description": "203X180X140,机器视觉三代巴枪及底座套装黄包，适配IDH3000无线款",
+          "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "外包装",
+          "category": "扩展配件",
+          "series": "外包装",
+          "name": "包装盒-IDH5000P有线款",
+          "code": "194235620",
+          "description": "255×122×150,机器视觉-IDH5000P黄包，适配IDH5000P有线款",
+          "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "外包装",
+          "category": "扩展配件",
+          "series": "外包装",
+          "name": "包装盒-IDH7000P有线款",
+          "code": "194200145",
+          "description": "C-99 v1.4 315X137X141，适配IDH7000P有线款",
+          "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "外包装",
+          "category": "扩展配件",
+          "series": "外包装",
+          "name": "包装盒-IDH7000B无线款",
+          "code": "194217532",
+          "description": "308X192X160 报警盒黄包，适配IDH7000B无线款",
+          "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "外包装",
+          "category": "扩展配件",
+          "series": "外包装",
+          "name": "包装盒-IDH9000有线款",
+          "code": "194229615",
+          "description": "235X197X137,巴枪 logo白包，适配IDH9000有线款标配型号",
+          "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "外包装",
+          "category": "扩展配件",
+          "series": "外包装",
+          "name": "包装盒-IDH9000有线款",
+          "code": "194229757",
+          "description": "235X197X137,巴枪 中性白包，适配IDH9000有线款中性型号",
+          "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "外包装",
+          "category": "扩展配件",
+          "series": "外包装",
+          "name": "包装盒-IDH9000无线款",
+          "code": "194231448",
+          "description": "272X226X131,机器视觉无线巴枪 巴枪+底座logo白盒，适配IDH9000B无线款标配型号",
+          "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "外包装",
+          "category": "扩展配件",
+          "series": "外包装",
+          "name": "包装盒-IDH9000无线款",
+          "code": "194231445",
+          "description": "272X226X131,机器视觉无线巴枪 巴枪+底座中性白盒，适配IDH9000B无线款中性型号",
+          "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "气泡袋",
+          "category": "扩展配件",
+          "series": "气泡袋",
+          "name": "气泡袋-IDH2000",
+          "code": "194300074",
+          "description": "D107 200x260透明单层气泡袋，适配IDH2000系列",
+          "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "纸卡内衬",
+          "category": "扩展配件",
+          "series": "纸卡内衬",
+          "name": "纸卡内衬-IDH3000有线款",
+          "code": "194406424",
+          "description": "713X186,机器视觉 三代巴枪 纸卡内衬，适配IDH3000有线款",
+          "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "纸卡内衬",
+          "category": "扩展配件",
+          "series": "纸卡内衬",
+          "name": "纸卡内衬-IDH3000B无线款",
+          "code": "194407072",
+          "description": "194X173X129,机器视觉三代巴枪及底座套装纸卡内衬，适配IDH3000B无线款",
+          "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "纸卡内衬",
+          "category": "扩展配件",
+          "series": "纸卡内衬",
+          "name": "纸卡内衬-IDH7000P有线款",
+          "code": "194405413",
+          "description": "308X130X137 靶枪纸卡内衬，适配IDH7000P有线款",
+          "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "纸卡内衬",
+          "category": "扩展配件",
+          "series": "纸卡内衬",
+          "name": "纸卡内衬-IDH9000有线款",
+          "code": "194409297",
+          "description": "230X194X126,巴枪白纸卡内衬，适配IDH9000有线款",
+          "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "纸卡内衬",
+          "category": "扩展配件",
+          "series": "纸卡内衬",
+          "name": "纸卡内衬-IDH9000B无线款",
+          "code": "194410033",
+          "description": "260X222X126,机器视觉无线巴枪 巴枪+底座 白纸卡内衬，适配IDH9000B无线款",
+          "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "泡棉EPE",
+          "category": "扩展配件",
+          "series": "泡棉EPE",
+          "name": "泡棉EPE-IDH5000P有线款",
+          "code": "194412366",
+          "description": "241X108X140-机器视觉-V-读码器030-EPE，适配IDH5000P有线款",
+          "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "泡棉EPE",
+          "category": "扩展配件",
+          "series": "泡棉EPE",
+          "name": "泡棉EPE-IDH7000B无线款",
+          "code": "194407048",
+          "description": "303X187X150,IDH7000无线巴码枪及底座套装EPE，适配IDH7000B无线款",
+          "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "快速指南",
+          "category": "扩展配件",
+          "series": "快速指南",
+          "name": "【中文标配】海康机器人有线手持读码器快速指南V3.1.0",
+          "code": "102048454",
+          "description": "【中文标配】海康机器人有线手持读码器快速指南V3.1.0，适配IDH全系列有线标配型号",
+          "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "快速指南",
+          "category": "扩展配件",
+          "series": "快速指南",
+          "name": "【中文中性】海康机器人有线手持读码器快速指南V3.1.0",
+          "code": "102048455",
+          "description": "【中文中性】海康机器人有线手持读码器快速指南V3.1.0，适配IDH全系列有线中性型号",
+          "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "快速指南",
+          "category": "扩展配件",
+          "series": "快速指南",
+          "name": "【中文标配】海康机器人无线手持读码器快速指南V2.0.0",
+          "code": "102045973",
+          "description": "【中文标配】海康机器人无线手持读码器快速指南V2.0.0，适配IDH全系列无线标配型号",
+          "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "快速指南",
+          "category": "扩展配件",
+          "series": "快速指南",
+          "name": "【中文中性】海康机器人无线手持读码器快速指南V2.0.0",
+          "code": "102047100",
+          "description": "【中文中性】海康机器人无线手持读码器快速指南V2.0.0，适配IDH全系列无线中性型号",
+          "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "快速指南",
+          "category": "扩展配件",
+          "series": "快速指南",
+          "name": "手持读码器配置码手册V1.3.0",
+          "code": "102048749",
+          "description": "手持读码器配置码手册V1.3.0，适配IDH全系列",
           "remark": ""
         }
       ]
@@ -13084,16 +14144,6 @@
         },
         {
           "kind": "accessory",
-          "type": "IDP5104普通手柄",
-          "category": "扩展配件",
-          "series": "IDP5104普通手柄",
-          "name": "DS-MH1721-201(国内中性)",
-          "code": "307500505",
-          "description": "普通手柄，适配IDP5104系列",
-          "remark": "303201791带背部触点，支持该手柄\n303201723不支持"
-        },
-        {
-          "kind": "accessory",
           "type": "IDP5104单座充",
           "category": "扩展配件",
           "series": "IDP5104单座充",
@@ -13111,6 +14161,16 @@
           "code": "303201715",
           "description": "支持6个PDA同时充电，适配IDP5104系列",
           "remark": ""
+        },
+        {
+          "kind": "accessory",
+          "type": "IDP5104普通手柄",
+          "category": "扩展配件",
+          "series": "IDP5104普通手柄",
+          "name": "DS-MH1721-201(国内中性)",
+          "code": "307500505",
+          "description": "普通手柄，适配IDP5104系列",
+          "remark": "303201791带背部触点，支持该手柄\n303201723不支持"
         },
         {
           "kind": "accessory",
