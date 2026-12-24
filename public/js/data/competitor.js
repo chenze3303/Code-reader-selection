@@ -26,7 +26,7 @@
     { brand: "Keyence", model: "SR-2000", competitorDesc: "3.1MP自动对焦，14颗红光，三核处理器，大视野大景深/极小码场景", hikModel: "ID3050PM / ID5050M", advantageDesc: "超高性价比，光源/配件灵活搭配，疑难码读取能力不输竞品，型号选择更丰富" },
     { brand: "Keyence", model: "SR-X300", competitorDesc: "2.3MP六核，三路多重照明，SR-X Drive算法，AI滤镜，超小型一体化机身", hikModel: "ID3030XM / ID3050XM", advantageDesc: "性能完全对标，配件更丰富(扩散/偏振/高亮)，价格优势明显，支持机械/液态多种调焦" },
     { brand: "Keyence", model: "SR-X100", competitorDesc: "1.4MP五核，体积小巧，SR-1000升级款，不支持高级照明", hikModel: "ID3016XM", advantageDesc: "性价比高，旋转连接器安装灵活，支持扩散照明及多种镜头选配，交付周期短" },
-    { brand: "Keyence", model: "SR-X80", competitorDesc: "0.8MP低价对ID3000系列，食品医药行业，光源功能简化", hikModel: "ID2023XM", advantageDesc: "整体性能更优，一体化线缆，机械/液态调焦覆盖更广工作距，光源分控独立" },
+    { brand: "Keyence", model: "SR-X80", competitorDesc: "0.8MP低价对ID3000系列，食品医药行业，光源功能简化", hikModel: "ID2013XM", advantageDesc: "整体性能更优，一体化线缆，机械/液态调焦覆盖更广工作距，光源分控独立" },
     { brand: "Keyence", model: "SR-5000系列", competitorDesc: "5/8.9/16.8MP，一体化光源(48~192LED)，面向物流/汽车大视野", hikModel: "ID5000M / ID5000XM", advantageDesc: "最大25MP超高性价比，C口镜头方案灵活性高，支持外置高亮光源，安装空间要求更低" },
     { brand: "Datalogic", model: "Matrix 100", competitorDesc: "1MP入门级标准工作距，单颗红光LED照明，蓝点瞄准", hikModel: "ID813M", advantageDesc: "基本功能完全对标，体积小巧，十字激光瞄准更直观，提供偏振/网口/宽温型号" },
     { brand: "Datalogic", model: "Matrix 120", competitorDesc: "0.3/1.2MP，手动无级调焦，2颗LED白光，可选偏光", hikModel: "ID2000M", advantageDesc: "光学照明设计更优(多颗LED/分控)，复杂码识别能力不弱于竞品，IP65防护更耐用" },
