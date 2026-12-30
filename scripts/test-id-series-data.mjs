@@ -8,8 +8,8 @@ const catalog = JSON.parse(fs.readFileSync(new URL('../public/data/runtime/id-se
 assert.equal(validateIdSeriesCatalog(catalog), catalog)
 assert.equal(catalog.schemaVersion, 1)
 assert.equal(catalog.totals.series, 13)
-assert.equal(catalog.totals.models, 722)
-assert.equal(catalog.totals.accessories, 479)
+assert.equal(catalog.totals.models, 704)
+assert.equal(catalog.totals.accessories, 484)
 assert.deepEqual(catalog.series.map((group) => group.name), [
   'ID800系列', 'ID2013EM系列', 'ID2000M系列', 'ID2000XM系列', 'ID3000PM系列',
   'ID3000XM系列', 'ID5000M系列', 'ID5000XM系列', '行业型号', '物流读码器',

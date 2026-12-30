@@ -1,5 +1,5 @@
 // peidan.js - 配单数据文件
-// 自动生成于 2026/12/22 11:36:40
+// 自动生成于 2026/12/30 13:21:27
 // 数据来源: product_data.json
 
 window.PEIDAN_DATA = {
@@ -5256,10 +5256,26 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
+          "series": "IO盒子",
+          "name": "MV-IDA-IO-22(国内中性)",
+          "code": "310101339",
+          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -5380,10 +5396,26 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
+          "series": "IO盒子",
+          "name": "MV-IDA-IO-22(国内中性)",
+          "code": "310101339",
+          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -5504,10 +5536,26 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
+          "series": "IO盒子",
+          "name": "MV-IDA-IO-22(国内中性)",
+          "code": "310101339",
+          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -5628,10 +5676,26 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
+          "series": "IO盒子",
+          "name": "MV-IDA-IO-22(国内中性)",
+          "code": "310101339",
+          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -5752,10 +5816,26 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
+          "series": "IO盒子",
+          "name": "MV-IDA-IO-22(国内中性)",
+          "code": "310101339",
+          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -5876,10 +5956,26 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
+          "series": "IO盒子",
+          "name": "MV-IDA-IO-22(国内中性)",
+          "code": "310101339",
+          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -6000,10 +6096,26 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
+          "series": "IO盒子",
+          "name": "MV-IDA-IO-22(国内中性)",
+          "code": "310101339",
+          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -6124,10 +6236,26 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
+          "series": "IO盒子",
+          "name": "MV-IDA-IO-22(国内中性)",
+          "code": "310101339",
+          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -6248,10 +6376,26 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
+          "series": "IO盒子",
+          "name": "MV-IDA-IO-22(国内中性)",
+          "code": "310101339",
+          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -6372,10 +6516,26 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
+          "series": "IO盒子",
+          "name": "MV-IDA-IO-22(国内中性)",
+          "code": "310101339",
+          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -6496,10 +6656,26 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
+          "series": "IO盒子",
+          "name": "MV-IDA-IO-22(国内中性)",
+          "code": "310101339",
+          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -6620,10 +6796,26 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
+          "series": "IO盒子",
+          "name": "MV-IDA-IO-22(国内中性)",
+          "code": "310101339",
+          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -6744,10 +6936,26 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
+          "series": "IO盒子",
+          "name": "MV-IDA-IO-22(国内中性)",
+          "code": "310101339",
+          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -6868,10 +7076,26 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
+          "series": "IO盒子",
+          "name": "MV-IDA-IO-22(国内中性)",
+          "code": "310101339",
+          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -6992,10 +7216,26 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
+          "series": "IO盒子",
+          "name": "MV-IDA-IO-22(国内中性)",
+          "code": "310101339",
+          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -7116,10 +7356,26 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
+          "series": "IO盒子",
+          "name": "MV-IDA-IO-22(国内中性)",
+          "code": "310101339",
+          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -7240,10 +7496,26 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
+          "series": "IO盒子",
+          "name": "MV-IDA-IO-22(国内中性)",
+          "code": "310101339",
+          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -7364,10 +7636,26 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
+          "series": "IO盒子",
+          "name": "MV-IDA-IO-22(国内中性)",
+          "code": "310101339",
+          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -7488,10 +7776,26 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
+          "series": "IO盒子",
+          "name": "MV-IDA-IO-22(国内中性)",
+          "code": "310101339",
+          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -7612,10 +7916,26 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
+          "series": "IO盒子",
+          "name": "MV-IDA-IO-22(国内中性)",
+          "code": "310101339",
+          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -7736,10 +8056,26 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
+          "series": "IO盒子",
+          "name": "MV-IDA-IO-22(国内中性)",
+          "code": "310101339",
+          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -7860,10 +8196,26 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
+          "series": "IO盒子",
+          "name": "MV-IDA-IO-22(国内中性)",
+          "code": "310101339",
+          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -7984,10 +8336,26 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
+          "series": "IO盒子",
+          "name": "MV-IDA-IO-22(国内中性)",
+          "code": "310101339",
+          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -8108,10 +8476,26 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
+          "series": "IO盒子",
+          "name": "MV-IDA-IO-22(国内中性)",
+          "code": "310101339",
+          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -8277,6 +8661,14 @@ window.PEIDAN_DATA = {
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
           "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
+          "remark": ""
         }
       ]
     },
@@ -8440,6 +8832,14 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -8605,6 +9005,14 @@ window.PEIDAN_DATA = {
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
           "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
+          "remark": ""
         }
       ]
     },
@@ -8768,6 +9176,14 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -8933,6 +9349,14 @@ window.PEIDAN_DATA = {
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
           "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
+          "remark": ""
         }
       ]
     },
@@ -9096,6 +9520,14 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -9261,6 +9693,14 @@ window.PEIDAN_DATA = {
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
           "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
+          "remark": ""
         }
       ]
     },
@@ -9424,6 +9864,14 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -9589,6 +10037,14 @@ window.PEIDAN_DATA = {
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
           "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
+          "remark": ""
         }
       ]
     },
@@ -9752,6 +10208,14 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -9917,6 +10381,14 @@ window.PEIDAN_DATA = {
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
           "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
+          "remark": ""
         }
       ]
     },
@@ -10080,6 +10552,14 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -10245,6 +10725,14 @@ window.PEIDAN_DATA = {
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
           "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
+          "remark": ""
         }
       ]
     },
@@ -10408,6 +10896,14 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -10573,6 +11069,14 @@ window.PEIDAN_DATA = {
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
           "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
+          "remark": ""
         }
       ]
     },
@@ -10736,6 +11240,14 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -10901,6 +11413,14 @@ window.PEIDAN_DATA = {
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
           "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
+          "remark": ""
         }
       ]
     },
@@ -11064,6 +11584,14 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -11229,6 +11757,14 @@ window.PEIDAN_DATA = {
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
           "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
+          "remark": ""
         }
       ]
     },
@@ -11392,6 +11928,14 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -11557,6 +12101,14 @@ window.PEIDAN_DATA = {
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
           "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
+          "remark": ""
         }
       ]
     },
@@ -11720,6 +12272,14 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -11885,6 +12445,14 @@ window.PEIDAN_DATA = {
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
           "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
+          "remark": ""
         }
       ]
     },
@@ -12048,6 +12616,14 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -12213,6 +12789,14 @@ window.PEIDAN_DATA = {
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
           "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
+          "remark": ""
         }
       ]
     },
@@ -12376,6 +12960,14 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -12541,6 +13133,14 @@ window.PEIDAN_DATA = {
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
           "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
+          "remark": ""
         }
       ]
     },
@@ -12704,6 +13304,14 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -12869,6 +13477,14 @@ window.PEIDAN_DATA = {
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
           "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
+          "remark": ""
         }
       ]
     },
@@ -13032,6 +13648,14 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -13197,6 +13821,14 @@ window.PEIDAN_DATA = {
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
           "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
+          "remark": ""
         }
       ]
     },
@@ -13360,6 +13992,14 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
           "detail": "DOME匀光罩，推荐工作距离：20~100mm，适配ID2013EM和ID2013EMI系列",
+          "remark": ""
+        },
+        {
+          "category": "扩展配件",
+          "series": "接线端子",
+          "name": "6pin接线端子母头",
+          "code": "101305986",
+          "detail": "接线端子,插座,6位,3.81mm间距,可对插,锁螺丝,绿色,垂直,配线，适配ID2013EM V1.5型号线缆使用",
           "remark": ""
         }
       ]
@@ -16304,14 +16944,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "IO盒子",
-          "name": "MV-IDA-IO-22(国内中性)",
-          "code": "310101339",
-          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
@@ -16473,14 +17105,6 @@ window.PEIDAN_DATA = {
           "code": "310102624",
           "detail": "DB15转散线DB9母头网口公头，10米弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分，适配ID2013EM V2.0",
           "remark": "删除：310102618，再额外下单！"
-        },
-        {
-          "category": "扩展配件",
-          "series": "IO盒子",
-          "name": "MV-IDA-IO-22(国内中性)",
-          "code": "310101339",
-          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
-          "remark": ""
         },
         {
           "category": "扩展配件",
@@ -16648,14 +17272,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "IO盒子",
-          "name": "MV-IDA-IO-22(国内中性)",
-          "code": "310101339",
-          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
@@ -16817,14 +17433,6 @@ window.PEIDAN_DATA = {
           "code": "310102624",
           "detail": "DB15转散线DB9母头网口公头，10米弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分，适配ID2013EM V2.0",
           "remark": "删除：310102618，再额外下单！"
-        },
-        {
-          "category": "扩展配件",
-          "series": "IO盒子",
-          "name": "MV-IDA-IO-22(国内中性)",
-          "code": "310101339",
-          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
-          "remark": ""
         },
         {
           "category": "扩展配件",
@@ -16992,14 +17600,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "IO盒子",
-          "name": "MV-IDA-IO-22(国内中性)",
-          "code": "310101339",
-          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
@@ -17161,14 +17761,6 @@ window.PEIDAN_DATA = {
           "code": "310102624",
           "detail": "DB15转散线DB9母头网口公头，10米弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分，适配ID2013EM V2.0",
           "remark": "删除：310102618，再额外下单！"
-        },
-        {
-          "category": "扩展配件",
-          "series": "IO盒子",
-          "name": "MV-IDA-IO-22(国内中性)",
-          "code": "310101339",
-          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
-          "remark": ""
         },
         {
           "category": "扩展配件",
@@ -17336,14 +17928,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "IO盒子",
-          "name": "MV-IDA-IO-22(国内中性)",
-          "code": "310101339",
-          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
@@ -17505,14 +18089,6 @@ window.PEIDAN_DATA = {
           "code": "310102624",
           "detail": "DB15转散线DB9母头网口公头，10米弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分，适配ID2013EM V2.0",
           "remark": "删除：310102618，再额外下单！"
-        },
-        {
-          "category": "扩展配件",
-          "series": "IO盒子",
-          "name": "MV-IDA-IO-22(国内中性)",
-          "code": "310101339",
-          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
-          "remark": ""
         },
         {
           "category": "扩展配件",
@@ -17680,14 +18256,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "IO盒子",
-          "name": "MV-IDA-IO-22(国内中性)",
-          "code": "310101339",
-          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
@@ -17849,14 +18417,6 @@ window.PEIDAN_DATA = {
           "code": "310102624",
           "detail": "DB15转散线DB9母头网口公头，10米弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分，适配ID2013EM V2.0",
           "remark": "删除：310102618，再额外下单！"
-        },
-        {
-          "category": "扩展配件",
-          "series": "IO盒子",
-          "name": "MV-IDA-IO-22(国内中性)",
-          "code": "310101339",
-          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
-          "remark": ""
         },
         {
           "category": "扩展配件",
@@ -18024,14 +18584,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "IO盒子",
-          "name": "MV-IDA-IO-22(国内中性)",
-          "code": "310101339",
-          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
@@ -18193,14 +18745,6 @@ window.PEIDAN_DATA = {
           "code": "310102624",
           "detail": "DB15转散线DB9母头网口公头，10米弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分，适配ID2013EM V2.0",
           "remark": "删除：310102618，再额外下单！"
-        },
-        {
-          "category": "扩展配件",
-          "series": "IO盒子",
-          "name": "MV-IDA-IO-22(国内中性)",
-          "code": "310101339",
-          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
-          "remark": ""
         },
         {
           "category": "扩展配件",
@@ -18368,14 +18912,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "IO盒子",
-          "name": "MV-IDA-IO-22(国内中性)",
-          "code": "310101339",
-          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
@@ -18537,14 +19073,6 @@ window.PEIDAN_DATA = {
           "code": "310102624",
           "detail": "DB15转散线DB9母头网口公头，10米弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分，适配ID2013EM V2.0",
           "remark": "删除：310102618，再额外下单！"
-        },
-        {
-          "category": "扩展配件",
-          "series": "IO盒子",
-          "name": "MV-IDA-IO-22(国内中性)",
-          "code": "310101339",
-          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
-          "remark": ""
         },
         {
           "category": "扩展配件",
@@ -18712,14 +19240,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "IO盒子",
-          "name": "MV-IDA-IO-22(国内中性)",
-          "code": "310101339",
-          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
@@ -18881,14 +19401,6 @@ window.PEIDAN_DATA = {
           "code": "310102624",
           "detail": "DB15转散线DB9母头网口公头，10米弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分，适配ID2013EM V2.0",
           "remark": "删除：310102618，再额外下单！"
-        },
-        {
-          "category": "扩展配件",
-          "series": "IO盒子",
-          "name": "MV-IDA-IO-22(国内中性)",
-          "code": "310101339",
-          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
-          "remark": ""
         },
         {
           "category": "扩展配件",
@@ -19056,14 +19568,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "IO盒子",
-          "name": "MV-IDA-IO-22(国内中性)",
-          "code": "310101339",
-          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
@@ -19225,14 +19729,6 @@ window.PEIDAN_DATA = {
           "code": "310102624",
           "detail": "DB15转散线DB9母头网口公头，10米弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分，适配ID2013EM V2.0",
           "remark": "删除：310102618，再额外下单！"
-        },
-        {
-          "category": "扩展配件",
-          "series": "IO盒子",
-          "name": "MV-IDA-IO-22(国内中性)",
-          "code": "310101339",
-          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
-          "remark": ""
         },
         {
           "category": "扩展配件",
@@ -19400,14 +19896,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "IO盒子",
-          "name": "MV-IDA-IO-22(国内中性)",
-          "code": "310101339",
-          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
@@ -19569,14 +20057,6 @@ window.PEIDAN_DATA = {
           "code": "310102624",
           "detail": "DB15转散线DB9母头网口公头，10米弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分，适配ID2013EM V2.0",
           "remark": "删除：310102618，再额外下单！"
-        },
-        {
-          "category": "扩展配件",
-          "series": "IO盒子",
-          "name": "MV-IDA-IO-22(国内中性)",
-          "code": "310101339",
-          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
-          "remark": ""
         },
         {
           "category": "扩展配件",
@@ -19744,14 +20224,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "IO盒子",
-          "name": "MV-IDA-IO-22(国内中性)",
-          "code": "310101339",
-          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
@@ -19913,14 +20385,6 @@ window.PEIDAN_DATA = {
           "code": "310102624",
           "detail": "DB15转散线DB9母头网口公头，10米弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分，适配ID2013EM V2.0",
           "remark": "删除：310102618，再额外下单！"
-        },
-        {
-          "category": "扩展配件",
-          "series": "IO盒子",
-          "name": "MV-IDA-IO-22(国内中性)",
-          "code": "310101339",
-          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
-          "remark": ""
         },
         {
           "category": "扩展配件",
@@ -20088,14 +20552,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "IO盒子",
-          "name": "MV-IDA-IO-22(国内中性)",
-          "code": "310101339",
-          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
@@ -20257,14 +20713,6 @@ window.PEIDAN_DATA = {
           "code": "310102624",
           "detail": "DB15转散线DB9母头网口公头，10米弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分，适配ID2013EM V2.0",
           "remark": "删除：310102618，再额外下单！"
-        },
-        {
-          "category": "扩展配件",
-          "series": "IO盒子",
-          "name": "MV-IDA-IO-22(国内中性)",
-          "code": "310101339",
-          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
-          "remark": ""
         },
         {
           "category": "扩展配件",
@@ -20432,14 +20880,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "IO盒子",
-          "name": "MV-IDA-IO-22(国内中性)",
-          "code": "310101339",
-          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
@@ -20601,14 +21041,6 @@ window.PEIDAN_DATA = {
           "code": "310102624",
           "detail": "DB15转散线DB9母头网口公头，10米弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分，适配ID2013EM V2.0",
           "remark": "删除：310102618，再额外下单！"
-        },
-        {
-          "category": "扩展配件",
-          "series": "IO盒子",
-          "name": "MV-IDA-IO-22(国内中性)",
-          "code": "310101339",
-          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
-          "remark": ""
         },
         {
           "category": "扩展配件",
@@ -20776,14 +21208,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "IO盒子",
-          "name": "MV-IDA-IO-22(国内中性)",
-          "code": "310101339",
-          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
@@ -20945,14 +21369,6 @@ window.PEIDAN_DATA = {
           "code": "310102624",
           "detail": "DB15转散线DB9母头网口公头，10米弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分，适配ID2013EM V2.0",
           "remark": "删除：310102618，再额外下单！"
-        },
-        {
-          "category": "扩展配件",
-          "series": "IO盒子",
-          "name": "MV-IDA-IO-22(国内中性)",
-          "code": "310101339",
-          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
-          "remark": ""
         },
         {
           "category": "扩展配件",
@@ -21120,14 +21536,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "IO盒子",
-          "name": "MV-IDA-IO-22(国内中性)",
-          "code": "310101339",
-          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
@@ -21289,14 +21697,6 @@ window.PEIDAN_DATA = {
           "code": "310102624",
           "detail": "DB15转散线DB9母头网口公头，10米弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分，适配ID2013EM V2.0",
           "remark": "删除：310102618，再额外下单！"
-        },
-        {
-          "category": "扩展配件",
-          "series": "IO盒子",
-          "name": "MV-IDA-IO-22(国内中性)",
-          "code": "310101339",
-          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
-          "remark": ""
         },
         {
           "category": "扩展配件",
@@ -21464,14 +21864,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "IO盒子",
-          "name": "MV-IDA-IO-22(国内中性)",
-          "code": "310101339",
-          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
@@ -21633,14 +22025,6 @@ window.PEIDAN_DATA = {
           "code": "310102624",
           "detail": "DB15转散线DB9母头网口公头，10米弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分，适配ID2013EM V2.0",
           "remark": "删除：310102618，再额外下单！"
-        },
-        {
-          "category": "扩展配件",
-          "series": "IO盒子",
-          "name": "MV-IDA-IO-22(国内中性)",
-          "code": "310101339",
-          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
-          "remark": ""
         },
         {
           "category": "扩展配件",
@@ -21808,14 +22192,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "IO盒子",
-          "name": "MV-IDA-IO-22(国内中性)",
-          "code": "310101339",
-          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
@@ -21980,14 +22356,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "IO盒子",
-          "name": "MV-IDA-IO-22(国内中性)",
-          "code": "310101339",
-          "detail": "仅适配ID2013EM网口型号使用，6路IO，可直接搭配优化版本线缆绿色端子头使用",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "匀光罩",
           "name": "MV-IDA-C-N-43-25-DOME(国内中性)",
           "code": "310103226",
@@ -22093,14 +22461,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "一体线",
@@ -22228,14 +22588,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
@@ -22357,14 +22709,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "一体线",
@@ -22492,14 +22836,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
@@ -22624,14 +22960,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
@@ -22753,14 +23081,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "一体线",
@@ -29680,14 +30000,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
@@ -29809,14 +30121,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "一体线",
@@ -29944,14 +30248,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
@@ -30073,14 +30369,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "一体线",
@@ -30208,14 +30496,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
@@ -30337,14 +30617,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "一体线",
@@ -36226,7 +36498,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2013XM-05M-RBN-U(国内标配)",
       "materialCode": "313203218",
       "description": "1.3MP，5mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电",
+      "remark": "U口型号须额外供电",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -36235,6 +36507,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -36270,14 +36550,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -36295,9 +36567,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -36352,19 +36624,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -36372,7 +36636,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -36550,7 +36814,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2013XM-05M-RBN-U(国内中性)",
       "materialCode": "313203232",
       "description": "1.3MP，5mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电",
+      "remark": "U口型号须额外供电",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -36559,6 +36823,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -36594,14 +36866,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -36619,9 +36883,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -36676,19 +36940,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -36696,7 +36952,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -36874,7 +37130,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2013XM-08M-RBN-U(国内标配)",
       "materialCode": "313203220",
       "description": "1.3MP，8mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电",
+      "remark": "U口型号须额外供电",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -36883,6 +37139,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -36918,14 +37182,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -36943,9 +37199,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -37000,19 +37256,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -37020,7 +37268,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -37198,7 +37446,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2013XM-08M-RBN-U(国内中性)",
       "materialCode": "313203231",
       "description": "1.3MP，8mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电",
+      "remark": "U口型号须额外供电",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -37207,6 +37455,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -37242,14 +37498,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -37267,9 +37515,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -37324,19 +37572,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -37344,7 +37584,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -37522,7 +37762,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2013XM-12M-RBN-U(国内标配)",
       "materialCode": "313203209",
       "description": "1.3MP，12mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电",
+      "remark": "U口型号须额外供电",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -37531,6 +37771,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -37566,14 +37814,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -37591,9 +37831,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -37648,19 +37888,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -37668,7 +37900,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -37846,7 +38078,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2013XM-12M-RBN-U(国内中性)",
       "materialCode": "313203228",
       "description": "1.3MP，12mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电",
+      "remark": "U口型号须额外供电",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -37855,6 +38087,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -37890,14 +38130,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -37915,9 +38147,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -37972,19 +38204,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -37992,7 +38216,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -38170,7 +38394,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2013XM-16M-RBN-U(国内标配)",
       "materialCode": "313203216",
       "description": "1.3MP，16mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电",
+      "remark": "U口型号须额外供电",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -38179,6 +38403,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -38214,14 +38446,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -38239,9 +38463,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -38296,19 +38520,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -38316,7 +38532,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -38494,7 +38710,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2013XM-16M-RBN-U(国内中性)",
       "materialCode": "313203230",
       "description": "1.3MP，16mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电",
+      "remark": "U口型号须额外供电",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -38503,6 +38719,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -38538,14 +38762,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -38563,9 +38779,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -38620,19 +38836,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -38640,7 +38848,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -38818,7 +39026,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2013XM-08L-RBN-U(国内标配)",
       "materialCode": "313203212",
       "description": "1.3MP，8mm镜头，4颗红色LED，半偏镜头罩，液态调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电",
+      "remark": "U口型号须额外供电",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -38827,6 +39035,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -38862,14 +39078,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -38887,9 +39095,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -38944,19 +39152,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -38964,7 +39164,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -39110,7 +39310,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2013XM-08L-RBN-U(国内中性)",
       "materialCode": "313203226",
       "description": "1.3MP，8mm镜头，4颗红色LED，半偏镜头罩，液态调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电",
+      "remark": "U口型号须额外供电",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -39119,6 +39319,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -39154,14 +39362,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -39179,9 +39379,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -39236,19 +39436,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -39256,7 +39448,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -39402,7 +39594,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2013XM-12L-RBN-U(国内标配)",
       "materialCode": "313203211",
       "description": "1.3MP，12mm镜头，4颗红色LED，半偏镜头罩，液态调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电",
+      "remark": "U口型号须额外供电",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -39411,6 +39603,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -39446,14 +39646,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -39471,9 +39663,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -39528,19 +39720,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -39548,7 +39732,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -39694,7 +39878,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2013XM-12L-RBN-U(国内中性)",
       "materialCode": "313203224",
       "description": "1.3MP，12mm镜头，4颗红色LED，半偏镜头罩，液态调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电",
+      "remark": "U口型号须额外供电",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -39703,6 +39887,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -39738,14 +39930,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -39763,9 +39947,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -39820,19 +40004,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -39840,7 +40016,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -39986,7 +40162,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2013XM-16L-RBN-U(国内标配)",
       "materialCode": "313203210",
       "description": "1.3MP，16mm镜头，4颗红色LED，半偏镜头罩，液态调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电",
+      "remark": "U口型号须额外供电",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -39995,6 +40171,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -40030,14 +40214,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -40055,9 +40231,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -40112,19 +40288,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -40132,7 +40300,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -40278,7 +40446,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2013XM-16L-RBN-U(国内中性)",
       "materialCode": "313203222",
       "description": "1.3MP，16mm镜头，4颗红色LED，半偏镜头罩，液态调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电",
+      "remark": "U口型号须额外供电",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -40287,6 +40455,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -40322,14 +40498,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -40347,9 +40515,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -40404,19 +40572,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -40424,7 +40584,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -40570,7 +40730,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2013XM-05M-RBN(国内标配)",
       "materialCode": "313203219",
       "description": "1.3MP，5mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -40578,6 +40738,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -40614,14 +40782,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -40639,9 +40799,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -40685,14 +40845,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -41014,7 +41166,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2013XM-05M-RBN(国内中性)",
       "materialCode": "313203235",
       "description": "1.3MP，5mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -41022,6 +41174,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -41058,14 +41218,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -41083,9 +41235,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -41129,14 +41281,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -41458,7 +41602,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2013XM-08M-RBN(国内标配)",
       "materialCode": "313203221",
       "description": "1.3MP，8mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -41466,6 +41610,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -41502,14 +41654,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -41527,9 +41671,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -41573,14 +41717,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -41902,7 +42038,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2013XM-08M-RBN(国内中性)",
       "materialCode": "313203234",
       "description": "1.3MP，8mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -41910,6 +42046,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -41946,14 +42090,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -41971,9 +42107,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -42017,14 +42153,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -42346,7 +42474,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2013XM-12M-RBN(国内标配)",
       "materialCode": "313203208",
       "description": "1.3MP，12mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -42354,6 +42482,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -42390,14 +42526,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -42415,9 +42543,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -42461,14 +42589,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -42790,7 +42910,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2013XM-12M-RBN(国内中性)",
       "materialCode": "313203229",
       "description": "1.3MP，12mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -42798,6 +42918,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -42834,14 +42962,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -42859,9 +42979,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -42905,14 +43025,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -43234,7 +43346,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2013XM-16M-RBN(国内标配)",
       "materialCode": "313203217",
       "description": "1.3MP，16mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -43242,6 +43354,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -43278,14 +43398,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -43303,9 +43415,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -43349,14 +43461,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -43678,7 +43782,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2013XM-16M-RBN(国内中性)",
       "materialCode": "313203233",
       "description": "1.3MP，16mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -43686,6 +43790,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -43722,14 +43834,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -43747,9 +43851,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -43793,14 +43897,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -44122,7 +44218,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2013XM-08L-RBN(国内标配)",
       "materialCode": "313203215",
       "description": "1.3MP，8mm镜头，4颗红色LED，半偏镜头罩，液态调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -44130,6 +44226,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -44166,14 +44270,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -44191,9 +44287,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -44237,14 +44333,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -44534,7 +44622,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2013XM-08L-RBN(国内中性)",
       "materialCode": "313203227",
       "description": "1.3MP，8mm镜头，4颗红色LED，半偏镜头罩，液态调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -44542,6 +44630,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -44578,14 +44674,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -44603,9 +44691,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -44649,14 +44737,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -44946,7 +45026,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2013XM-12L-RBN(国内标配)",
       "materialCode": "313203214",
       "description": "1.3MP，12mm镜头，4颗红色LED，半偏镜头罩，液态调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -44954,6 +45034,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -44990,14 +45078,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -45015,9 +45095,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -45061,14 +45141,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -45358,7 +45430,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2013XM-12L-RBN(国内中性)",
       "materialCode": "313203225",
       "description": "1.3MP，12mm镜头，4颗红色LED，半偏镜头罩，液态调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -45366,6 +45438,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -45402,14 +45482,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -45427,9 +45499,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -45473,14 +45545,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -45770,7 +45834,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2013XM-16L-RBN(国内标配)",
       "materialCode": "313203213",
       "description": "1.3MP，16mm镜头，4颗红色LED，半偏镜头罩，液态调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -45778,6 +45842,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -45814,14 +45886,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -45839,9 +45903,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -45885,14 +45949,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -46182,7 +46238,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2013XM-16L-RBN(国内中性)",
       "materialCode": "313203223",
       "description": "1.3MP，16mm镜头，4颗红色LED，半偏镜头罩，液态调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -46190,6 +46246,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -46226,14 +46290,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -46251,9 +46307,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -46297,14 +46353,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -46594,7 +46642,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2016XM-05M-RBN-U(国内标配)",
       "materialCode": "313202973",
       "description": "1.6MP，5mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电",
+      "remark": "U口型号须额外供电",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -46603,6 +46651,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -46638,14 +46694,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -46663,9 +46711,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -46720,19 +46768,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -46740,7 +46780,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -46918,7 +46958,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2016XM-05M-RBN-U(国内中性)",
       "materialCode": "313202974",
       "description": "1.6MP，5mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电",
+      "remark": "U口型号须额外供电",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -46927,6 +46967,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -46962,14 +47010,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -46987,9 +47027,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -47044,19 +47084,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -47064,7 +47096,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -47242,7 +47274,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2016XM-08M-RBN-U(国内标配)",
       "materialCode": "313202977",
       "description": "1.6MP，8mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电",
+      "remark": "U口型号须额外供电",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -47251,6 +47283,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -47286,14 +47326,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -47311,9 +47343,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -47368,19 +47400,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -47388,7 +47412,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -47566,7 +47590,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2016XM-08M-RBN-U(国内中性)",
       "materialCode": "313202978",
       "description": "1.6MP，8mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电",
+      "remark": "U口型号须额外供电",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -47575,6 +47599,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -47610,14 +47642,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -47635,9 +47659,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -47692,19 +47716,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -47712,7 +47728,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -47890,7 +47906,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2016XM-12M-RBN-U(国内标配)",
       "materialCode": "313202981",
       "description": "1.6MP，12mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电",
+      "remark": "U口型号须额外供电",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -47899,6 +47915,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -47934,14 +47958,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -47959,9 +47975,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -48016,19 +48032,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -48036,7 +48044,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -48214,7 +48222,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2016XM-12M-RBN-U(国内中性)",
       "materialCode": "313202982",
       "description": "1.6MP，12mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电",
+      "remark": "U口型号须额外供电",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -48223,6 +48231,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -48258,14 +48274,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -48283,9 +48291,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -48340,19 +48348,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -48360,7 +48360,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -48538,7 +48538,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2016XM-16M-RBN-U(国内标配)",
       "materialCode": "313202985",
       "description": "1.6MP，16mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电",
+      "remark": "U口型号须额外供电",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -48547,6 +48547,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -48582,14 +48590,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -48607,9 +48607,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -48664,19 +48664,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -48684,7 +48676,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -48862,7 +48854,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2016XM-16M-RBN-U(国内中性)",
       "materialCode": "313202986",
       "description": "1.6MP，16mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电",
+      "remark": "U口型号须额外供电",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -48871,6 +48863,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -48906,14 +48906,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -48931,9 +48923,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -48988,19 +48980,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -49008,7 +48992,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -49186,7 +49170,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2016XM-08L-RBN-U(国内标配)",
       "materialCode": "313203027",
       "description": "1.6MP，8mm镜头，4颗红色LED，半偏镜头罩，液态调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电",
+      "remark": "U口型号须额外供电",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -49195,6 +49179,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -49230,14 +49222,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -49255,9 +49239,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -49312,19 +49296,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -49332,7 +49308,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -49478,7 +49454,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2016XM-08L-RBN-U(国内中性)",
       "materialCode": "313203028",
       "description": "1.6MP，8mm镜头，4颗红色LED，半偏镜头罩，液态调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电",
+      "remark": "U口型号须额外供电",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -49487,6 +49463,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -49522,14 +49506,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -49547,9 +49523,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -49604,19 +49580,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -49624,7 +49592,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -49770,7 +49738,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2016XM-12L-RBN-U(国内标配)",
       "materialCode": "313203030",
       "description": "1.6MP，12mm镜头，4颗红色LED，半偏镜头罩，液态调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电",
+      "remark": "U口型号须额外供电",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -49779,6 +49747,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -49814,14 +49790,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -49839,9 +49807,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -49896,19 +49864,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -49916,7 +49876,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -50062,7 +50022,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2016XM-12L-RBN-U(国内中性)",
       "materialCode": "313203031",
       "description": "1.6MP，12mm镜头，4颗红色LED，半偏镜头罩，液态调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电",
+      "remark": "U口型号须额外供电",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -50071,6 +50031,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -50106,14 +50074,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -50131,9 +50091,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -50188,19 +50148,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -50208,7 +50160,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -50354,7 +50306,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2016XM-16L-RBN-U(国内标配)",
       "materialCode": "313203033",
       "description": "1.6MP，16mm镜头，4颗红色LED，半偏镜头罩，液态调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电",
+      "remark": "U口型号须额外供电",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -50363,6 +50315,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -50398,14 +50358,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -50423,9 +50375,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -50480,19 +50432,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -50500,7 +50444,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -50646,7 +50590,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2016XM-16L-RBN-U(国内中性)",
       "materialCode": "313203034",
       "description": "1.6MP，16mm镜头，4颗红色LED，半偏镜头罩，液态调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电",
+      "remark": "U口型号须额外供电",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -50655,6 +50599,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -50690,14 +50642,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -50715,9 +50659,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -50772,19 +50716,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -50792,7 +50728,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -50938,7 +50874,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2016XM-05M-RBN(国内标配)",
       "materialCode": "313202957",
       "description": "1.6MP，5mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -50946,6 +50882,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -50982,14 +50926,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -51007,9 +50943,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -51053,14 +50989,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -51382,7 +51310,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2016XM-05M-RBN(国内中性)",
       "materialCode": "313202958",
       "description": "1.6MP，5mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -51390,6 +51318,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -51426,14 +51362,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -51451,9 +51379,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -51497,14 +51425,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -51826,7 +51746,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2016XM-08M-RBN(国内标配)",
       "materialCode": "313202961",
       "description": "1.6MP，8mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -51834,6 +51754,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -51870,14 +51798,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -51895,9 +51815,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -51941,14 +51861,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -52270,7 +52182,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2016XM-08M-RBN(国内中性)",
       "materialCode": "313202962",
       "description": "1.6MP，8mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -52278,6 +52190,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -52314,14 +52234,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -52339,9 +52251,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -52385,14 +52297,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -52714,7 +52618,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2016XM-12M-RBN(国内标配)",
       "materialCode": "313202965",
       "description": "1.6MP，12mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -52722,6 +52626,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -52758,14 +52670,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -52783,9 +52687,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -52829,14 +52733,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -53158,7 +53054,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2016XM-12M-RBN(国内中性)",
       "materialCode": "313202966",
       "description": "1.6MP，12mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -53166,6 +53062,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -53202,14 +53106,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -53227,9 +53123,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -53273,14 +53169,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -53602,7 +53490,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2016XM-16M-RBN(国内标配)",
       "materialCode": "313202969",
       "description": "1.6MP，16mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -53610,6 +53498,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -53646,14 +53542,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -53671,9 +53559,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -53717,14 +53605,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -54046,7 +53926,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2016XM-16M-RBN(国内中性)",
       "materialCode": "313202970",
       "description": "1.6MP，16mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -54054,6 +53934,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -54090,14 +53978,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -54115,9 +53995,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -54161,14 +54041,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -54490,7 +54362,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2016XM-16M-WHN(国内标配)",
       "materialCode": "313203526",
       "description": "1.6MP，16mm镜头，20颗高亮白光，全透镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -54498,6 +54370,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -54551,9 +54431,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明PE防尘袋",
-          "code": "194200010",
-          "detail": "防尘袋6/250mm*145mm，扩展光源型号专用",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301021",
+          "detail": "200x250x0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -54597,14 +54477,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -54870,7 +54742,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2016XM-16M-WHN(国内中性)",
       "materialCode": "313203596",
       "description": "1.6MP，16mm镜头，20颗高亮白光，全透镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -54878,6 +54750,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -54931,9 +54811,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明PE防尘袋",
-          "code": "194200010",
-          "detail": "防尘袋6/250mm*145mm，扩展光源型号专用",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301021",
+          "detail": "200x250x0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -54977,14 +54857,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -55250,7 +55122,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2016XM-08L-RBN(国内标配)",
       "materialCode": "313202956",
       "description": "1.6MP，8mm镜头，4颗红色LED，半偏镜头罩，液态调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -55258,6 +55130,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -55294,14 +55174,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -55319,9 +55191,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -55365,14 +55237,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -55662,7 +55526,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2016XM-08L-RBN(国内中性)",
       "materialCode": "313203008",
       "description": "1.6MP，8mm镜头，4颗红色LED，半偏镜头罩，液态调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -55670,6 +55534,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -55706,14 +55578,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -55731,9 +55595,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -55777,14 +55641,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -56074,7 +55930,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2016XM-12L-RBN(国内标配)",
       "materialCode": "313203020",
       "description": "1.6MP，12mm镜头，4颗红色LED，半偏镜头罩，液态调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -56082,6 +55938,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -56118,14 +55982,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -56143,9 +55999,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -56189,14 +56045,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -56486,7 +56334,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2016XM-12L-RBN(国内中性)",
       "materialCode": "313203022",
       "description": "1.6MP，12mm镜头，4颗红色LED，半偏镜头罩，液态调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -56494,6 +56342,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -56530,14 +56386,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -56555,9 +56403,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -56601,14 +56449,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -56898,7 +56738,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2016XM-16L-RBN(国内标配)",
       "materialCode": "313203024",
       "description": "1.6MP，16mm镜头，4颗红色LED，半偏镜头罩，液态调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -56906,6 +56746,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -56942,14 +56790,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -56967,9 +56807,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -57013,14 +56853,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -57310,7 +57142,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2016XM-16L-RBN(国内中性)",
       "materialCode": "313203025",
       "description": "1.6MP，16mm镜头，4颗红色LED，半偏镜头罩，液态调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -57318,6 +57150,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -57354,14 +57194,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -57379,9 +57211,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -57425,14 +57257,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -57722,7 +57546,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2020RM-05M-RBN-U(国内标配)",
       "materialCode": "313203810",
       "description": "2MP，卷帘快门，5mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电",
+      "remark": "U口型号须额外供电",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -57731,6 +57555,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -57766,14 +57598,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -57791,9 +57615,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -57848,19 +57672,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -57868,7 +57684,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -58046,7 +57862,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2020RM-05M-RBN-U(国内中性)",
       "materialCode": "313203816",
       "description": "2MP，卷帘快门，5mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电",
+      "remark": "U口型号须额外供电",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -58055,6 +57871,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -58090,14 +57914,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -58115,9 +57931,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -58172,19 +57988,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -58192,7 +58000,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -58370,7 +58178,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2020RM-08M-RBN-U(国内标配)",
       "materialCode": "313203813",
       "description": "2MP，卷帘快门，8mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电",
+      "remark": "U口型号须额外供电",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -58379,6 +58187,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -58414,14 +58230,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -58439,9 +58247,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -58496,19 +58304,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -58516,7 +58316,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -58694,7 +58494,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2020RM-08M-RBN-U(国内中性)",
       "materialCode": "313203818",
       "description": "2MP，卷帘快门，8mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电",
+      "remark": "U口型号须额外供电",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -58703,6 +58503,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -58738,14 +58546,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -58763,9 +58563,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -58820,19 +58620,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -58840,7 +58632,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -59018,7 +58810,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2020RM-12M-RBN-U(国内标配)",
       "materialCode": "313203820",
       "description": "2MP，卷帘快门，12mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电",
+      "remark": "U口型号须额外供电",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -59027,6 +58819,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -59062,14 +58862,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -59087,9 +58879,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -59144,19 +58936,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -59164,7 +58948,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -59342,7 +59126,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2020RM-12M-RBN-U(国内中性)",
       "materialCode": "313203823",
       "description": "2MP，卷帘快门，12mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电",
+      "remark": "U口型号须额外供电",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -59351,6 +59135,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -59386,14 +59178,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -59411,9 +59195,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -59468,19 +59252,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -59488,7 +59264,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -59666,7 +59442,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2020RM-16M-RBN-U(国内标配)",
       "materialCode": "313203814",
       "description": "2MP，卷帘快门，16mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电",
+      "remark": "U口型号须额外供电",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -59675,6 +59451,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -59710,14 +59494,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -59735,9 +59511,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -59792,19 +59568,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -59812,7 +59580,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -59990,7 +59758,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2020RM-16M-RBN-U(国内中性)",
       "materialCode": "313203819",
       "description": "2MP，卷帘快门，16mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电",
+      "remark": "U口型号须额外供电",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -59999,6 +59767,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -60034,14 +59810,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -60059,9 +59827,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -60116,19 +59884,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -60136,7 +59896,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -60314,7 +60074,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2020RM-25M-RBN-U(国内标配)",
       "materialCode": "313203807",
       "description": "2MP，卷帘快门，25mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电",
+      "remark": "U口型号须额外供电",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -60323,6 +60083,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -60358,14 +60126,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -60383,9 +60143,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -60440,19 +60200,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -60460,7 +60212,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -60638,7 +60390,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2020RM-25M-RBN-U(国内中性)",
       "materialCode": "313203805",
       "description": "2MP，卷帘快门，25mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电",
+      "remark": "U口型号须额外供电",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -60647,6 +60399,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -60682,14 +60442,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -60707,9 +60459,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -60764,19 +60516,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -60784,7 +60528,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -60962,7 +60706,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2020RM-05M-RBN(国内标配)",
       "materialCode": "313203809",
       "description": "2MP，卷帘快门，5mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -60970,6 +60714,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -61006,14 +60758,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -61031,9 +60775,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -61077,14 +60821,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -61406,7 +61142,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2020RM-05M-RBN(国内中性)",
       "materialCode": "313203817",
       "description": "2MP，卷帘快门，5mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -61414,6 +61150,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -61450,14 +61194,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -61475,9 +61211,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -61521,14 +61257,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -61850,7 +61578,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2020RM-08M-RBN(国内标配)",
       "materialCode": "313203808",
       "description": "2MP，卷帘快门，8mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -61858,6 +61586,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -61894,14 +61630,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -61919,9 +61647,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -61965,14 +61693,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -62294,7 +62014,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2020RM-08M-RBN(国内中性)",
       "materialCode": "313203815",
       "description": "2MP，卷帘快门，8mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -62302,6 +62022,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -62338,14 +62066,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -62363,9 +62083,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -62409,14 +62129,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -62738,7 +62450,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2020RM-12M-RBN(国内标配)",
       "materialCode": "313203821",
       "description": "2MP，卷帘快门，12mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -62746,6 +62458,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -62782,14 +62502,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -62807,9 +62519,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -62853,14 +62565,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -63182,7 +62886,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2020RM-12M-RBN(国内中性)",
       "materialCode": "313203822",
       "description": "2MP，卷帘快门，12mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -63190,6 +62894,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -63226,14 +62938,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -63251,9 +62955,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -63297,14 +63001,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -63626,7 +63322,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2020RM-16M-RBN(国内标配)",
       "materialCode": "313203812",
       "description": "2MP，卷帘快门，16mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -63634,6 +63330,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -63670,14 +63374,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -63695,9 +63391,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -63741,14 +63437,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -64070,7 +63758,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2020RM-16M-RBN(国内中性)",
       "materialCode": "313203811",
       "description": "2MP，卷帘快门，16mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -64078,6 +63766,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -64114,14 +63810,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -64139,9 +63827,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -64185,14 +63873,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -64514,7 +64194,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2020RM-25M-RBN(国内标配)",
       "materialCode": "313203806",
       "description": "2MP，卷帘快门，25mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -64522,6 +64202,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -64558,14 +64246,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -64583,9 +64263,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -64629,14 +64309,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -64958,7 +64630,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2020RM-25M-RBN(国内中性)",
       "materialCode": "313203804",
       "description": "2MP，卷帘快门，25mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -64966,6 +64638,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -65002,14 +64682,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -65027,9 +64699,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -65073,14 +64745,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -65402,7 +65066,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2023XM-05M-RBN-U(国内标配)",
       "materialCode": "313202682",
       "description": "2.4MP，5mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408231；添加：202408955",
+      "remark": "U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408231；添加：202408955",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -65411,6 +65075,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -65446,14 +65118,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -65471,9 +65135,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -65528,19 +65192,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -65548,7 +65204,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -65726,7 +65382,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2023XM-05M-RBN-U(国内中性)",
       "materialCode": "313202795",
       "description": "2.4MP，5mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408231；添加：202408955",
+      "remark": "U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408231；添加：202408955",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -65735,6 +65391,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -65770,14 +65434,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -65795,9 +65451,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -65852,19 +65508,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -65872,7 +65520,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -66050,7 +65698,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2023XM-08M-RBN-U(国内标配)",
       "materialCode": "313202427",
       "description": "2.4MP，8mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202407730；添加：202408957",
+      "remark": "U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202407730；添加：202408957",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -66059,6 +65707,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -66094,14 +65750,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -66119,9 +65767,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -66176,19 +65824,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -66196,7 +65836,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -66374,7 +66014,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2023XM-08M-RBN-U(国内中性)",
       "materialCode": "313202796",
       "description": "2.4MP，8mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202407730；添加：202408957",
+      "remark": "U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202407730；添加：202408957",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -66383,6 +66023,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -66418,14 +66066,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -66443,9 +66083,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -66500,19 +66140,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -66520,7 +66152,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -66698,7 +66330,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2023XM-12M-RBN-U(国内标配)",
       "materialCode": "313202826",
       "description": "2.4MP，12mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408442；添加：202408951",
+      "remark": "U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408442；添加：202408951",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -66707,6 +66339,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -66742,14 +66382,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -66767,9 +66399,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -66824,19 +66456,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -66844,7 +66468,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -67022,7 +66646,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2023XM-12M-RBN-U(国内中性)",
       "materialCode": "313202829",
       "description": "2.4MP，12mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408442；添加：202408951",
+      "remark": "U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408442；添加：202408951",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -67031,6 +66655,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -67066,14 +66698,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -67091,9 +66715,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -67148,19 +66772,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -67168,7 +66784,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -67346,7 +66962,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2023XM-16M-RBN-U(国内标配)",
       "materialCode": "313202684",
       "description": "2.4MP，16mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408230；添加：202408956",
+      "remark": "U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408230；添加：202408956",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -67355,6 +66971,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -67390,14 +67014,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -67415,9 +67031,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -67472,19 +67088,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -67492,7 +67100,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -67670,7 +67278,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2023XM-16M-RBN-U(国内中性)",
       "materialCode": "313202797",
       "description": "2.4MP，16mm镜头，4颗红色LED，半偏镜头罩，机械调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408230；添加：202408956",
+      "remark": "U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408230；添加：202408956",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -67679,6 +67287,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -67714,14 +67330,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -67739,9 +67347,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -67796,19 +67404,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -67816,7 +67416,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -67994,7 +67594,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2023XM-08L-RBN-U(国内标配)",
       "materialCode": "313202783",
       "description": "2.4MP，8mm镜头，4颗红色LED，半偏镜头罩，液态调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408317；添加：202408954",
+      "remark": "U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408317；添加：202408954",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -68003,6 +67603,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -68038,14 +67646,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -68063,9 +67663,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -68120,19 +67720,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -68140,7 +67732,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -68286,7 +67878,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2023XM-08L-RBN-U(国内中性)",
       "materialCode": "313202927",
       "description": "2.4MP，8mm镜头，4颗红色LED，半偏镜头罩，液态调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408317；添加：202408954",
+      "remark": "U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408317；添加：202408954",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -68295,6 +67887,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -68330,14 +67930,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -68355,9 +67947,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -68412,19 +68004,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -68432,7 +68016,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -68578,7 +68162,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2023XM-12L-RBN-U(国内标配)",
       "materialCode": "313202785",
       "description": "2.4MP，12mm镜头，4颗红色LED，半偏镜头罩，液态调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408318；添加：202408953",
+      "remark": "U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408318；添加：202408953",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -68587,6 +68171,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -68622,14 +68214,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -68647,9 +68231,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -68704,19 +68288,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -68724,7 +68300,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -68870,7 +68446,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2023XM-12L-RBN-U(国内中性)",
       "materialCode": "313202929",
       "description": "2.4MP，12mm镜头，4颗红色LED，半偏镜头罩，液态调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408318；添加：202408953",
+      "remark": "U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408318；添加：202408953",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -68879,6 +68455,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -68914,14 +68498,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -68939,9 +68515,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -68996,19 +68572,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -69016,7 +68584,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -69162,7 +68730,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2023XM-16L-RBN-U(国内标配)",
       "materialCode": "313202786",
       "description": "2.4MP，16mm镜头，4颗红色LED，半偏镜头罩，液态调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408319；添加：202408952",
+      "remark": "U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408319；添加：202408952",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -69171,6 +68739,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -69206,14 +68782,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -69231,9 +68799,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -69288,19 +68856,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -69308,7 +68868,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -69454,7 +69014,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2023XM-16L-RBN-U(国内中性)",
       "materialCode": "313202931",
       "description": "2.4MP，16mm镜头，4颗红色LED，半偏镜头罩，液态调焦，U口型号",
-      "remark": "不配线缆，需额外下单，U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408319；添加：202408952",
+      "remark": "U口型号须额外供电。配置红外灯板需要删除与添加的前端组件，删除：202408319；添加：202408952",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -69463,6 +69023,14 @@ window.PEIDAN_DATA = {
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
           "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "2m普通单U口",
+          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
+          "code": "310102959",
+          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
+          "remark": "推荐搭配DC圆头适配器：310101855"
         },
         {
           "category": "灯板",
@@ -69498,14 +69066,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -69523,9 +69083,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -69580,19 +69140,11 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "一体线",
-          "series": "2m普通单U口",
-          "name": "MV-IDAPE-M12A17F-U2DC-ST-2m",
-          "code": "310102959",
-          "detail": "17pin航插头转USB2.0+DC圆孔供电，2米静态线缆，线缆特性：静态铺设，弯折半径：12D",
-          "remark": "推荐搭配DC圆头适配器：310101855"
-        },
-        {
-          "category": "一体线",
           "series": "2m普通组合U口",
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-ST-2m",
           "code": "310101295",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，2米静态线缆，线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101295"
+          "remark": "删除：310102959，添加：310101295"
         },
         {
           "category": "一体线",
@@ -69600,7 +69152,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-PE-M12A17pF-openU2DB9-HF-2m",
           "code": "310101297",
           "detail": "17pin航插头转8pin端子+USB2.0+DB9，3米高柔线缆，线缆特性：拖链500W次，运动速度60次/分，弯折半径：12D；",
-          "remark": "删除：101515363，添加：310101297"
+          "remark": "删除：310102959，添加：310101297"
         },
         {
           "category": "灯板",
@@ -69746,7 +69298,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2023XM-05M-RBN(国内标配)",
       "materialCode": "313202681",
       "description": "2.4MP，5mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单。配置红外灯板需要删除与添加的前端组件，删除：202408231；添加：202408955",
+      "remark": "配置红外灯板需要删除与添加的前端组件，删除：202408231；添加：202408955",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -69754,6 +69306,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -69790,14 +69350,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -69815,9 +69367,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -69861,14 +69413,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -70190,7 +69734,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2023XM-05M-RBN(国内中性)",
       "materialCode": "313202792",
       "description": "2.4MP，5mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单。配置红外灯板需要删除与添加的前端组件，删除：202408231；添加：202408955",
+      "remark": "配置红外灯板需要删除与添加的前端组件，删除：202408231；添加：202408955",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -70198,6 +69742,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -70234,14 +69786,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -70259,9 +69803,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -70305,14 +69849,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -70634,7 +70170,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2023XM-08M-RBN(国内标配)",
       "materialCode": "313202342",
       "description": "2.4MP，8mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单。配置红外灯板需要删除与添加的前端组件，删除：202407730；添加：202408957",
+      "remark": "配置红外灯板需要删除与添加的前端组件，删除：202407730；添加：202408957",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -70642,6 +70178,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -70678,14 +70222,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -70703,9 +70239,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -70749,14 +70285,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -71078,7 +70606,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2023XM-08M-RBN(国内中性)",
       "materialCode": "313202793",
       "description": "2.4MP，8mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单。配置红外灯板需要删除与添加的前端组件，删除：202407730；添加：202408957",
+      "remark": "配置红外灯板需要删除与添加的前端组件，删除：202407730；添加：202408957",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -71086,6 +70614,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -71122,14 +70658,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -71147,9 +70675,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -71193,14 +70721,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -71522,7 +71042,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2023XM-12M-RBN(国内标配)",
       "materialCode": "313202827",
       "description": "2.4MP，12mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单。配置红外灯板需要删除与添加的前端组件，删除：202408442；添加：202408951",
+      "remark": "配置红外灯板需要删除与添加的前端组件，删除：202408442；添加：202408951",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -71530,6 +71050,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -71566,14 +71094,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -71591,9 +71111,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -71637,14 +71157,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -71966,7 +71478,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2023XM-12M-RBN(国内中性)",
       "materialCode": "313202824",
       "description": "2.4MP，12mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单。配置红外灯板需要删除与添加的前端组件，删除：202408442；添加：202408951",
+      "remark": "配置红外灯板需要删除与添加的前端组件，删除：202408442；添加：202408951",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -71974,6 +71486,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -72010,14 +71530,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -72035,9 +71547,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -72081,14 +71593,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -72410,7 +71914,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2023XM-16M-RBN(国内标配)",
       "materialCode": "313202683",
       "description": "2.4MP，16mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单。配置红外灯板需要删除与添加的前端组件，删除：202408230；添加：202408956",
+      "remark": "配置红外灯板需要删除与添加的前端组件，删除：202408230；添加：202408956",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -72418,6 +71922,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -72454,14 +71966,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -72479,9 +71983,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -72525,14 +72029,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -72854,7 +72350,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2023XM-16M-RBN(国内中性)",
       "materialCode": "313202794",
       "description": "2.4MP，16mm镜头，4颗红色LED，半偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单。配置红外灯板需要删除与添加的前端组件，删除：202408230；添加：202408956",
+      "remark": "配置红外灯板需要删除与添加的前端组件，删除：202408230；添加：202408956",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -72862,6 +72358,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -72898,14 +72402,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -72923,9 +72419,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -72969,14 +72465,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -73298,7 +72786,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2023XM-16M-WHN(国内标配)",
       "materialCode": "313203314",
       "description": "2.4MP，16mm镜头，20颗高亮白光，全透镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -73306,6 +72794,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -73359,9 +72855,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明PE防尘袋",
-          "code": "194200010",
-          "detail": "防尘袋6/250mm*145mm，扩展光源型号专用",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301021",
+          "detail": "200x250x0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -73405,14 +72901,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -73678,7 +73166,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2023XM-16M-WHN(国内中性)",
       "materialCode": "313203516",
       "description": "2.4MP，16mm镜头，20颗高亮白光，全透镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -73686,6 +73174,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -73739,9 +73235,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明PE防尘袋",
-          "code": "194200010",
-          "detail": "防尘袋6/250mm*145mm，扩展光源型号专用",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301021",
+          "detail": "200x250x0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -73785,14 +73281,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -74058,7 +73546,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2023XM-16M-WHP(国内标配)",
       "materialCode": "313203519",
       "description": "2.4MP，16mm镜头，20颗高亮白光，全偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -74066,6 +73554,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -74119,9 +73615,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明PE防尘袋",
-          "code": "194200010",
-          "detail": "防尘袋6/250mm*145mm，扩展光源型号专用",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301021",
+          "detail": "200x250x0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -74165,14 +73661,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -74438,7 +73926,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2023XM-16M-WHP(国内中性)",
       "materialCode": "313203520",
       "description": "2.4MP，16mm镜头，20颗高亮白光，全偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -74446,6 +73934,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -74499,9 +73995,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明PE防尘袋",
-          "code": "194200010",
-          "detail": "防尘袋6/250mm*145mm，扩展光源型号专用",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301021",
+          "detail": "200x250x0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -74545,14 +74041,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -74818,7 +74306,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2023XM-08L-RBN(国内标配)",
       "materialCode": "313202754",
       "description": "2.4MP，8mm镜头，4颗红色LED，半偏镜头罩，液态调焦，网口型号",
-      "remark": "不配线缆，需额外下单。配置红外灯板需要删除与添加的前端组件，删除：202408317；添加：202408954",
+      "remark": "配置红外灯板需要删除与添加的前端组件，删除：202408317；添加：202408954",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -74826,6 +74314,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -74862,14 +74358,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -74887,9 +74375,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -74933,14 +74421,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -75230,7 +74710,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2023XM-08L-RBN(国内中性)",
       "materialCode": "313202920",
       "description": "2.4MP，8mm镜头，4颗红色LED，半偏镜头罩，液态调焦，网口型号",
-      "remark": "不配线缆，需额外下单。配置红外灯板需要删除与添加的前端组件，删除：202408317；添加：202408954",
+      "remark": "配置红外灯板需要删除与添加的前端组件，删除：202408317；添加：202408954",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -75238,6 +74718,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -75274,14 +74762,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -75299,9 +74779,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -75345,14 +74825,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -75642,7 +75114,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2023XM-12L-RBN(国内标配)",
       "materialCode": "313202755",
       "description": "2.4MP，12mm镜头，4颗红色LED，半偏镜头罩，液态调焦，网口型号",
-      "remark": "不配线缆，需额外下单。配置红外灯板需要删除与添加的前端组件，删除：202408318；添加：202408953",
+      "remark": "配置红外灯板需要删除与添加的前端组件，删除：202408318；添加：202408953",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -75650,6 +75122,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -75686,14 +75166,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -75711,9 +75183,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -75757,14 +75229,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -76054,7 +75518,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2023XM-12L-RBN(国内中性)",
       "materialCode": "313202928",
       "description": "2.4MP，12mm镜头，4颗红色LED，半偏镜头罩，液态调焦，网口型号",
-      "remark": "不配线缆，需额外下单。配置红外灯板需要删除与添加的前端组件，删除：202408318；添加：202408953",
+      "remark": "配置红外灯板需要删除与添加的前端组件，删除：202408318；添加：202408953",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -76062,6 +75526,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -76098,14 +75570,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -76123,9 +75587,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -76169,14 +75633,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -76466,7 +75922,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2023XM-16L-RBN(国内标配)",
       "materialCode": "313202756",
       "description": "2.4MP，16mm镜头，4颗红色LED，半偏镜头罩，液态调焦，网口型号",
-      "remark": "不配线缆，需额外下单。配置红外灯板需要删除与添加的前端组件，删除：202408319；添加：202408952",
+      "remark": "配置红外灯板需要删除与添加的前端组件，删除：202408319；添加：202408952",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -76474,6 +75930,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -76510,14 +75974,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -76535,9 +75991,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -76581,14 +76037,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -76878,7 +76326,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID2023XM-16L-RBN(国内中性)",
       "materialCode": "313202930",
       "description": "2.4MP，16mm镜头，4颗红色LED，半偏镜头罩，液态调焦，网口型号",
-      "remark": "不配线缆，需额外下单。配置红外灯板需要删除与添加的前端组件，删除：202408319；添加：202408952",
+      "remark": "配置红外灯板需要删除与添加的前端组件，删除：202408319；添加：202408952",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -76886,6 +76334,14 @@ window.PEIDAN_DATA = {
           "name": "ID2000XM安装板",
           "code": "192139550",
           "detail": "V-读码器027-安装支架，适配ID2000XM",
+          "remark": ""
+        },
+        {
+          "category": "一体线",
+          "series": "3m普通网口公头",
+          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
+          "code": "310101292",
+          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -76922,14 +76378,6 @@ window.PEIDAN_DATA = {
         },
         {
           "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-填充物",
-          "code": "194406782",
-          "detail": "192X140X50,机器视觉 视觉传感器 填充EPE，适配ID2000XM/ID3000RM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
           "series": "螺丝包",
           "name": "螺丝包M3×6",
           "code": "193100773",
@@ -76947,9 +76395,9 @@ window.PEIDAN_DATA = {
         {
           "category": "扩展配件",
           "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194300023",
-          "detail": "D-63 v1.1 100x175x0.04mm 透明防尘袋，适配自动调焦款",
+          "name": "智能ID复合抽真空袋",
+          "code": "194301047",
+          "detail": "210X160X0.16mm-智能ID复合抽真空袋",
           "remark": ""
         }
       ],
@@ -76993,14 +76441,6 @@ window.PEIDAN_DATA = {
           "code": "310100843",
           "detail": "交流电源线_国标_弯三插_open_2米(中性)",
           "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "一体线",
-          "series": "3m普通网口公头",
-          "name": "MV-IDA-PE-M12A17pF-openRJ45DB9-ST-3m",
-          "code": "310101292",
-          "detail": "17pin航插头转open绿色端子/RJ45公头/DB9,网口公头,静态3米线缆，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "一体线",
@@ -104746,7 +104186,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID3040RM-08M-RBN(国内标配)",
       "materialCode": "313202816",
       "description": "4MP，8mm镜头，4颗红色LED，半偏镜头罩，机械调焦",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -104754,6 +104194,22 @@ window.PEIDAN_DATA = {
           "name": "ID3000XM安装板",
           "code": "192107657",
           "detail": "V-读码器018-支架，适配ID3000XM/ID3000RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -104861,14 +104317,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -104981,14 +104429,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -105254,7 +104694,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID3040RM-08M-RBN(国内中性)",
       "materialCode": "313202819",
       "description": "4MP，8mm镜头，4颗红色LED，半偏镜头罩，机械调焦",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -105262,6 +104702,22 @@ window.PEIDAN_DATA = {
           "name": "ID3000XM安装板",
           "code": "192107657",
           "detail": "V-读码器018-支架，适配ID3000XM/ID3000RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -105369,14 +104825,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -105489,14 +104937,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -105762,7 +105202,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID3040RM-12M-RBN(国内标配)",
       "materialCode": "313202564",
       "description": "4MP，12mm镜头，4颗红色LED，半偏镜头罩，机械调焦",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -105770,6 +105210,22 @@ window.PEIDAN_DATA = {
           "name": "ID3000XM安装板",
           "code": "192107657",
           "detail": "V-读码器018-支架，适配ID3000XM/ID3000RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -105877,14 +105333,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -105997,14 +105445,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -106270,7 +105710,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID3040RM-12M-RBN(国内中性)",
       "materialCode": "313202565",
       "description": "4MP，12mm镜头，4颗红色LED，半偏镜头罩，机械调焦",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -106278,6 +105718,22 @@ window.PEIDAN_DATA = {
           "name": "ID3000XM安装板",
           "code": "192107657",
           "detail": "V-读码器018-支架，适配ID3000XM/ID3000RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -106385,14 +105841,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -106505,14 +105953,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -106778,7 +106218,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID3040RM-16M-RBN(国内标配)",
       "materialCode": "313202817",
       "description": "4MP，16mm镜头，4颗红色LED，半偏镜头罩，机械调焦",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -106786,6 +106226,22 @@ window.PEIDAN_DATA = {
           "name": "ID3000XM安装板",
           "code": "192107657",
           "detail": "V-读码器018-支架，适配ID3000XM/ID3000RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -106893,14 +106349,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -107013,14 +106461,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -107286,7 +106726,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID3040RM-16M-RBN(国内中性)",
       "materialCode": "313202820",
       "description": "4MP，16mm镜头，4颗红色LED，半偏镜头罩，机械调焦",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -107294,6 +106734,22 @@ window.PEIDAN_DATA = {
           "name": "ID3000XM安装板",
           "code": "192107657",
           "detail": "V-读码器018-支架，适配ID3000XM/ID3000RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -107401,14 +106857,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -107521,14 +106969,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -107794,7 +107234,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID3040RM-16M-WHN(国内标配)",
       "materialCode": "313203647",
       "description": "4MP，16mm镜头，20颗高亮白光，全透镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -107802,6 +107242,22 @@ window.PEIDAN_DATA = {
           "name": "ID3000XM安装板",
           "code": "192107657",
           "detail": "V-读码器018-支架，适配ID3000XM/ID3000RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -107909,14 +107365,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -108029,14 +107477,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -108246,7 +107686,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID3040RM-16M-WHN(国内中性)",
       "materialCode": "313203675",
       "description": "4MP，16mm镜头，20颗高亮白光，全透镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -108254,6 +107694,22 @@ window.PEIDAN_DATA = {
           "name": "ID3000XM安装板",
           "code": "192107657",
           "detail": "V-读码器018-支架，适配ID3000XM/ID3000RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -108361,14 +107817,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -108481,14 +107929,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -108698,7 +108138,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID3040RM-16M-WHP(国内标配)",
       "materialCode": "313203649",
       "description": "4MP，16mm镜头，20颗高亮白光，全偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -108706,6 +108146,22 @@ window.PEIDAN_DATA = {
           "name": "ID3000XM安装板",
           "code": "192107657",
           "detail": "V-读码器018-支架，适配ID3000XM/ID3000RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -108813,14 +108269,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -108933,14 +108381,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -109150,7 +108590,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID3040RM-16M-WHP(国内中性)",
       "materialCode": "313203684",
       "description": "4MP，16mm镜头，20颗高亮白光，全偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -109158,6 +108598,22 @@ window.PEIDAN_DATA = {
           "name": "ID3000XM安装板",
           "code": "192107657",
           "detail": "V-读码器018-支架，适配ID3000XM/ID3000RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -109265,14 +108721,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -109385,14 +108833,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -109602,7 +109042,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID3040RM-25M-RBN(国内标配)",
       "materialCode": "313202818",
       "description": "4MP，25mm镜头，4颗红色LED，半偏镜头罩，机械调焦",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -109610,6 +109050,22 @@ window.PEIDAN_DATA = {
           "name": "ID3000XM安装板",
           "code": "192107657",
           "detail": "V-读码器018-支架，适配ID3000XM/ID3000RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -109717,14 +109173,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -109837,14 +109285,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -110110,7 +109550,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID3040RM-25M-RBN(国内中性)",
       "materialCode": "313202821",
       "description": "4MP，25mm镜头，4颗红色LED，半偏镜头罩，机械调焦",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -110118,6 +109558,22 @@ window.PEIDAN_DATA = {
           "name": "ID3000XM安装板",
           "code": "192107657",
           "detail": "V-读码器018-支架，适配ID3000XM/ID3000RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -110225,14 +109681,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -110345,14 +109793,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -110618,7 +110058,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID3040RM-25M-WHN(国内标配)",
       "materialCode": "313203415",
       "description": "4MP，25mm镜头，20颗高亮白光，全透镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -110626,6 +110066,22 @@ window.PEIDAN_DATA = {
           "name": "ID3000XM安装板",
           "code": "192107657",
           "detail": "V-读码器018-支架，适配ID3000XM/ID3000RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -110733,14 +110189,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -110853,14 +110301,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -111070,7 +110510,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID3040RM-25M-WHN(国内中性)",
       "materialCode": "313203574",
       "description": "4MP，25mm镜头，20颗高亮白光，全透镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -111078,6 +110518,22 @@ window.PEIDAN_DATA = {
           "name": "ID3000XM安装板",
           "code": "192107657",
           "detail": "V-读码器018-支架，适配ID3000XM/ID3000RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -111185,14 +110641,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -111305,14 +110753,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -111522,7 +110962,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID3040RM-25M-WHP(国内标配)",
       "materialCode": "313203645",
       "description": "4MP，25mm镜头，20颗高亮白光，全偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -111530,6 +110970,22 @@ window.PEIDAN_DATA = {
           "name": "ID3000XM安装板",
           "code": "192107657",
           "detail": "V-读码器018-支架，适配ID3000XM/ID3000RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -111637,14 +111093,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -111757,14 +111205,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -111974,7 +111414,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID3040RM-25M-WHP(国内中性)",
       "materialCode": "313203681",
       "description": "4MP，25mm镜头，20颗高亮白光，全偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -111982,6 +111422,22 @@ window.PEIDAN_DATA = {
           "name": "ID3000XM安装板",
           "code": "192107657",
           "detail": "V-读码器018-支架，适配ID3000XM/ID3000RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -112089,14 +111545,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -112209,14 +111657,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -112426,7 +111866,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID3040RM-00C-NNN(国内标配)",
       "materialCode": "313202863",
       "description": "4MP，卷帘快门，无镜头，无自带光源",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -112434,6 +111874,22 @@ window.PEIDAN_DATA = {
           "name": "ID3000XM安装板",
           "code": "192107657",
           "detail": "V-读码器018-支架，适配ID3000XM/ID3000RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -112533,14 +111989,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -112653,14 +112101,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -112790,7 +112230,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID3040RM-00C-NNN(国内中性)",
       "materialCode": "313203012",
       "description": "4MP，卷帘快门，无镜头，无自带光源",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -112798,6 +112238,22 @@ window.PEIDAN_DATA = {
           "name": "ID3000XM安装板",
           "code": "192107657",
           "detail": "V-读码器018-支架，适配ID3000XM/ID3000RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -112897,14 +112353,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -113017,14 +112465,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -121722,7 +121162,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID3060RM-08M-RBN(国内标配)",
       "materialCode": "313202810",
       "description": "6MP，8mm镜头，4颗红色LED，半偏镜头罩，机械调焦",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -121730,6 +121170,22 @@ window.PEIDAN_DATA = {
           "name": "ID3000XM安装板",
           "code": "192107657",
           "detail": "V-读码器018-支架，适配ID3000XM/ID3000RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -121837,14 +121293,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -121957,14 +121405,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -122230,7 +121670,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID3060RM-08M-RBN(国内中性)",
       "materialCode": "313202813",
       "description": "6MP，8mm镜头，4颗红色LED，半偏镜头罩，机械调焦",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -122238,6 +121678,22 @@ window.PEIDAN_DATA = {
           "name": "ID3000XM安装板",
           "code": "192107657",
           "detail": "V-读码器018-支架，适配ID3000XM/ID3000RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -122345,14 +121801,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -122465,14 +121913,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -122738,7 +122178,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID3060RM-12M-RBN(国内标配)",
       "materialCode": "313202530",
       "description": "6MP，12mm镜头，4颗红色LED，半偏镜头罩，机械调焦",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -122746,6 +122186,22 @@ window.PEIDAN_DATA = {
           "name": "ID3000XM安装板",
           "code": "192107657",
           "detail": "V-读码器018-支架，适配ID3000XM/ID3000RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -122853,14 +122309,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -122973,14 +122421,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -123246,7 +122686,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID3060RM-12M-RBN(国内中性)",
       "materialCode": "313202540",
       "description": "6MP，12mm镜头，4颗红色LED，半偏镜头罩，机械调焦",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -123254,6 +122694,22 @@ window.PEIDAN_DATA = {
           "name": "ID3000XM安装板",
           "code": "192107657",
           "detail": "V-读码器018-支架，适配ID3000XM/ID3000RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -123361,14 +122817,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -123481,14 +122929,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -123754,7 +123194,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID3060RM-16M-RBN(国内标配)",
       "materialCode": "313202811",
       "description": "6MP，16mm镜头，4颗红色LED，半偏镜头罩，机械调焦",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -123762,6 +123202,22 @@ window.PEIDAN_DATA = {
           "name": "ID3000XM安装板",
           "code": "192107657",
           "detail": "V-读码器018-支架，适配ID3000XM/ID3000RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -123869,14 +123325,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -123989,14 +123437,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -124262,7 +123702,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID3060RM-16M-RBN(国内中性)",
       "materialCode": "313202814",
       "description": "6MP，16mm镜头，4颗红色LED，半偏镜头罩，机械调焦",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -124270,6 +123710,22 @@ window.PEIDAN_DATA = {
           "name": "ID3000XM安装板",
           "code": "192107657",
           "detail": "V-读码器018-支架，适配ID3000XM/ID3000RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -124377,14 +123833,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -124497,14 +123945,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -124770,7 +124210,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID3060RM-16M-WHN(国内标配)",
       "materialCode": "313203648",
       "description": "6MP，16mm镜头，20颗高亮白光，全透镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -124778,6 +124218,22 @@ window.PEIDAN_DATA = {
           "name": "ID3000XM安装板",
           "code": "192107657",
           "detail": "V-读码器018-支架，适配ID3000XM/ID3000RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -124885,14 +124341,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -125005,14 +124453,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -125222,7 +124662,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID3060RM-16M-WHN(国内中性)",
       "materialCode": "313203678",
       "description": "6MP，16mm镜头，20颗高亮白光，全透镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -125230,6 +124670,22 @@ window.PEIDAN_DATA = {
           "name": "ID3000XM安装板",
           "code": "192107657",
           "detail": "V-读码器018-支架，适配ID3000XM/ID3000RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -125337,14 +124793,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -125457,14 +124905,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -125674,7 +125114,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID3060RM-16M-WHP(国内标配)",
       "materialCode": "313203650",
       "description": "6MP，16mm镜头，20颗高亮白光，全偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -125682,6 +125122,22 @@ window.PEIDAN_DATA = {
           "name": "ID3000XM安装板",
           "code": "192107657",
           "detail": "V-读码器018-支架，适配ID3000XM/ID3000RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -125789,14 +125245,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -125909,14 +125357,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -126126,7 +125566,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID3060RM-16M-WHP(国内中性)",
       "materialCode": "313203690",
       "description": "6MP，16mm镜头，20颗高亮白光，全偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -126134,6 +125574,22 @@ window.PEIDAN_DATA = {
           "name": "ID3000XM安装板",
           "code": "192107657",
           "detail": "V-读码器018-支架，适配ID3000XM/ID3000RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -126241,14 +125697,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -126361,14 +125809,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -126578,7 +126018,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID3060RM-25M-RBN(国内标配)",
       "materialCode": "313202812",
       "description": "6MP，25mm镜头，4颗红色LED，半偏镜头罩，机械调焦",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -126586,6 +126026,22 @@ window.PEIDAN_DATA = {
           "name": "ID3000XM安装板",
           "code": "192107657",
           "detail": "V-读码器018-支架，适配ID3000XM/ID3000RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -126693,14 +126149,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -126813,14 +126261,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -127086,7 +126526,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID3060RM-25M-RBN(国内中性)",
       "materialCode": "313202815",
       "description": "6MP，25mm镜头，4颗红色LED，半偏镜头罩，机械调焦",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -127094,6 +126534,22 @@ window.PEIDAN_DATA = {
           "name": "ID3000XM安装板",
           "code": "192107657",
           "detail": "V-读码器018-支架，适配ID3000XM/ID3000RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -127201,14 +126657,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -127321,14 +126769,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -127594,7 +127034,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID3060RM-25M-WHN(国内标配)",
       "materialCode": "313203317",
       "description": "6MP，25mm镜头，20颗高亮白光，全透镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -127602,6 +127042,22 @@ window.PEIDAN_DATA = {
           "name": "ID3000XM安装板",
           "code": "192107657",
           "detail": "V-读码器018-支架，适配ID3000XM/ID3000RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -127709,14 +127165,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -127829,14 +127277,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -128046,7 +127486,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID3060RM-25M-WHN(国内中性)",
       "materialCode": "313203605",
       "description": "6MP，25mm镜头，20颗高亮白光，全透镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -128054,6 +127494,22 @@ window.PEIDAN_DATA = {
           "name": "ID3000XM安装板",
           "code": "192107657",
           "detail": "V-读码器018-支架，适配ID3000XM/ID3000RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -128161,14 +127617,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -128281,14 +127729,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -128498,7 +127938,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID3060RM-25M-WHP(国内标配)",
       "materialCode": "313203646",
       "description": "6MP，25mm镜头，20颗高亮白光，全偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -128506,6 +127946,22 @@ window.PEIDAN_DATA = {
           "name": "ID3000XM安装板",
           "code": "192107657",
           "detail": "V-读码器018-支架，适配ID3000XM/ID3000RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -128613,14 +128069,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -128733,14 +128181,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -128950,7 +128390,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID3060RM-25M-WHP(国内中性)",
       "materialCode": "313203687",
       "description": "6MP，25mm镜头，20颗高亮白光，全偏镜头罩，机械调焦，网口型号",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -128958,6 +128398,22 @@ window.PEIDAN_DATA = {
           "name": "ID3000XM安装板",
           "code": "192107657",
           "detail": "V-读码器018-支架，适配ID3000XM/ID3000RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -129065,14 +128521,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -129185,14 +128633,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -129402,7 +128842,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID3060RM-00C-NNN(国内标配)",
       "materialCode": "313202862",
       "description": "6MP，卷帘快门，无镜头，无自带光源",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -129410,6 +128850,22 @@ window.PEIDAN_DATA = {
           "name": "ID3000XM安装板",
           "code": "192107657",
           "detail": "V-读码器018-支架，适配ID3000XM/ID3000RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -129509,14 +128965,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -129629,14 +129077,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -129766,7 +129206,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID3060RM-00C-NNN(国内中性)",
       "materialCode": "313203010",
       "description": "6MP，卷帘快门，无镜头，无自带光源",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -129774,6 +129214,22 @@ window.PEIDAN_DATA = {
           "name": "ID3000XM安装板",
           "code": "192107657",
           "detail": "V-读码器018-支架，适配ID3000XM/ID3000RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -129873,14 +129329,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -129993,14 +129441,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -133870,11 +133310,11 @@ window.PEIDAN_DATA = {
     },
     {
       "productCategory": "ID5000M系列",
-      "productSeries": "ID5060M系列V2.0",
-      "productModel": "MV-ID5060M-08S-WBN(国内标配)V2.0",
-      "materialCode": "313200964",
+      "productSeries": "ID5060M系列V4.1",
+      "productModel": "MV-ID5060M-08S-WBN(国内标配)V4.1",
+      "materialCode": "313203737",
       "description": "6MP，8mm镜头，8颗白色LED，全透镜头罩，机械调焦",
-      "remark": "",
+      "remark": "切换平台，新老固件不兼容",
       "standardAccessories": [
         {
           "category": "IO电源线",
@@ -134196,7 +133636,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-L-8-68-68-R(国内中性)",
           "code": "310100455",
           "detail": "8颗粒LED红光，光源波长620nm~630nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401329"
+          "remark": "删除：202401337，添加：202401329"
         },
         {
           "category": "灯板",
@@ -134204,7 +133644,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-L-8-68-68-B(国内中性)",
           "code": "310100457",
           "detail": "8颗粒LED蓝光，光源波长465nm~475nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401338"
+          "remark": "删除：202401337，添加：202401338"
         },
         {
           "category": "灯板",
@@ -134212,7 +133652,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-L-8-68-68-IR(国内中性)",
           "code": "310100456",
           "detail": "8颗粒LED红外，光源波长850nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401610"
+          "remark": "删除：202401337，添加：202401610"
         },
         {
           "category": "镜头罩",
@@ -134282,11 +133722,11 @@ window.PEIDAN_DATA = {
     },
     {
       "productCategory": "ID5000M系列",
-      "productSeries": "ID5060M系列V2.0",
-      "productModel": "MV-ID5060M-08S-WBN(国内中性)V2.0",
-      "materialCode": "313200965",
+      "productSeries": "ID5060M系列V4.1",
+      "productModel": "MV-ID5060M-08S-WBN(国内中性)V4.1",
+      "materialCode": "313203742",
       "description": "6MP，8mm镜头，8颗白色LED，全透镜头罩，机械调焦",
-      "remark": "",
+      "remark": "切换平台，新老固件不兼容",
       "standardAccessories": [
         {
           "category": "IO电源线",
@@ -134608,7 +134048,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-L-8-68-68-R(国内中性)",
           "code": "310100455",
           "detail": "8颗粒LED红光，光源波长620nm~630nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401329"
+          "remark": "删除：202401337，添加：202401329"
         },
         {
           "category": "灯板",
@@ -134616,7 +134056,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-L-8-68-68-B(国内中性)",
           "code": "310100457",
           "detail": "8颗粒LED蓝光，光源波长465nm~475nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401338"
+          "remark": "删除：202401337，添加：202401338"
         },
         {
           "category": "灯板",
@@ -134624,7 +134064,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-L-8-68-68-IR(国内中性)",
           "code": "310100456",
           "detail": "8颗粒LED红外，光源波长850nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401610"
+          "remark": "删除：202401337，添加：202401610"
         },
         {
           "category": "镜头罩",
@@ -134694,11 +134134,11 @@ window.PEIDAN_DATA = {
     },
     {
       "productCategory": "ID5000M系列",
-      "productSeries": "ID5060M系列V2.0",
-      "productModel": "MV-ID5060M-12S-WBN(国内标配)V2.0",
-      "materialCode": "313200966",
+      "productSeries": "ID5060M系列V4.1",
+      "productModel": "MV-ID5060M-12S-WBN(国内标配)V4.1",
+      "materialCode": "313203739",
       "description": "6MP，12mm镜头，8颗白色LED，全透镜头罩，机械调焦",
-      "remark": "",
+      "remark": "切换平台，新老固件不兼容",
       "standardAccessories": [
         {
           "category": "IO电源线",
@@ -135020,7 +134460,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-L-8-68-68-R(国内中性)",
           "code": "310100455",
           "detail": "8颗粒LED红光，光源波长620nm~630nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401329"
+          "remark": "删除：202401337，添加：202401329"
         },
         {
           "category": "灯板",
@@ -135028,7 +134468,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-L-8-68-68-B(国内中性)",
           "code": "310100457",
           "detail": "8颗粒LED蓝光，光源波长465nm~475nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401338"
+          "remark": "删除：202401337，添加：202401338"
         },
         {
           "category": "灯板",
@@ -135036,7 +134476,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-L-8-68-68-IR(国内中性)",
           "code": "310100456",
           "detail": "8颗粒LED红外，光源波长850nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401610"
+          "remark": "删除：202401337，添加：202401610"
         },
         {
           "category": "镜头罩",
@@ -135106,11 +134546,11 @@ window.PEIDAN_DATA = {
     },
     {
       "productCategory": "ID5000M系列",
-      "productSeries": "ID5060M系列V2.0",
-      "productModel": "MV-ID5060M-12S-WBN(国内中性)V2.0",
-      "materialCode": "313200967",
+      "productSeries": "ID5060M系列V4.1",
+      "productModel": "MV-ID5060M-12S-WBN(国内中性)V4.1",
+      "materialCode": "313203743",
       "description": "6MP，12mm镜头，8颗白色LED，全透镜头罩，机械调焦",
-      "remark": "",
+      "remark": "切换平台，新老固件不兼容",
       "standardAccessories": [
         {
           "category": "IO电源线",
@@ -135432,7 +134872,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-L-8-68-68-R(国内中性)",
           "code": "310100455",
           "detail": "8颗粒LED红光，光源波长620nm~630nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401329"
+          "remark": "删除：202401337，添加：202401329"
         },
         {
           "category": "灯板",
@@ -135440,7 +134880,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-L-8-68-68-B(国内中性)",
           "code": "310100457",
           "detail": "8颗粒LED蓝光，光源波长465nm~475nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401338"
+          "remark": "删除：202401337，添加：202401338"
         },
         {
           "category": "灯板",
@@ -135448,7 +134888,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-L-8-68-68-IR(国内中性)",
           "code": "310100456",
           "detail": "8颗粒LED红外，光源波长850nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401610"
+          "remark": "删除：202401337，添加：202401610"
         },
         {
           "category": "镜头罩",
@@ -135518,11 +134958,11 @@ window.PEIDAN_DATA = {
     },
     {
       "productCategory": "ID5000M系列",
-      "productSeries": "ID5060M系列V2.0",
-      "productModel": "MV-ID5060M-16S-WBN(国内标配)V2.0",
-      "materialCode": "313200970",
+      "productSeries": "ID5060M系列V4.1",
+      "productModel": "MV-ID5060M-16S-WBN(国内标配)V4.1",
+      "materialCode": "313203744",
       "description": "6MP，16mm镜头，8颗白色LED，全透镜头罩，机械调焦",
-      "remark": "",
+      "remark": "切换平台，新老固件不兼容",
       "standardAccessories": [
         {
           "category": "IO电源线",
@@ -135844,7 +135284,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-L-8-68-68-R(国内中性)",
           "code": "310100455",
           "detail": "8颗粒LED红光，光源波长620nm~630nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401329"
+          "remark": "删除：202401337，添加：202401329"
         },
         {
           "category": "灯板",
@@ -135852,7 +135292,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-L-8-68-68-B(国内中性)",
           "code": "310100457",
           "detail": "8颗粒LED蓝光，光源波长465nm~475nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401338"
+          "remark": "删除：202401337，添加：202401338"
         },
         {
           "category": "灯板",
@@ -135860,7 +135300,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-L-8-68-68-IR(国内中性)",
           "code": "310100456",
           "detail": "8颗粒LED红外，光源波长850nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401610"
+          "remark": "删除：202401337，添加：202401610"
         },
         {
           "category": "镜头罩",
@@ -135930,11 +135370,11 @@ window.PEIDAN_DATA = {
     },
     {
       "productCategory": "ID5000M系列",
-      "productSeries": "ID5060M系列V2.0",
-      "productModel": "MV-ID5060M-16S-WBN(国内中性)V2.0",
-      "materialCode": "313200971",
+      "productSeries": "ID5060M系列V4.1",
+      "productModel": "MV-ID5060M-16S-WBN(国内中性)V4.1",
+      "materialCode": "313203745",
       "description": "6MP，16mm镜头，8颗白色LED，全透镜头罩，机械调焦",
-      "remark": "",
+      "remark": "切换平台，新老固件不兼容",
       "standardAccessories": [
         {
           "category": "IO电源线",
@@ -136256,7 +135696,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-L-8-68-68-R(国内中性)",
           "code": "310100455",
           "detail": "8颗粒LED红光，光源波长620nm~630nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401329"
+          "remark": "删除：202401337，添加：202401329"
         },
         {
           "category": "灯板",
@@ -136264,7 +135704,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-L-8-68-68-B(国内中性)",
           "code": "310100457",
           "detail": "8颗粒LED蓝光，光源波长465nm~475nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401338"
+          "remark": "删除：202401337，添加：202401338"
         },
         {
           "category": "灯板",
@@ -136272,7 +135712,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-L-8-68-68-IR(国内中性)",
           "code": "310100456",
           "detail": "8颗粒LED红外，光源波长850nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401610"
+          "remark": "删除：202401337，添加：202401610"
         },
         {
           "category": "镜头罩",
@@ -136342,11 +135782,11 @@ window.PEIDAN_DATA = {
     },
     {
       "productCategory": "ID5000M系列",
-      "productSeries": "ID5060M系列V2.0",
-      "productModel": "MV-ID5060M-25S-WBN(国内标配)V2.0",
-      "materialCode": "313200968",
+      "productSeries": "ID5060M系列V4.1",
+      "productModel": "MV-ID5060M-25S-WBN(国内标配)V4.1",
+      "materialCode": "313203738",
       "description": "6MP，25mm镜头，8颗白色LED，全透镜头罩，机械调焦",
-      "remark": "",
+      "remark": "切换平台，新老固件不兼容",
       "standardAccessories": [
         {
           "category": "IO电源线",
@@ -136668,7 +136108,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-L-8-68-68-R(国内中性)",
           "code": "310100455",
           "detail": "8颗粒LED红光，光源波长620nm~630nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401329"
+          "remark": "删除：202401337，添加：202401329"
         },
         {
           "category": "灯板",
@@ -136676,7 +136116,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-L-8-68-68-B(国内中性)",
           "code": "310100457",
           "detail": "8颗粒LED蓝光，光源波长465nm~475nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401338"
+          "remark": "删除：202401337，添加：202401338"
         },
         {
           "category": "灯板",
@@ -136684,7 +136124,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-L-8-68-68-IR(国内中性)",
           "code": "310100456",
           "detail": "8颗粒LED红外，光源波长850nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401610"
+          "remark": "删除：202401337，添加：202401610"
         },
         {
           "category": "镜头罩",
@@ -136754,11 +136194,11 @@ window.PEIDAN_DATA = {
     },
     {
       "productCategory": "ID5000M系列",
-      "productSeries": "ID5060M系列V2.0",
-      "productModel": "MV-ID5060M-25S-WBN(国内中性)V2.0",
-      "materialCode": "313200969",
+      "productSeries": "ID5060M系列V4.1",
+      "productModel": "MV-ID5060M-25S-WBN(国内中性)V4.1",
+      "materialCode": "313203746",
       "description": "6MP，25mm镜头，8颗白色LED，全透镜头罩，机械调焦",
-      "remark": "",
+      "remark": "切换平台，新老固件不兼容",
       "standardAccessories": [
         {
           "category": "IO电源线",
@@ -137080,7 +136520,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-L-8-68-68-R(国内中性)",
           "code": "310100455",
           "detail": "8颗粒LED红光，光源波长620nm~630nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401329"
+          "remark": "删除：202401337，添加：202401329"
         },
         {
           "category": "灯板",
@@ -137088,7 +136528,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-L-8-68-68-B(国内中性)",
           "code": "310100457",
           "detail": "8颗粒LED蓝光，光源波长465nm~475nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401338"
+          "remark": "删除：202401337，添加：202401338"
         },
         {
           "category": "灯板",
@@ -137096,7 +136536,7 @@ window.PEIDAN_DATA = {
           "name": "MV-IDA-L-8-68-68-IR(国内中性)",
           "code": "310100456",
           "detail": "8颗粒LED红外，光源波长850nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401610"
+          "remark": "删除：202401337，添加：202401610"
         },
         {
           "category": "镜头罩",
@@ -137166,11 +136606,11 @@ window.PEIDAN_DATA = {
     },
     {
       "productCategory": "ID5000M系列",
-      "productSeries": "ID5060M系列V2.0",
-      "productModel": "MV-ID5060M-00C-NNN(国内标配)V2.0",
-      "materialCode": "313200974",
+      "productSeries": "ID5060M系列V4.1",
+      "productModel": "MV-ID5060M-00C-NNN(国内标配)V4.1",
+      "materialCode": "313203741",
       "description": "6MP，卷帘快门，无镜头，无自带光源",
-      "remark": "",
+      "remark": "切换平台，新老固件不兼容",
       "standardAccessories": [
         {
           "category": "IO电源线",
@@ -137594,7459 +137034,11 @@ window.PEIDAN_DATA = {
     },
     {
       "productCategory": "ID5000M系列",
-      "productSeries": "ID5060M系列V2.0",
-      "productModel": "MV-ID5060M-00C-NNN(国内中性)V2.0",
-      "materialCode": "313200975",
+      "productSeries": "ID5060M系列V4.1",
+      "productModel": "MV-ID5060M-00C-NNN(国内中性)V4.1",
+      "materialCode": "313203740",
       "description": "6MP，卷帘快门，无镜头，无自带光源",
-      "remark": "",
-      "standardAccessories": [
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "外包装",
-          "name": "包装盒-ID5000M中性",
-          "code": "194231483",
-          "detail": "218X177X175,机器视觉 读码器+线缆中性白盒，适配ID5000M中性系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-ID5000M-00C",
-          "code": "194410044",
-          "detail": "203X172X110,机器视觉 读码器 线缆 EPE，适配ID5000M-00C系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "螺丝包",
-          "name": "螺丝包M4×8",
-          "code": "193100772",
-          "detail": "螺丝包(4_HSCSM4×8NL-SUS、绿色PE袋)，适配ID3000PM/ID5000M/ID5000XM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "快速指南",
-          "name": "【中文中性】全功能型工业读码器快速指南",
-          "code": "102048040",
-          "detail": "【中文中性】全功能型工业读码器快速指南V2.0.0，适配ID5000M系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194200851",
-          "detail": "防尘袋-31(370X180)",
-          "remark": ""
-        }
-      ],
-      "optionalAccessories": [
-        {
-          "category": "电源",
-          "series": "电源适配器",
-          "name": "KPL-060M-VI(全球通中性)",
-          "code": "310100901",
-          "detail": "桌面式适配器,24V2.5A,60W,1.2m,open两线",
-          "remark": "桌面式适配器，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "电源适配器线缆",
-          "name": "交流电源线_国标_弯三插_C13_1.2米",
-          "code": "310100840",
-          "detail": "交流电源线_国标_弯三插_C13_1.2米(中性)",
-          "remark": "搭配适配器应用"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源1",
-          "name": "LRS-50-24(全球通中性)",
-          "code": "310100905",
-          "detail": "开关电源,24V2.09A,50W,接线端子",
-          "remark": "开关电源1，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源2",
-          "name": "LRS-150F-24(全球通中性)",
-          "code": "310100904",
-          "detail": "开关电源,24V6.25A,150W,接线端子",
-          "remark": "开关电源2，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源线缆",
-          "name": "交流电源线_国标_弯三插_open_2米",
-          "code": "310100843",
-          "detail": "交流电源线_国标_弯三插_open_2米(中性)",
-          "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "安装板",
-          "series": "安装板",
-          "name": "ID5000M安装板",
-          "code": "190162212",
-          "detail": "V024-安装支架，适配ID5000M安装板",
-          "remark": ""
-        },
-        {
-          "category": "IO电源线",
-          "series": "1m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-1m",
-          "code": "101532667",
-          "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-5m",
-          "code": "310101269",
-          "detail": "12pin转open 静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310101269"
-        },
-        {
-          "category": "IO电源线",
-          "series": "7m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-7m",
-          "code": "310101270",
-          "detail": "12pin转open 静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-10m",
-          "code": "310101271",
-          "detail": "12pin转open 静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "15m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-15m",
-          "code": "310101272",
-          "detail": "12pin转open 静态，15m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "30m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-30m",
-          "code": "310101273",
-          "detail": "12pin转open 静态，30m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-3m",
-          "code": "310101280",
-          "detail": "12pin转open 高柔，3m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，添加：310101280"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-5m",
-          "code": "310101281",
-          "detail": "12pin转open 高柔，5m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，添加：310101281"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-10m",
-          "code": "310101282",
-          "detail": "12pin转open 高柔，10m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "20m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-20m",
-          "code": "310101283",
-          "detail": "12pin转open 高柔，20m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-3m",
-          "code": "310102639",
-          "detail": "12pin转DB9母头open，静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310102639"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-5m",
-          "code": "310102640",
-          "detail": "12pin转DB9母头open，静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310102640"
-        },
-        {
-          "category": "IO电源线",
-          "series": "7m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-7m",
-          "code": "310102641",
-          "detail": "12pin转DB9母头open，静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-10m",
-          "code": "310102642",
-          "detail": "12pin转DB9母头open，静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "1m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-1m",
-          "code": "101532666",
-          "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "5m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-5m",
-          "code": "310101275",
-          "detail": "8pin转RJ45,静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，添加：310101275"
-        },
-        {
-          "category": "网线",
-          "series": "7m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-7m",
-          "code": "310101276",
-          "detail": "8pin转RJ45,静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "10m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-10m",
-          "code": "310101277",
-          "detail": "8pin转RJ45,静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "15m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-15m",
-          "code": "310101278",
-          "detail": "8pin转RJ45,静态，15m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "30m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-30m",
-          "code": "310101279",
-          "detail": "8pin转RJ45,静态，30m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "3m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-3m",
-          "code": "310101284",
-          "detail": "8pin转RJ45,高柔，3m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，添加：310101284"
-        },
-        {
-          "category": "网线",
-          "series": "5m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-5m",
-          "code": "310101285",
-          "detail": "8pin转RJ45,高柔，5m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，添加：310101285"
-        },
-        {
-          "category": "网线",
-          "series": "10m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-10m",
-          "code": "310101286",
-          "detail": "8pin转RJ45,高柔，10m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "20m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-20m",
-          "code": "310101287",
-          "detail": "8pin转RJ45,高柔，20m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "镜头",
-          "series": "FA镜头",
-          "name": "MVL-MF0828M-8MP(全球通中性)",
-          "code": "310100632",
-          "detail": "FA镜头，8mm，F2.8，2/3英寸，8MP，C接口",
-          "remark": ""
-        },
-        {
-          "category": "镜头",
-          "series": "FA镜头",
-          "name": "MVL-MF1228M-8MP(全球通中性)",
-          "code": "310100633",
-          "detail": "FA镜头，12mm，F2.8，2/3英寸，8MP，C接口",
-          "remark": ""
-        },
-        {
-          "category": "镜头",
-          "series": "FA镜头",
-          "name": "MVL-MF1628M-8MP(全球通中性)",
-          "code": "310100634",
-          "detail": "FA镜头，16mm，F2.8，2/3英寸，8MP，C接口",
-          "remark": ""
-        },
-        {
-          "category": "镜头",
-          "series": "FA镜头",
-          "name": "MVL-MF2528M-8MP(全球通中性)",
-          "code": "310100635",
-          "detail": "FA镜头，25mm，F2.8，2/3英寸，8MP，C接口",
-          "remark": ""
-        },
-        {
-          "category": "镜头",
-          "series": "FA镜头",
-          "name": "MVL-MF3528M-8MP(全球通中性)",
-          "code": "310100636",
-          "detail": "FA镜头，35mm，F2.8，2/3英寸，8MP，C接口",
-          "remark": ""
-        },
-        {
-          "category": "镜头",
-          "series": "FA镜头",
-          "name": "MVL-MF5028M-8MP(全球通中性)",
-          "code": "310100637",
-          "detail": "FA镜头，50mm，F2.8，2/3英寸，8MP，C接口",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "物流大灯",
-          "name": "MV-LB-270-140-4030WL-A",
-          "code": "310100510",
-          "detail": "24V,120W, 32LED颗粒,全角40*30°，主推，搭配ID6000系列智能读码器使用",
-          "remark": "ID5000搭配物流大灯需要调整相机钣金，删除：190170125，添加：190175190；配合读码器使用时，相机与光源的连接线需要额外配置下单：光源触发线：310102111, 光源触发线,TB2A10P转open,7m,黑；相机触发线：310102110, ,M12A12F转TB2A12S ,50cm,黑"
-        },
-        {
-          "category": "扩展配件",
-          "series": "物流大灯",
-          "name": "MV-LB-270-140-4030WL-AP",
-          "code": "310101583",
-          "detail": "基于主推LB270系列外置偏振罩",
-          "remark": "白光偏振32颗LED灯，需要镜头搭配偏振环使用才有效果。"
-        },
-        {
-          "category": "扩展配件",
-          "series": "物流大灯",
-          "name": "MV-LB-270-140-4030WL-A(海康机器人定制)",
-          "code": "310100786",
-          "detail": "透镜板无角度，全发散，配合3D相机使用",
-          "remark": "白光发散光32颗LED灯，常用于包裹追溯方案。"
-        },
-        {
-          "category": "扩展配件",
-          "series": "物流大灯",
-          "name": "MV-LB-270-140-4030WL-IR",
-          "code": "310101522",
-          "detail": "基于主推LB270系列开发的红外版本光源，配合通道门场景使用过效果佳",
-          "remark": "红外波段对不同油墨的反光有选择性，项目需要前置测试。测试通过可有效避免人眼干扰。"
-        },
-        {
-          "category": "扩展配件",
-          "series": "物流大灯",
-          "name": "MV-LB-270-140-4030WL-B",
-          "code": "310101824",
-          "detail": "蓝色光源，特殊场景定制，已发布",
-          "remark": "DWS时搭配线激光使用有奇效。"
-        },
-        {
-          "category": "扩展配件",
-          "series": "物流大灯",
-          "name": "MV-LB-270-140-4030WL-F",
-          "code": "310102252",
-          "detail": "白光爆闪32颗LED灯，瞬时功率最大可达250W，平均功率40W， 可搭配全局快门支持响应更高速度场景应用。",
-          "remark": "只可用于频闪模式"
-        },
-        {
-          "category": "扩展配件",
-          "series": "物流大灯",
-          "name": "MV-LB-HVS-24WL-A",
-          "code": "310100614",
-          "detail": "24V，100W，48LED，全角24°通道门项目建议使用",
-          "remark": "标配190116266智能相机安装板，换用工业相机需要配置单改为190116382"
-        },
-        {
-          "category": "扩展配件",
-          "series": "物流大灯",
-          "name": "MV-LB-150-150-40WLS",
-          "code": "310100039",
-          "detail": "24V,36W,24LED颗粒,全角40°",
-          "remark": "标配190151749智能相机安装板，换用工业相机需要配置单改为190151718"
-        },
-        {
-          "category": "扩展配件",
-          "series": "物流大灯",
-          "name": "MV-LB-230-230-4030WL-A",
-          "code": "310100025",
-          "detail": "48V,240W,48LED颗粒,全角40-30°",
-          "remark": "高速六面读码使用，适配ID6000系列读码器，需单独配大灯，配合高速分拣项目使用"
-        }
-      ]
-    },
-    {
-      "productCategory": "ID5000M系列",
-      "productSeries": "ID5060M系列V2.0",
-      "productModel": "MV-ID5060M-08S-RBN(国内标配)V2.0",
-      "materialCode": "313200979",
-      "description": "6MP，8mm镜头，8颗红色LED，全透镜头罩，机械调焦",
-      "remark": "",
-      "standardAccessories": [
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M红光灯板",
-          "name": "MV-IDA-L-8-68-68-R(国内中性)",
-          "code": "310100455",
-          "detail": "8颗粒LED红光，光源波长620nm~630nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401329"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M全透镜头罩",
-          "name": "MV-IDA-C-N-78-78-T",
-          "code": "190240954",
-          "detail": "ID5060M全透镜头罩，波长380~1100nm",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "外包装",
-          "name": "包装盒-ID5000M标配",
-          "code": "194231482",
-          "detail": "218X177X175,机器视觉 读码器+线缆logo 白盒，适配ID5000M标配系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-ID5000M",
-          "code": "194410045",
-          "detail": "203X172X110,机器视觉 读码器 线缆 EPE，适配ID5000M系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "螺丝包",
-          "name": "螺丝包M4×8",
-          "code": "193100772",
-          "detail": "螺丝包(4_HSCSM4×8NL-SUS、绿色PE袋)，适配ID3000PM/ID5000M/ID5000XM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "快速指南",
-          "name": "【中文标配】全功能型工业读码器快速指南",
-          "code": "102048039",
-          "detail": "【中文标配】全功能型工业读码器快速指南V2.0.0，适配ID5000M系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194200851",
-          "detail": "防尘袋-31(370X180)",
-          "remark": ""
-        }
-      ],
-      "optionalAccessories": [
-        {
-          "category": "电源",
-          "series": "电源适配器",
-          "name": "KPL-060M-VI(全球通中性)",
-          "code": "310100901",
-          "detail": "桌面式适配器,24V2.5A,60W,1.2m,open两线",
-          "remark": "桌面式适配器，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "电源适配器线缆",
-          "name": "交流电源线_国标_弯三插_C13_1.2米",
-          "code": "310100840",
-          "detail": "交流电源线_国标_弯三插_C13_1.2米(中性)",
-          "remark": "搭配适配器应用"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源1",
-          "name": "LRS-50-24(全球通中性)",
-          "code": "310100905",
-          "detail": "开关电源,24V2.09A,50W,接线端子",
-          "remark": "开关电源1，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源2",
-          "name": "LRS-150F-24(全球通中性)",
-          "code": "310100904",
-          "detail": "开关电源,24V6.25A,150W,接线端子",
-          "remark": "开关电源2，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源线缆",
-          "name": "交流电源线_国标_弯三插_open_2米",
-          "code": "310100843",
-          "detail": "交流电源线_国标_弯三插_open_2米(中性)",
-          "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "安装板",
-          "series": "安装板",
-          "name": "ID5000M安装板",
-          "code": "190162212",
-          "detail": "V024-安装支架，适配ID5000M安装板",
-          "remark": ""
-        },
-        {
-          "category": "IO电源线",
-          "series": "1m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-1m",
-          "code": "101532667",
-          "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-5m",
-          "code": "310101269",
-          "detail": "12pin转open 静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310101269"
-        },
-        {
-          "category": "IO电源线",
-          "series": "7m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-7m",
-          "code": "310101270",
-          "detail": "12pin转open 静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-10m",
-          "code": "310101271",
-          "detail": "12pin转open 静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "15m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-15m",
-          "code": "310101272",
-          "detail": "12pin转open 静态，15m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "30m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-30m",
-          "code": "310101273",
-          "detail": "12pin转open 静态，30m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-3m",
-          "code": "310101280",
-          "detail": "12pin转open 高柔，3m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，添加：310101280"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-5m",
-          "code": "310101281",
-          "detail": "12pin转open 高柔，5m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，添加：310101281"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-10m",
-          "code": "310101282",
-          "detail": "12pin转open 高柔，10m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "20m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-20m",
-          "code": "310101283",
-          "detail": "12pin转open 高柔，20m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-3m",
-          "code": "310102639",
-          "detail": "12pin转DB9母头open，静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310102639"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-5m",
-          "code": "310102640",
-          "detail": "12pin转DB9母头open，静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310102640"
-        },
-        {
-          "category": "IO电源线",
-          "series": "7m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-7m",
-          "code": "310102641",
-          "detail": "12pin转DB9母头open，静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-10m",
-          "code": "310102642",
-          "detail": "12pin转DB9母头open，静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "1m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-1m",
-          "code": "101532666",
-          "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "5m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-5m",
-          "code": "310101275",
-          "detail": "8pin转RJ45,静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，添加：310101275"
-        },
-        {
-          "category": "网线",
-          "series": "7m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-7m",
-          "code": "310101276",
-          "detail": "8pin转RJ45,静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "10m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-10m",
-          "code": "310101277",
-          "detail": "8pin转RJ45,静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "15m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-15m",
-          "code": "310101278",
-          "detail": "8pin转RJ45,静态，15m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "30m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-30m",
-          "code": "310101279",
-          "detail": "8pin转RJ45,静态，30m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "3m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-3m",
-          "code": "310101284",
-          "detail": "8pin转RJ45,高柔，3m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，添加：310101284"
-        },
-        {
-          "category": "网线",
-          "series": "5m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-5m",
-          "code": "310101285",
-          "detail": "8pin转RJ45,高柔，5m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，添加：310101285"
-        },
-        {
-          "category": "网线",
-          "series": "10m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-10m",
-          "code": "310101286",
-          "detail": "8pin转RJ45,高柔，10m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "20m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-20m",
-          "code": "310101287",
-          "detail": "8pin转RJ45,高柔，20m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M白光灯板",
-          "name": "MV-IDA-L-8-68-68-W(国内中性)",
-          "code": "202401337",
-          "detail": "8颗粒LED白光，色温5700K，仅适配ID5060M",
-          "remark": ""
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M蓝光灯板",
-          "name": "MV-IDA-L-8-68-68-B(国内中性)",
-          "code": "310100457",
-          "detail": "8颗粒LED蓝光，光源波长465nm~475nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401338"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M红外灯板",
-          "name": "MV-IDA-L-8-68-68-IR(国内中性)",
-          "code": "310100456",
-          "detail": "8颗粒LED红外，光源波长850nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401610"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M全偏镜头罩",
-          "name": "MV-IDA-C-N-78-78-P",
-          "code": "310100454",
-          "detail": "ID5060M全偏镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：190219579"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M扩散镜头罩",
-          "name": "MV-IDA-C-N-78-78-K",
-          "code": "310102438",
-          "detail": "ID5060M扩散镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：102203992"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M偏振扩散镜头罩",
-          "name": "MV-IDA-C-N-78-78-PK",
-          "code": "102205250",
-          "detail": "ID5060M偏振扩散镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：102205250"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHYB0640-12S",
-          "code": "102204520",
-          "detail": "焦距6mm，光圈F4.0，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHYB0856-12S",
-          "code": "102203387",
-          "detail": "焦距8mm，光圈F5.6，六百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP1256-12S",
-          "code": "102202753",
-          "detail": "焦距12mm，光圈F5.6，12百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP1656-12S",
-          "code": "102203196",
-          "detail": "焦距16mm，光圈F5.6，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP2556-12S",
-          "code": "102203197",
-          "detail": "焦距25mm，光圈F5.6，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        }
-      ]
-    },
-    {
-      "productCategory": "ID5000M系列",
-      "productSeries": "ID5060M系列V2.0",
-      "productModel": "MV-ID5060M-08S-RBN(国内中性)V2.0",
-      "materialCode": "313200978",
-      "description": "6MP，8mm镜头，8颗红色LED，全透镜头罩，机械调焦",
-      "remark": "",
-      "standardAccessories": [
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M红光灯板",
-          "name": "MV-IDA-L-8-68-68-R(国内中性)",
-          "code": "310100455",
-          "detail": "8颗粒LED红光，光源波长620nm~630nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401329"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M全透镜头罩",
-          "name": "MV-IDA-C-N-78-78-T",
-          "code": "190240954",
-          "detail": "ID5060M全透镜头罩，波长380~1100nm",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "外包装",
-          "name": "包装盒-ID5000M中性",
-          "code": "194231483",
-          "detail": "218X177X175,机器视觉 读码器+线缆中性白盒，适配ID5000M中性系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-ID5000M",
-          "code": "194410045",
-          "detail": "203X172X110,机器视觉 读码器 线缆 EPE，适配ID5000M系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "螺丝包",
-          "name": "螺丝包M4×8",
-          "code": "193100772",
-          "detail": "螺丝包(4_HSCSM4×8NL-SUS、绿色PE袋)，适配ID3000PM/ID5000M/ID5000XM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "快速指南",
-          "name": "【中文中性】全功能型工业读码器快速指南",
-          "code": "102048040",
-          "detail": "【中文中性】全功能型工业读码器快速指南V2.0.0，适配ID5000M系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194200851",
-          "detail": "防尘袋-31(370X180)",
-          "remark": ""
-        }
-      ],
-      "optionalAccessories": [
-        {
-          "category": "电源",
-          "series": "电源适配器",
-          "name": "KPL-060M-VI(全球通中性)",
-          "code": "310100901",
-          "detail": "桌面式适配器,24V2.5A,60W,1.2m,open两线",
-          "remark": "桌面式适配器，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "电源适配器线缆",
-          "name": "交流电源线_国标_弯三插_C13_1.2米",
-          "code": "310100840",
-          "detail": "交流电源线_国标_弯三插_C13_1.2米(中性)",
-          "remark": "搭配适配器应用"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源1",
-          "name": "LRS-50-24(全球通中性)",
-          "code": "310100905",
-          "detail": "开关电源,24V2.09A,50W,接线端子",
-          "remark": "开关电源1，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源2",
-          "name": "LRS-150F-24(全球通中性)",
-          "code": "310100904",
-          "detail": "开关电源,24V6.25A,150W,接线端子",
-          "remark": "开关电源2，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源线缆",
-          "name": "交流电源线_国标_弯三插_open_2米",
-          "code": "310100843",
-          "detail": "交流电源线_国标_弯三插_open_2米(中性)",
-          "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "安装板",
-          "series": "安装板",
-          "name": "ID5000M安装板",
-          "code": "190162212",
-          "detail": "V024-安装支架，适配ID5000M安装板",
-          "remark": ""
-        },
-        {
-          "category": "IO电源线",
-          "series": "1m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-1m",
-          "code": "101532667",
-          "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-5m",
-          "code": "310101269",
-          "detail": "12pin转open 静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310101269"
-        },
-        {
-          "category": "IO电源线",
-          "series": "7m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-7m",
-          "code": "310101270",
-          "detail": "12pin转open 静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-10m",
-          "code": "310101271",
-          "detail": "12pin转open 静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "15m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-15m",
-          "code": "310101272",
-          "detail": "12pin转open 静态，15m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "30m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-30m",
-          "code": "310101273",
-          "detail": "12pin转open 静态，30m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-3m",
-          "code": "310101280",
-          "detail": "12pin转open 高柔，3m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，添加：310101280"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-5m",
-          "code": "310101281",
-          "detail": "12pin转open 高柔，5m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，添加：310101281"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-10m",
-          "code": "310101282",
-          "detail": "12pin转open 高柔，10m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "20m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-20m",
-          "code": "310101283",
-          "detail": "12pin转open 高柔，20m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-3m",
-          "code": "310102639",
-          "detail": "12pin转DB9母头open，静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310102639"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-5m",
-          "code": "310102640",
-          "detail": "12pin转DB9母头open，静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310102640"
-        },
-        {
-          "category": "IO电源线",
-          "series": "7m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-7m",
-          "code": "310102641",
-          "detail": "12pin转DB9母头open，静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-10m",
-          "code": "310102642",
-          "detail": "12pin转DB9母头open，静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "1m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-1m",
-          "code": "101532666",
-          "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "5m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-5m",
-          "code": "310101275",
-          "detail": "8pin转RJ45,静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，添加：310101275"
-        },
-        {
-          "category": "网线",
-          "series": "7m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-7m",
-          "code": "310101276",
-          "detail": "8pin转RJ45,静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "10m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-10m",
-          "code": "310101277",
-          "detail": "8pin转RJ45,静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "15m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-15m",
-          "code": "310101278",
-          "detail": "8pin转RJ45,静态，15m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "30m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-30m",
-          "code": "310101279",
-          "detail": "8pin转RJ45,静态，30m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "3m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-3m",
-          "code": "310101284",
-          "detail": "8pin转RJ45,高柔，3m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，添加：310101284"
-        },
-        {
-          "category": "网线",
-          "series": "5m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-5m",
-          "code": "310101285",
-          "detail": "8pin转RJ45,高柔，5m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，添加：310101285"
-        },
-        {
-          "category": "网线",
-          "series": "10m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-10m",
-          "code": "310101286",
-          "detail": "8pin转RJ45,高柔，10m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "20m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-20m",
-          "code": "310101287",
-          "detail": "8pin转RJ45,高柔，20m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M白光灯板",
-          "name": "MV-IDA-L-8-68-68-W(国内中性)",
-          "code": "202401337",
-          "detail": "8颗粒LED白光，色温5700K，仅适配ID5060M",
-          "remark": ""
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M蓝光灯板",
-          "name": "MV-IDA-L-8-68-68-B(国内中性)",
-          "code": "310100457",
-          "detail": "8颗粒LED蓝光，光源波长465nm~475nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401338"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M红外灯板",
-          "name": "MV-IDA-L-8-68-68-IR(国内中性)",
-          "code": "310100456",
-          "detail": "8颗粒LED红外，光源波长850nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401610"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M全偏镜头罩",
-          "name": "MV-IDA-C-N-78-78-P",
-          "code": "310100454",
-          "detail": "ID5060M全偏镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：190219579"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M扩散镜头罩",
-          "name": "MV-IDA-C-N-78-78-K",
-          "code": "310102438",
-          "detail": "ID5060M扩散镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：102203992"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M偏振扩散镜头罩",
-          "name": "MV-IDA-C-N-78-78-PK",
-          "code": "102205250",
-          "detail": "ID5060M偏振扩散镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：102205250"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHYB0640-12S",
-          "code": "102204520",
-          "detail": "焦距6mm，光圈F4.0，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHYB0856-12S",
-          "code": "102203387",
-          "detail": "焦距8mm，光圈F5.6，六百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP1256-12S",
-          "code": "102202753",
-          "detail": "焦距12mm，光圈F5.6，12百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP1656-12S",
-          "code": "102203196",
-          "detail": "焦距16mm，光圈F5.6，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP2556-12S",
-          "code": "102203197",
-          "detail": "焦距25mm，光圈F5.6，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        }
-      ]
-    },
-    {
-      "productCategory": "ID5000M系列",
-      "productSeries": "ID5060M系列V2.0",
-      "productModel": "MV-ID5060M-12S-RBN(国内标配)V2.0",
-      "materialCode": "313200983",
-      "description": "6MP，12mm镜头，8颗红色LED，全透镜头罩，机械调焦",
-      "remark": "",
-      "standardAccessories": [
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M红光灯板",
-          "name": "MV-IDA-L-8-68-68-R(国内中性)",
-          "code": "310100455",
-          "detail": "8颗粒LED红光，光源波长620nm~630nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401329"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M全透镜头罩",
-          "name": "MV-IDA-C-N-78-78-T",
-          "code": "190240954",
-          "detail": "ID5060M全透镜头罩，波长380~1100nm",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "外包装",
-          "name": "包装盒-ID5000M标配",
-          "code": "194231482",
-          "detail": "218X177X175,机器视觉 读码器+线缆logo 白盒，适配ID5000M标配系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-ID5000M",
-          "code": "194410045",
-          "detail": "203X172X110,机器视觉 读码器 线缆 EPE，适配ID5000M系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "螺丝包",
-          "name": "螺丝包M4×8",
-          "code": "193100772",
-          "detail": "螺丝包(4_HSCSM4×8NL-SUS、绿色PE袋)，适配ID3000PM/ID5000M/ID5000XM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "快速指南",
-          "name": "【中文标配】全功能型工业读码器快速指南",
-          "code": "102048039",
-          "detail": "【中文标配】全功能型工业读码器快速指南V2.0.0，适配ID5000M系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194200851",
-          "detail": "防尘袋-31(370X180)",
-          "remark": ""
-        }
-      ],
-      "optionalAccessories": [
-        {
-          "category": "电源",
-          "series": "电源适配器",
-          "name": "KPL-060M-VI(全球通中性)",
-          "code": "310100901",
-          "detail": "桌面式适配器,24V2.5A,60W,1.2m,open两线",
-          "remark": "桌面式适配器，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "电源适配器线缆",
-          "name": "交流电源线_国标_弯三插_C13_1.2米",
-          "code": "310100840",
-          "detail": "交流电源线_国标_弯三插_C13_1.2米(中性)",
-          "remark": "搭配适配器应用"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源1",
-          "name": "LRS-50-24(全球通中性)",
-          "code": "310100905",
-          "detail": "开关电源,24V2.09A,50W,接线端子",
-          "remark": "开关电源1，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源2",
-          "name": "LRS-150F-24(全球通中性)",
-          "code": "310100904",
-          "detail": "开关电源,24V6.25A,150W,接线端子",
-          "remark": "开关电源2，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源线缆",
-          "name": "交流电源线_国标_弯三插_open_2米",
-          "code": "310100843",
-          "detail": "交流电源线_国标_弯三插_open_2米(中性)",
-          "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "安装板",
-          "series": "安装板",
-          "name": "ID5000M安装板",
-          "code": "190162212",
-          "detail": "V024-安装支架，适配ID5000M安装板",
-          "remark": ""
-        },
-        {
-          "category": "IO电源线",
-          "series": "1m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-1m",
-          "code": "101532667",
-          "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-5m",
-          "code": "310101269",
-          "detail": "12pin转open 静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310101269"
-        },
-        {
-          "category": "IO电源线",
-          "series": "7m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-7m",
-          "code": "310101270",
-          "detail": "12pin转open 静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-10m",
-          "code": "310101271",
-          "detail": "12pin转open 静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "15m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-15m",
-          "code": "310101272",
-          "detail": "12pin转open 静态，15m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "30m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-30m",
-          "code": "310101273",
-          "detail": "12pin转open 静态，30m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-3m",
-          "code": "310101280",
-          "detail": "12pin转open 高柔，3m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，添加：310101280"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-5m",
-          "code": "310101281",
-          "detail": "12pin转open 高柔，5m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，添加：310101281"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-10m",
-          "code": "310101282",
-          "detail": "12pin转open 高柔，10m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "20m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-20m",
-          "code": "310101283",
-          "detail": "12pin转open 高柔，20m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-3m",
-          "code": "310102639",
-          "detail": "12pin转DB9母头open，静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310102639"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-5m",
-          "code": "310102640",
-          "detail": "12pin转DB9母头open，静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310102640"
-        },
-        {
-          "category": "IO电源线",
-          "series": "7m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-7m",
-          "code": "310102641",
-          "detail": "12pin转DB9母头open，静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-10m",
-          "code": "310102642",
-          "detail": "12pin转DB9母头open，静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "1m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-1m",
-          "code": "101532666",
-          "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "5m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-5m",
-          "code": "310101275",
-          "detail": "8pin转RJ45,静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，添加：310101275"
-        },
-        {
-          "category": "网线",
-          "series": "7m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-7m",
-          "code": "310101276",
-          "detail": "8pin转RJ45,静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "10m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-10m",
-          "code": "310101277",
-          "detail": "8pin转RJ45,静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "15m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-15m",
-          "code": "310101278",
-          "detail": "8pin转RJ45,静态，15m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "30m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-30m",
-          "code": "310101279",
-          "detail": "8pin转RJ45,静态，30m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "3m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-3m",
-          "code": "310101284",
-          "detail": "8pin转RJ45,高柔，3m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，添加：310101284"
-        },
-        {
-          "category": "网线",
-          "series": "5m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-5m",
-          "code": "310101285",
-          "detail": "8pin转RJ45,高柔，5m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，添加：310101285"
-        },
-        {
-          "category": "网线",
-          "series": "10m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-10m",
-          "code": "310101286",
-          "detail": "8pin转RJ45,高柔，10m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "20m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-20m",
-          "code": "310101287",
-          "detail": "8pin转RJ45,高柔，20m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M白光灯板",
-          "name": "MV-IDA-L-8-68-68-W(国内中性)",
-          "code": "202401337",
-          "detail": "8颗粒LED白光，色温5700K，仅适配ID5060M",
-          "remark": ""
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M蓝光灯板",
-          "name": "MV-IDA-L-8-68-68-B(国内中性)",
-          "code": "310100457",
-          "detail": "8颗粒LED蓝光，光源波长465nm~475nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401338"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M红外灯板",
-          "name": "MV-IDA-L-8-68-68-IR(国内中性)",
-          "code": "310100456",
-          "detail": "8颗粒LED红外，光源波长850nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401610"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M全偏镜头罩",
-          "name": "MV-IDA-C-N-78-78-P",
-          "code": "310100454",
-          "detail": "ID5060M全偏镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：190219579"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M扩散镜头罩",
-          "name": "MV-IDA-C-N-78-78-K",
-          "code": "310102438",
-          "detail": "ID5060M扩散镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：102203992"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M偏振扩散镜头罩",
-          "name": "MV-IDA-C-N-78-78-PK",
-          "code": "102205250",
-          "detail": "ID5060M偏振扩散镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：102205250"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHYB0640-12S",
-          "code": "102204520",
-          "detail": "焦距6mm，光圈F4.0，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHYB0856-12S",
-          "code": "102203387",
-          "detail": "焦距8mm，光圈F5.6，六百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP1256-12S",
-          "code": "102202753",
-          "detail": "焦距12mm，光圈F5.6，12百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP1656-12S",
-          "code": "102203196",
-          "detail": "焦距16mm，光圈F5.6，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP2556-12S",
-          "code": "102203197",
-          "detail": "焦距25mm，光圈F5.6，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        }
-      ]
-    },
-    {
-      "productCategory": "ID5000M系列",
-      "productSeries": "ID5060M系列V2.0",
-      "productModel": "MV-ID5060M-12S-RBN(国内中性)V2.0",
-      "materialCode": "313200982",
-      "description": "6MP，12mm镜头，8颗红色LED，全透镜头罩，机械调焦",
-      "remark": "",
-      "standardAccessories": [
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M红光灯板",
-          "name": "MV-IDA-L-8-68-68-R(国内中性)",
-          "code": "310100455",
-          "detail": "8颗粒LED红光，光源波长620nm~630nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401329"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M全透镜头罩",
-          "name": "MV-IDA-C-N-78-78-T",
-          "code": "190240954",
-          "detail": "ID5060M全透镜头罩，波长380~1100nm",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "外包装",
-          "name": "包装盒-ID5000M中性",
-          "code": "194231483",
-          "detail": "218X177X175,机器视觉 读码器+线缆中性白盒，适配ID5000M中性系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-ID5000M",
-          "code": "194410045",
-          "detail": "203X172X110,机器视觉 读码器 线缆 EPE，适配ID5000M系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "螺丝包",
-          "name": "螺丝包M4×8",
-          "code": "193100772",
-          "detail": "螺丝包(4_HSCSM4×8NL-SUS、绿色PE袋)，适配ID3000PM/ID5000M/ID5000XM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "快速指南",
-          "name": "【中文中性】全功能型工业读码器快速指南",
-          "code": "102048040",
-          "detail": "【中文中性】全功能型工业读码器快速指南V2.0.0，适配ID5000M系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194200851",
-          "detail": "防尘袋-31(370X180)",
-          "remark": ""
-        }
-      ],
-      "optionalAccessories": [
-        {
-          "category": "电源",
-          "series": "电源适配器",
-          "name": "KPL-060M-VI(全球通中性)",
-          "code": "310100901",
-          "detail": "桌面式适配器,24V2.5A,60W,1.2m,open两线",
-          "remark": "桌面式适配器，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "电源适配器线缆",
-          "name": "交流电源线_国标_弯三插_C13_1.2米",
-          "code": "310100840",
-          "detail": "交流电源线_国标_弯三插_C13_1.2米(中性)",
-          "remark": "搭配适配器应用"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源1",
-          "name": "LRS-50-24(全球通中性)",
-          "code": "310100905",
-          "detail": "开关电源,24V2.09A,50W,接线端子",
-          "remark": "开关电源1，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源2",
-          "name": "LRS-150F-24(全球通中性)",
-          "code": "310100904",
-          "detail": "开关电源,24V6.25A,150W,接线端子",
-          "remark": "开关电源2，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源线缆",
-          "name": "交流电源线_国标_弯三插_open_2米",
-          "code": "310100843",
-          "detail": "交流电源线_国标_弯三插_open_2米(中性)",
-          "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "安装板",
-          "series": "安装板",
-          "name": "ID5000M安装板",
-          "code": "190162212",
-          "detail": "V024-安装支架，适配ID5000M安装板",
-          "remark": ""
-        },
-        {
-          "category": "IO电源线",
-          "series": "1m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-1m",
-          "code": "101532667",
-          "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-5m",
-          "code": "310101269",
-          "detail": "12pin转open 静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310101269"
-        },
-        {
-          "category": "IO电源线",
-          "series": "7m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-7m",
-          "code": "310101270",
-          "detail": "12pin转open 静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-10m",
-          "code": "310101271",
-          "detail": "12pin转open 静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "15m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-15m",
-          "code": "310101272",
-          "detail": "12pin转open 静态，15m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "30m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-30m",
-          "code": "310101273",
-          "detail": "12pin转open 静态，30m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-3m",
-          "code": "310101280",
-          "detail": "12pin转open 高柔，3m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，添加：310101280"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-5m",
-          "code": "310101281",
-          "detail": "12pin转open 高柔，5m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，添加：310101281"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-10m",
-          "code": "310101282",
-          "detail": "12pin转open 高柔，10m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "20m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-20m",
-          "code": "310101283",
-          "detail": "12pin转open 高柔，20m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-3m",
-          "code": "310102639",
-          "detail": "12pin转DB9母头open，静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310102639"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-5m",
-          "code": "310102640",
-          "detail": "12pin转DB9母头open，静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310102640"
-        },
-        {
-          "category": "IO电源线",
-          "series": "7m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-7m",
-          "code": "310102641",
-          "detail": "12pin转DB9母头open，静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-10m",
-          "code": "310102642",
-          "detail": "12pin转DB9母头open，静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "1m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-1m",
-          "code": "101532666",
-          "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "5m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-5m",
-          "code": "310101275",
-          "detail": "8pin转RJ45,静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，添加：310101275"
-        },
-        {
-          "category": "网线",
-          "series": "7m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-7m",
-          "code": "310101276",
-          "detail": "8pin转RJ45,静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "10m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-10m",
-          "code": "310101277",
-          "detail": "8pin转RJ45,静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "15m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-15m",
-          "code": "310101278",
-          "detail": "8pin转RJ45,静态，15m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "30m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-30m",
-          "code": "310101279",
-          "detail": "8pin转RJ45,静态，30m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "3m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-3m",
-          "code": "310101284",
-          "detail": "8pin转RJ45,高柔，3m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，添加：310101284"
-        },
-        {
-          "category": "网线",
-          "series": "5m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-5m",
-          "code": "310101285",
-          "detail": "8pin转RJ45,高柔，5m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，添加：310101285"
-        },
-        {
-          "category": "网线",
-          "series": "10m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-10m",
-          "code": "310101286",
-          "detail": "8pin转RJ45,高柔，10m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "20m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-20m",
-          "code": "310101287",
-          "detail": "8pin转RJ45,高柔，20m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M白光灯板",
-          "name": "MV-IDA-L-8-68-68-W(国内中性)",
-          "code": "202401337",
-          "detail": "8颗粒LED白光，色温5700K，仅适配ID5060M",
-          "remark": ""
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M蓝光灯板",
-          "name": "MV-IDA-L-8-68-68-B(国内中性)",
-          "code": "310100457",
-          "detail": "8颗粒LED蓝光，光源波长465nm~475nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401338"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M红外灯板",
-          "name": "MV-IDA-L-8-68-68-IR(国内中性)",
-          "code": "310100456",
-          "detail": "8颗粒LED红外，光源波长850nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401610"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M全偏镜头罩",
-          "name": "MV-IDA-C-N-78-78-P",
-          "code": "310100454",
-          "detail": "ID5060M全偏镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：190219579"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M扩散镜头罩",
-          "name": "MV-IDA-C-N-78-78-K",
-          "code": "310102438",
-          "detail": "ID5060M扩散镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：102203992"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M偏振扩散镜头罩",
-          "name": "MV-IDA-C-N-78-78-PK",
-          "code": "102205250",
-          "detail": "ID5060M偏振扩散镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：102205250"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHYB0640-12S",
-          "code": "102204520",
-          "detail": "焦距6mm，光圈F4.0，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHYB0856-12S",
-          "code": "102203387",
-          "detail": "焦距8mm，光圈F5.6，六百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP1256-12S",
-          "code": "102202753",
-          "detail": "焦距12mm，光圈F5.6，12百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP1656-12S",
-          "code": "102203196",
-          "detail": "焦距16mm，光圈F5.6，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP2556-12S",
-          "code": "102203197",
-          "detail": "焦距25mm，光圈F5.6，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        }
-      ]
-    },
-    {
-      "productCategory": "ID5000M系列",
-      "productSeries": "ID5060M系列V2.0",
-      "productModel": "MV-ID5060M-16S-RBN(国内标配)V2.0",
-      "materialCode": "313200981",
-      "description": "6MP，16mm镜头，8颗红色LED，全透镜头罩，机械调焦",
-      "remark": "",
-      "standardAccessories": [
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M红光灯板",
-          "name": "MV-IDA-L-8-68-68-R(国内中性)",
-          "code": "310100455",
-          "detail": "8颗粒LED红光，光源波长620nm~630nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401329"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M全透镜头罩",
-          "name": "MV-IDA-C-N-78-78-T",
-          "code": "190240954",
-          "detail": "ID5060M全透镜头罩，波长380~1100nm",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "外包装",
-          "name": "包装盒-ID5000M标配",
-          "code": "194231482",
-          "detail": "218X177X175,机器视觉 读码器+线缆logo 白盒，适配ID5000M标配系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-ID5000M",
-          "code": "194410045",
-          "detail": "203X172X110,机器视觉 读码器 线缆 EPE，适配ID5000M系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "螺丝包",
-          "name": "螺丝包M4×8",
-          "code": "193100772",
-          "detail": "螺丝包(4_HSCSM4×8NL-SUS、绿色PE袋)，适配ID3000PM/ID5000M/ID5000XM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "快速指南",
-          "name": "【中文标配】全功能型工业读码器快速指南",
-          "code": "102048039",
-          "detail": "【中文标配】全功能型工业读码器快速指南V2.0.0，适配ID5000M系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194200851",
-          "detail": "防尘袋-31(370X180)",
-          "remark": ""
-        }
-      ],
-      "optionalAccessories": [
-        {
-          "category": "电源",
-          "series": "电源适配器",
-          "name": "KPL-060M-VI(全球通中性)",
-          "code": "310100901",
-          "detail": "桌面式适配器,24V2.5A,60W,1.2m,open两线",
-          "remark": "桌面式适配器，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "电源适配器线缆",
-          "name": "交流电源线_国标_弯三插_C13_1.2米",
-          "code": "310100840",
-          "detail": "交流电源线_国标_弯三插_C13_1.2米(中性)",
-          "remark": "搭配适配器应用"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源1",
-          "name": "LRS-50-24(全球通中性)",
-          "code": "310100905",
-          "detail": "开关电源,24V2.09A,50W,接线端子",
-          "remark": "开关电源1，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源2",
-          "name": "LRS-150F-24(全球通中性)",
-          "code": "310100904",
-          "detail": "开关电源,24V6.25A,150W,接线端子",
-          "remark": "开关电源2，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源线缆",
-          "name": "交流电源线_国标_弯三插_open_2米",
-          "code": "310100843",
-          "detail": "交流电源线_国标_弯三插_open_2米(中性)",
-          "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "安装板",
-          "series": "安装板",
-          "name": "ID5000M安装板",
-          "code": "190162212",
-          "detail": "V024-安装支架，适配ID5000M安装板",
-          "remark": ""
-        },
-        {
-          "category": "IO电源线",
-          "series": "1m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-1m",
-          "code": "101532667",
-          "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-5m",
-          "code": "310101269",
-          "detail": "12pin转open 静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310101269"
-        },
-        {
-          "category": "IO电源线",
-          "series": "7m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-7m",
-          "code": "310101270",
-          "detail": "12pin转open 静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-10m",
-          "code": "310101271",
-          "detail": "12pin转open 静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "15m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-15m",
-          "code": "310101272",
-          "detail": "12pin转open 静态，15m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "30m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-30m",
-          "code": "310101273",
-          "detail": "12pin转open 静态，30m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-3m",
-          "code": "310101280",
-          "detail": "12pin转open 高柔，3m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，添加：310101280"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-5m",
-          "code": "310101281",
-          "detail": "12pin转open 高柔，5m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，添加：310101281"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-10m",
-          "code": "310101282",
-          "detail": "12pin转open 高柔，10m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "20m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-20m",
-          "code": "310101283",
-          "detail": "12pin转open 高柔，20m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-3m",
-          "code": "310102639",
-          "detail": "12pin转DB9母头open，静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310102639"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-5m",
-          "code": "310102640",
-          "detail": "12pin转DB9母头open，静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310102640"
-        },
-        {
-          "category": "IO电源线",
-          "series": "7m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-7m",
-          "code": "310102641",
-          "detail": "12pin转DB9母头open，静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-10m",
-          "code": "310102642",
-          "detail": "12pin转DB9母头open，静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "1m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-1m",
-          "code": "101532666",
-          "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "5m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-5m",
-          "code": "310101275",
-          "detail": "8pin转RJ45,静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，添加：310101275"
-        },
-        {
-          "category": "网线",
-          "series": "7m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-7m",
-          "code": "310101276",
-          "detail": "8pin转RJ45,静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "10m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-10m",
-          "code": "310101277",
-          "detail": "8pin转RJ45,静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "15m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-15m",
-          "code": "310101278",
-          "detail": "8pin转RJ45,静态，15m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "30m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-30m",
-          "code": "310101279",
-          "detail": "8pin转RJ45,静态，30m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "3m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-3m",
-          "code": "310101284",
-          "detail": "8pin转RJ45,高柔，3m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，添加：310101284"
-        },
-        {
-          "category": "网线",
-          "series": "5m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-5m",
-          "code": "310101285",
-          "detail": "8pin转RJ45,高柔，5m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，添加：310101285"
-        },
-        {
-          "category": "网线",
-          "series": "10m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-10m",
-          "code": "310101286",
-          "detail": "8pin转RJ45,高柔，10m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "20m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-20m",
-          "code": "310101287",
-          "detail": "8pin转RJ45,高柔，20m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M白光灯板",
-          "name": "MV-IDA-L-8-68-68-W(国内中性)",
-          "code": "202401337",
-          "detail": "8颗粒LED白光，色温5700K，仅适配ID5060M",
-          "remark": ""
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M蓝光灯板",
-          "name": "MV-IDA-L-8-68-68-B(国内中性)",
-          "code": "310100457",
-          "detail": "8颗粒LED蓝光，光源波长465nm~475nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401338"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M红外灯板",
-          "name": "MV-IDA-L-8-68-68-IR(国内中性)",
-          "code": "310100456",
-          "detail": "8颗粒LED红外，光源波长850nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401610"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M全偏镜头罩",
-          "name": "MV-IDA-C-N-78-78-P",
-          "code": "310100454",
-          "detail": "ID5060M全偏镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：190219579"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M扩散镜头罩",
-          "name": "MV-IDA-C-N-78-78-K",
-          "code": "310102438",
-          "detail": "ID5060M扩散镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：102203992"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M偏振扩散镜头罩",
-          "name": "MV-IDA-C-N-78-78-PK",
-          "code": "102205250",
-          "detail": "ID5060M偏振扩散镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：102205250"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHYB0640-12S",
-          "code": "102204520",
-          "detail": "焦距6mm，光圈F4.0，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHYB0856-12S",
-          "code": "102203387",
-          "detail": "焦距8mm，光圈F5.6，六百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP1256-12S",
-          "code": "102202753",
-          "detail": "焦距12mm，光圈F5.6，12百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP1656-12S",
-          "code": "102203196",
-          "detail": "焦距16mm，光圈F5.6，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP2556-12S",
-          "code": "102203197",
-          "detail": "焦距25mm，光圈F5.6，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        }
-      ]
-    },
-    {
-      "productCategory": "ID5000M系列",
-      "productSeries": "ID5060M系列V2.0",
-      "productModel": "MV-ID5060M-16S-RBN(国内中性)V2.0",
-      "materialCode": "313200980",
-      "description": "6MP，16mm镜头，8颗红色LED，全透镜头罩，机械调焦",
-      "remark": "",
-      "standardAccessories": [
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M红光灯板",
-          "name": "MV-IDA-L-8-68-68-R(国内中性)",
-          "code": "310100455",
-          "detail": "8颗粒LED红光，光源波长620nm~630nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401329"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M全透镜头罩",
-          "name": "MV-IDA-C-N-78-78-T",
-          "code": "190240954",
-          "detail": "ID5060M全透镜头罩，波长380~1100nm",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "外包装",
-          "name": "包装盒-ID5000M中性",
-          "code": "194231483",
-          "detail": "218X177X175,机器视觉 读码器+线缆中性白盒，适配ID5000M中性系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-ID5000M",
-          "code": "194410045",
-          "detail": "203X172X110,机器视觉 读码器 线缆 EPE，适配ID5000M系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "螺丝包",
-          "name": "螺丝包M4×8",
-          "code": "193100772",
-          "detail": "螺丝包(4_HSCSM4×8NL-SUS、绿色PE袋)，适配ID3000PM/ID5000M/ID5000XM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "快速指南",
-          "name": "【中文中性】全功能型工业读码器快速指南",
-          "code": "102048040",
-          "detail": "【中文中性】全功能型工业读码器快速指南V2.0.0，适配ID5000M系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194200851",
-          "detail": "防尘袋-31(370X180)",
-          "remark": ""
-        }
-      ],
-      "optionalAccessories": [
-        {
-          "category": "电源",
-          "series": "电源适配器",
-          "name": "KPL-060M-VI(全球通中性)",
-          "code": "310100901",
-          "detail": "桌面式适配器,24V2.5A,60W,1.2m,open两线",
-          "remark": "桌面式适配器，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "电源适配器线缆",
-          "name": "交流电源线_国标_弯三插_C13_1.2米",
-          "code": "310100840",
-          "detail": "交流电源线_国标_弯三插_C13_1.2米(中性)",
-          "remark": "搭配适配器应用"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源1",
-          "name": "LRS-50-24(全球通中性)",
-          "code": "310100905",
-          "detail": "开关电源,24V2.09A,50W,接线端子",
-          "remark": "开关电源1，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源2",
-          "name": "LRS-150F-24(全球通中性)",
-          "code": "310100904",
-          "detail": "开关电源,24V6.25A,150W,接线端子",
-          "remark": "开关电源2，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源线缆",
-          "name": "交流电源线_国标_弯三插_open_2米",
-          "code": "310100843",
-          "detail": "交流电源线_国标_弯三插_open_2米(中性)",
-          "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "安装板",
-          "series": "安装板",
-          "name": "ID5000M安装板",
-          "code": "190162212",
-          "detail": "V024-安装支架，适配ID5000M安装板",
-          "remark": ""
-        },
-        {
-          "category": "IO电源线",
-          "series": "1m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-1m",
-          "code": "101532667",
-          "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-5m",
-          "code": "310101269",
-          "detail": "12pin转open 静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310101269"
-        },
-        {
-          "category": "IO电源线",
-          "series": "7m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-7m",
-          "code": "310101270",
-          "detail": "12pin转open 静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-10m",
-          "code": "310101271",
-          "detail": "12pin转open 静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "15m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-15m",
-          "code": "310101272",
-          "detail": "12pin转open 静态，15m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "30m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-30m",
-          "code": "310101273",
-          "detail": "12pin转open 静态，30m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-3m",
-          "code": "310101280",
-          "detail": "12pin转open 高柔，3m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，添加：310101280"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-5m",
-          "code": "310101281",
-          "detail": "12pin转open 高柔，5m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，添加：310101281"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-10m",
-          "code": "310101282",
-          "detail": "12pin转open 高柔，10m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "20m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-20m",
-          "code": "310101283",
-          "detail": "12pin转open 高柔，20m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-3m",
-          "code": "310102639",
-          "detail": "12pin转DB9母头open，静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310102639"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-5m",
-          "code": "310102640",
-          "detail": "12pin转DB9母头open，静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310102640"
-        },
-        {
-          "category": "IO电源线",
-          "series": "7m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-7m",
-          "code": "310102641",
-          "detail": "12pin转DB9母头open，静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-10m",
-          "code": "310102642",
-          "detail": "12pin转DB9母头open，静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "1m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-1m",
-          "code": "101532666",
-          "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "5m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-5m",
-          "code": "310101275",
-          "detail": "8pin转RJ45,静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，添加：310101275"
-        },
-        {
-          "category": "网线",
-          "series": "7m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-7m",
-          "code": "310101276",
-          "detail": "8pin转RJ45,静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "10m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-10m",
-          "code": "310101277",
-          "detail": "8pin转RJ45,静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "15m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-15m",
-          "code": "310101278",
-          "detail": "8pin转RJ45,静态，15m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "30m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-30m",
-          "code": "310101279",
-          "detail": "8pin转RJ45,静态，30m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "3m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-3m",
-          "code": "310101284",
-          "detail": "8pin转RJ45,高柔，3m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，添加：310101284"
-        },
-        {
-          "category": "网线",
-          "series": "5m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-5m",
-          "code": "310101285",
-          "detail": "8pin转RJ45,高柔，5m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，添加：310101285"
-        },
-        {
-          "category": "网线",
-          "series": "10m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-10m",
-          "code": "310101286",
-          "detail": "8pin转RJ45,高柔，10m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "20m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-20m",
-          "code": "310101287",
-          "detail": "8pin转RJ45,高柔，20m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M白光灯板",
-          "name": "MV-IDA-L-8-68-68-W(国内中性)",
-          "code": "202401337",
-          "detail": "8颗粒LED白光，色温5700K，仅适配ID5060M",
-          "remark": ""
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M蓝光灯板",
-          "name": "MV-IDA-L-8-68-68-B(国内中性)",
-          "code": "310100457",
-          "detail": "8颗粒LED蓝光，光源波长465nm~475nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401338"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M红外灯板",
-          "name": "MV-IDA-L-8-68-68-IR(国内中性)",
-          "code": "310100456",
-          "detail": "8颗粒LED红外，光源波长850nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401610"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M全偏镜头罩",
-          "name": "MV-IDA-C-N-78-78-P",
-          "code": "310100454",
-          "detail": "ID5060M全偏镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：190219579"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M扩散镜头罩",
-          "name": "MV-IDA-C-N-78-78-K",
-          "code": "310102438",
-          "detail": "ID5060M扩散镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：102203992"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M偏振扩散镜头罩",
-          "name": "MV-IDA-C-N-78-78-PK",
-          "code": "102205250",
-          "detail": "ID5060M偏振扩散镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：102205250"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHYB0640-12S",
-          "code": "102204520",
-          "detail": "焦距6mm，光圈F4.0，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHYB0856-12S",
-          "code": "102203387",
-          "detail": "焦距8mm，光圈F5.6，六百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP1256-12S",
-          "code": "102202753",
-          "detail": "焦距12mm，光圈F5.6，12百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP1656-12S",
-          "code": "102203196",
-          "detail": "焦距16mm，光圈F5.6，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP2556-12S",
-          "code": "102203197",
-          "detail": "焦距25mm，光圈F5.6，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        }
-      ]
-    },
-    {
-      "productCategory": "ID5000M系列",
-      "productSeries": "ID5060M系列V2.0",
-      "productModel": "MV-ID5060M-25S-RBN(国内标配)V2.0",
-      "materialCode": "313200985",
-      "description": "6MP，25mm镜头，8颗红色LED，全透镜头罩，机械调焦",
-      "remark": "",
-      "standardAccessories": [
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M红光灯板",
-          "name": "MV-IDA-L-8-68-68-R(国内中性)",
-          "code": "310100455",
-          "detail": "8颗粒LED红光，光源波长620nm~630nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401329"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M全透镜头罩",
-          "name": "MV-IDA-C-N-78-78-T",
-          "code": "190240954",
-          "detail": "ID5060M全透镜头罩，波长380~1100nm",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "外包装",
-          "name": "包装盒-ID5000M标配",
-          "code": "194231482",
-          "detail": "218X177X175,机器视觉 读码器+线缆logo 白盒，适配ID5000M标配系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-ID5000M",
-          "code": "194410045",
-          "detail": "203X172X110,机器视觉 读码器 线缆 EPE，适配ID5000M系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "螺丝包",
-          "name": "螺丝包M4×8",
-          "code": "193100772",
-          "detail": "螺丝包(4_HSCSM4×8NL-SUS、绿色PE袋)，适配ID3000PM/ID5000M/ID5000XM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "快速指南",
-          "name": "【中文标配】全功能型工业读码器快速指南",
-          "code": "102048039",
-          "detail": "【中文标配】全功能型工业读码器快速指南V2.0.0，适配ID5000M系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194200851",
-          "detail": "防尘袋-31(370X180)",
-          "remark": ""
-        }
-      ],
-      "optionalAccessories": [
-        {
-          "category": "电源",
-          "series": "电源适配器",
-          "name": "KPL-060M-VI(全球通中性)",
-          "code": "310100901",
-          "detail": "桌面式适配器,24V2.5A,60W,1.2m,open两线",
-          "remark": "桌面式适配器，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "电源适配器线缆",
-          "name": "交流电源线_国标_弯三插_C13_1.2米",
-          "code": "310100840",
-          "detail": "交流电源线_国标_弯三插_C13_1.2米(中性)",
-          "remark": "搭配适配器应用"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源1",
-          "name": "LRS-50-24(全球通中性)",
-          "code": "310100905",
-          "detail": "开关电源,24V2.09A,50W,接线端子",
-          "remark": "开关电源1，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源2",
-          "name": "LRS-150F-24(全球通中性)",
-          "code": "310100904",
-          "detail": "开关电源,24V6.25A,150W,接线端子",
-          "remark": "开关电源2，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源线缆",
-          "name": "交流电源线_国标_弯三插_open_2米",
-          "code": "310100843",
-          "detail": "交流电源线_国标_弯三插_open_2米(中性)",
-          "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "安装板",
-          "series": "安装板",
-          "name": "ID5000M安装板",
-          "code": "190162212",
-          "detail": "V024-安装支架，适配ID5000M安装板",
-          "remark": ""
-        },
-        {
-          "category": "IO电源线",
-          "series": "1m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-1m",
-          "code": "101532667",
-          "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-5m",
-          "code": "310101269",
-          "detail": "12pin转open 静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310101269"
-        },
-        {
-          "category": "IO电源线",
-          "series": "7m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-7m",
-          "code": "310101270",
-          "detail": "12pin转open 静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-10m",
-          "code": "310101271",
-          "detail": "12pin转open 静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "15m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-15m",
-          "code": "310101272",
-          "detail": "12pin转open 静态，15m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "30m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-30m",
-          "code": "310101273",
-          "detail": "12pin转open 静态，30m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-3m",
-          "code": "310101280",
-          "detail": "12pin转open 高柔，3m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，添加：310101280"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-5m",
-          "code": "310101281",
-          "detail": "12pin转open 高柔，5m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，添加：310101281"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-10m",
-          "code": "310101282",
-          "detail": "12pin转open 高柔，10m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "20m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-20m",
-          "code": "310101283",
-          "detail": "12pin转open 高柔，20m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-3m",
-          "code": "310102639",
-          "detail": "12pin转DB9母头open，静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310102639"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-5m",
-          "code": "310102640",
-          "detail": "12pin转DB9母头open，静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310102640"
-        },
-        {
-          "category": "IO电源线",
-          "series": "7m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-7m",
-          "code": "310102641",
-          "detail": "12pin转DB9母头open，静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-10m",
-          "code": "310102642",
-          "detail": "12pin转DB9母头open，静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "1m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-1m",
-          "code": "101532666",
-          "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "5m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-5m",
-          "code": "310101275",
-          "detail": "8pin转RJ45,静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，添加：310101275"
-        },
-        {
-          "category": "网线",
-          "series": "7m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-7m",
-          "code": "310101276",
-          "detail": "8pin转RJ45,静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "10m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-10m",
-          "code": "310101277",
-          "detail": "8pin转RJ45,静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "15m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-15m",
-          "code": "310101278",
-          "detail": "8pin转RJ45,静态，15m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "30m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-30m",
-          "code": "310101279",
-          "detail": "8pin转RJ45,静态，30m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "3m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-3m",
-          "code": "310101284",
-          "detail": "8pin转RJ45,高柔，3m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，添加：310101284"
-        },
-        {
-          "category": "网线",
-          "series": "5m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-5m",
-          "code": "310101285",
-          "detail": "8pin转RJ45,高柔，5m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，添加：310101285"
-        },
-        {
-          "category": "网线",
-          "series": "10m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-10m",
-          "code": "310101286",
-          "detail": "8pin转RJ45,高柔，10m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "20m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-20m",
-          "code": "310101287",
-          "detail": "8pin转RJ45,高柔，20m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M白光灯板",
-          "name": "MV-IDA-L-8-68-68-W(国内中性)",
-          "code": "202401337",
-          "detail": "8颗粒LED白光，色温5700K，仅适配ID5060M",
-          "remark": ""
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M蓝光灯板",
-          "name": "MV-IDA-L-8-68-68-B(国内中性)",
-          "code": "310100457",
-          "detail": "8颗粒LED蓝光，光源波长465nm~475nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401338"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M红外灯板",
-          "name": "MV-IDA-L-8-68-68-IR(国内中性)",
-          "code": "310100456",
-          "detail": "8颗粒LED红外，光源波长850nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401610"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M全偏镜头罩",
-          "name": "MV-IDA-C-N-78-78-P",
-          "code": "310100454",
-          "detail": "ID5060M全偏镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：190219579"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M扩散镜头罩",
-          "name": "MV-IDA-C-N-78-78-K",
-          "code": "310102438",
-          "detail": "ID5060M扩散镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：102203992"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M偏振扩散镜头罩",
-          "name": "MV-IDA-C-N-78-78-PK",
-          "code": "102205250",
-          "detail": "ID5060M偏振扩散镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：102205250"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHYB0640-12S",
-          "code": "102204520",
-          "detail": "焦距6mm，光圈F4.0，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHYB0856-12S",
-          "code": "102203387",
-          "detail": "焦距8mm，光圈F5.6，六百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP1256-12S",
-          "code": "102202753",
-          "detail": "焦距12mm，光圈F5.6，12百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP1656-12S",
-          "code": "102203196",
-          "detail": "焦距16mm，光圈F5.6，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP2556-12S",
-          "code": "102203197",
-          "detail": "焦距25mm，光圈F5.6，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        }
-      ]
-    },
-    {
-      "productCategory": "ID5000M系列",
-      "productSeries": "ID5060M系列V2.0",
-      "productModel": "MV-ID5060M-25S-RBN(国内中性)V2.0",
-      "materialCode": "313200984",
-      "description": "6MP，25mm镜头，8颗红色LED，全透镜头罩，机械调焦",
-      "remark": "",
-      "standardAccessories": [
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M红光灯板",
-          "name": "MV-IDA-L-8-68-68-R(国内中性)",
-          "code": "310100455",
-          "detail": "8颗粒LED红光，光源波长620nm~630nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401329"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M全透镜头罩",
-          "name": "MV-IDA-C-N-78-78-T",
-          "code": "190240954",
-          "detail": "ID5060M全透镜头罩，波长380~1100nm",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "外包装",
-          "name": "包装盒-ID5000M中性",
-          "code": "194231483",
-          "detail": "218X177X175,机器视觉 读码器+线缆中性白盒，适配ID5000M中性系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-ID5000M",
-          "code": "194410045",
-          "detail": "203X172X110,机器视觉 读码器 线缆 EPE，适配ID5000M系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "螺丝包",
-          "name": "螺丝包M4×8",
-          "code": "193100772",
-          "detail": "螺丝包(4_HSCSM4×8NL-SUS、绿色PE袋)，适配ID3000PM/ID5000M/ID5000XM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "快速指南",
-          "name": "【中文中性】全功能型工业读码器快速指南",
-          "code": "102048040",
-          "detail": "【中文中性】全功能型工业读码器快速指南V2.0.0，适配ID5000M系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194200851",
-          "detail": "防尘袋-31(370X180)",
-          "remark": ""
-        }
-      ],
-      "optionalAccessories": [
-        {
-          "category": "电源",
-          "series": "电源适配器",
-          "name": "KPL-060M-VI(全球通中性)",
-          "code": "310100901",
-          "detail": "桌面式适配器,24V2.5A,60W,1.2m,open两线",
-          "remark": "桌面式适配器，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "电源适配器线缆",
-          "name": "交流电源线_国标_弯三插_C13_1.2米",
-          "code": "310100840",
-          "detail": "交流电源线_国标_弯三插_C13_1.2米(中性)",
-          "remark": "搭配适配器应用"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源1",
-          "name": "LRS-50-24(全球通中性)",
-          "code": "310100905",
-          "detail": "开关电源,24V2.09A,50W,接线端子",
-          "remark": "开关电源1，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源2",
-          "name": "LRS-150F-24(全球通中性)",
-          "code": "310100904",
-          "detail": "开关电源,24V6.25A,150W,接线端子",
-          "remark": "开关电源2，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源线缆",
-          "name": "交流电源线_国标_弯三插_open_2米",
-          "code": "310100843",
-          "detail": "交流电源线_国标_弯三插_open_2米(中性)",
-          "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "安装板",
-          "series": "安装板",
-          "name": "ID5000M安装板",
-          "code": "190162212",
-          "detail": "V024-安装支架，适配ID5000M安装板",
-          "remark": ""
-        },
-        {
-          "category": "IO电源线",
-          "series": "1m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-1m",
-          "code": "101532667",
-          "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-5m",
-          "code": "310101269",
-          "detail": "12pin转open 静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310101269"
-        },
-        {
-          "category": "IO电源线",
-          "series": "7m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-7m",
-          "code": "310101270",
-          "detail": "12pin转open 静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-10m",
-          "code": "310101271",
-          "detail": "12pin转open 静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "15m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-15m",
-          "code": "310101272",
-          "detail": "12pin转open 静态，15m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "30m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-30m",
-          "code": "310101273",
-          "detail": "12pin转open 静态，30m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-3m",
-          "code": "310101280",
-          "detail": "12pin转open 高柔，3m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，添加：310101280"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-5m",
-          "code": "310101281",
-          "detail": "12pin转open 高柔，5m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，添加：310101281"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-10m",
-          "code": "310101282",
-          "detail": "12pin转open 高柔，10m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "20m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-20m",
-          "code": "310101283",
-          "detail": "12pin转open 高柔，20m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-3m",
-          "code": "310102639",
-          "detail": "12pin转DB9母头open，静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310102639"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-5m",
-          "code": "310102640",
-          "detail": "12pin转DB9母头open，静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310102640"
-        },
-        {
-          "category": "IO电源线",
-          "series": "7m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-7m",
-          "code": "310102641",
-          "detail": "12pin转DB9母头open，静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-10m",
-          "code": "310102642",
-          "detail": "12pin转DB9母头open，静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "1m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-1m",
-          "code": "101532666",
-          "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "5m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-5m",
-          "code": "310101275",
-          "detail": "8pin转RJ45,静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，添加：310101275"
-        },
-        {
-          "category": "网线",
-          "series": "7m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-7m",
-          "code": "310101276",
-          "detail": "8pin转RJ45,静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "10m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-10m",
-          "code": "310101277",
-          "detail": "8pin转RJ45,静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "15m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-15m",
-          "code": "310101278",
-          "detail": "8pin转RJ45,静态，15m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "30m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-30m",
-          "code": "310101279",
-          "detail": "8pin转RJ45,静态，30m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "3m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-3m",
-          "code": "310101284",
-          "detail": "8pin转RJ45,高柔，3m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，添加：310101284"
-        },
-        {
-          "category": "网线",
-          "series": "5m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-5m",
-          "code": "310101285",
-          "detail": "8pin转RJ45,高柔，5m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，添加：310101285"
-        },
-        {
-          "category": "网线",
-          "series": "10m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-10m",
-          "code": "310101286",
-          "detail": "8pin转RJ45,高柔，10m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "20m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-20m",
-          "code": "310101287",
-          "detail": "8pin转RJ45,高柔，20m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M白光灯板",
-          "name": "MV-IDA-L-8-68-68-W(国内中性)",
-          "code": "202401337",
-          "detail": "8颗粒LED白光，色温5700K，仅适配ID5060M",
-          "remark": ""
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M蓝光灯板",
-          "name": "MV-IDA-L-8-68-68-B(国内中性)",
-          "code": "310100457",
-          "detail": "8颗粒LED蓝光，光源波长465nm~475nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401338"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M红外灯板",
-          "name": "MV-IDA-L-8-68-68-IR(国内中性)",
-          "code": "310100456",
-          "detail": "8颗粒LED红外，光源波长850nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401610"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M全偏镜头罩",
-          "name": "MV-IDA-C-N-78-78-P",
-          "code": "310100454",
-          "detail": "ID5060M全偏镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：190219579"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M扩散镜头罩",
-          "name": "MV-IDA-C-N-78-78-K",
-          "code": "310102438",
-          "detail": "ID5060M扩散镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：102203992"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M偏振扩散镜头罩",
-          "name": "MV-IDA-C-N-78-78-PK",
-          "code": "102205250",
-          "detail": "ID5060M偏振扩散镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：102205250"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHYB0640-12S",
-          "code": "102204520",
-          "detail": "焦距6mm，光圈F4.0，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHYB0856-12S",
-          "code": "102203387",
-          "detail": "焦距8mm，光圈F5.6，六百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP1256-12S",
-          "code": "102202753",
-          "detail": "焦距12mm，光圈F5.6，12百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP1656-12S",
-          "code": "102203196",
-          "detail": "焦距16mm，光圈F5.6，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP2556-12S",
-          "code": "102203197",
-          "detail": "焦距25mm，光圈F5.6，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        }
-      ]
-    },
-    {
-      "productCategory": "ID5000M系列",
-      "productSeries": "ID5060M系列V3.0",
-      "productModel": "MV-ID5060M-08S-WBN(国内标配)V3.0",
-      "materialCode": "313202762",
-      "description": "6MP，8mm镜头，8颗白色LED，全透镜头罩，机械调焦",
-      "remark": "",
-      "standardAccessories": [
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M白光灯板",
-          "name": "MV-IDA-L-8-68-68-W(国内中性)",
-          "code": "202401337",
-          "detail": "8颗粒LED白光，色温5700K，仅适配ID5060M",
-          "remark": ""
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M全透镜头罩",
-          "name": "MV-IDA-C-N-78-78-T",
-          "code": "190240954",
-          "detail": "ID5060M全透镜头罩，波长380~1100nm",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "外包装",
-          "name": "包装盒-ID5000M标配",
-          "code": "194231482",
-          "detail": "218X177X175,机器视觉 读码器+线缆logo 白盒，适配ID5000M标配系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-ID5000M",
-          "code": "194410045",
-          "detail": "203X172X110,机器视觉 读码器 线缆 EPE，适配ID5000M系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "螺丝包",
-          "name": "螺丝包M4×8",
-          "code": "193100772",
-          "detail": "螺丝包(4_HSCSM4×8NL-SUS、绿色PE袋)，适配ID3000PM/ID5000M/ID5000XM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "快速指南",
-          "name": "【中文标配】全功能型工业读码器快速指南",
-          "code": "102048039",
-          "detail": "【中文标配】全功能型工业读码器快速指南V2.0.0，适配ID5000M系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194200851",
-          "detail": "防尘袋-31(370X180)",
-          "remark": ""
-        }
-      ],
-      "optionalAccessories": [
-        {
-          "category": "电源",
-          "series": "电源适配器",
-          "name": "KPL-060M-VI(全球通中性)",
-          "code": "310100901",
-          "detail": "桌面式适配器,24V2.5A,60W,1.2m,open两线",
-          "remark": "桌面式适配器，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "电源适配器线缆",
-          "name": "交流电源线_国标_弯三插_C13_1.2米",
-          "code": "310100840",
-          "detail": "交流电源线_国标_弯三插_C13_1.2米(中性)",
-          "remark": "搭配适配器应用"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源1",
-          "name": "LRS-50-24(全球通中性)",
-          "code": "310100905",
-          "detail": "开关电源,24V2.09A,50W,接线端子",
-          "remark": "开关电源1，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源2",
-          "name": "LRS-150F-24(全球通中性)",
-          "code": "310100904",
-          "detail": "开关电源,24V6.25A,150W,接线端子",
-          "remark": "开关电源2，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源线缆",
-          "name": "交流电源线_国标_弯三插_open_2米",
-          "code": "310100843",
-          "detail": "交流电源线_国标_弯三插_open_2米(中性)",
-          "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "安装板",
-          "series": "安装板",
-          "name": "ID5000M安装板",
-          "code": "190162212",
-          "detail": "V024-安装支架，适配ID5000M安装板",
-          "remark": ""
-        },
-        {
-          "category": "IO电源线",
-          "series": "1m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-1m",
-          "code": "101532667",
-          "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-5m",
-          "code": "310101269",
-          "detail": "12pin转open 静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310101269"
-        },
-        {
-          "category": "IO电源线",
-          "series": "7m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-7m",
-          "code": "310101270",
-          "detail": "12pin转open 静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-10m",
-          "code": "310101271",
-          "detail": "12pin转open 静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "15m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-15m",
-          "code": "310101272",
-          "detail": "12pin转open 静态，15m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "30m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-30m",
-          "code": "310101273",
-          "detail": "12pin转open 静态，30m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-3m",
-          "code": "310101280",
-          "detail": "12pin转open 高柔，3m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，添加：310101280"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-5m",
-          "code": "310101281",
-          "detail": "12pin转open 高柔，5m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，添加：310101281"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-10m",
-          "code": "310101282",
-          "detail": "12pin转open 高柔，10m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "20m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-20m",
-          "code": "310101283",
-          "detail": "12pin转open 高柔，20m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-3m",
-          "code": "310102639",
-          "detail": "12pin转DB9母头open，静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310102639"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-5m",
-          "code": "310102640",
-          "detail": "12pin转DB9母头open，静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310102640"
-        },
-        {
-          "category": "IO电源线",
-          "series": "7m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-7m",
-          "code": "310102641",
-          "detail": "12pin转DB9母头open，静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-10m",
-          "code": "310102642",
-          "detail": "12pin转DB9母头open，静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "1m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-1m",
-          "code": "101532666",
-          "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "5m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-5m",
-          "code": "310101275",
-          "detail": "8pin转RJ45,静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，添加：310101275"
-        },
-        {
-          "category": "网线",
-          "series": "7m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-7m",
-          "code": "310101276",
-          "detail": "8pin转RJ45,静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "10m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-10m",
-          "code": "310101277",
-          "detail": "8pin转RJ45,静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "15m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-15m",
-          "code": "310101278",
-          "detail": "8pin转RJ45,静态，15m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "30m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-30m",
-          "code": "310101279",
-          "detail": "8pin转RJ45,静态，30m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "3m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-3m",
-          "code": "310101284",
-          "detail": "8pin转RJ45,高柔，3m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，添加：310101284"
-        },
-        {
-          "category": "网线",
-          "series": "5m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-5m",
-          "code": "310101285",
-          "detail": "8pin转RJ45,高柔，5m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，添加：310101285"
-        },
-        {
-          "category": "网线",
-          "series": "10m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-10m",
-          "code": "310101286",
-          "detail": "8pin转RJ45,高柔，10m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "20m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-20m",
-          "code": "310101287",
-          "detail": "8pin转RJ45,高柔，20m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M红光灯板",
-          "name": "MV-IDA-L-8-68-68-R(国内中性)",
-          "code": "310100455",
-          "detail": "8颗粒LED红光，光源波长620nm~630nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401329"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M蓝光灯板",
-          "name": "MV-IDA-L-8-68-68-B(国内中性)",
-          "code": "310100457",
-          "detail": "8颗粒LED蓝光，光源波长465nm~475nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401338"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M红外灯板",
-          "name": "MV-IDA-L-8-68-68-IR(国内中性)",
-          "code": "310100456",
-          "detail": "8颗粒LED红外，光源波长850nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401610"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M全偏镜头罩",
-          "name": "MV-IDA-C-N-78-78-P",
-          "code": "310100454",
-          "detail": "ID5060M全偏镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：190219579"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M扩散镜头罩",
-          "name": "MV-IDA-C-N-78-78-K",
-          "code": "310102438",
-          "detail": "ID5060M扩散镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：102203992"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M偏振扩散镜头罩",
-          "name": "MV-IDA-C-N-78-78-PK",
-          "code": "102205250",
-          "detail": "ID5060M偏振扩散镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：102205250"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHYB0640-12S",
-          "code": "102204520",
-          "detail": "焦距6mm，光圈F4.0，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHYB0856-12S",
-          "code": "102203387",
-          "detail": "焦距8mm，光圈F5.6，六百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP1256-12S",
-          "code": "102202753",
-          "detail": "焦距12mm，光圈F5.6，12百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP1656-12S",
-          "code": "102203196",
-          "detail": "焦距16mm，光圈F5.6，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP2556-12S",
-          "code": "102203197",
-          "detail": "焦距25mm，光圈F5.6，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        }
-      ]
-    },
-    {
-      "productCategory": "ID5000M系列",
-      "productSeries": "ID5060M系列V3.0",
-      "productModel": "MV-ID5060M-08S-WBN(国内中性)V3.0",
-      "materialCode": "313202761",
-      "description": "6MP，8mm镜头，8颗白色LED，全透镜头罩，机械调焦",
-      "remark": "",
-      "standardAccessories": [
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M白光灯板",
-          "name": "MV-IDA-L-8-68-68-W(国内中性)",
-          "code": "202401337",
-          "detail": "8颗粒LED白光，色温5700K，仅适配ID5060M",
-          "remark": ""
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M全透镜头罩",
-          "name": "MV-IDA-C-N-78-78-T",
-          "code": "190240954",
-          "detail": "ID5060M全透镜头罩，波长380~1100nm",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "外包装",
-          "name": "包装盒-ID5000M中性",
-          "code": "194231483",
-          "detail": "218X177X175,机器视觉 读码器+线缆中性白盒，适配ID5000M中性系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-ID5000M",
-          "code": "194410045",
-          "detail": "203X172X110,机器视觉 读码器 线缆 EPE，适配ID5000M系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "螺丝包",
-          "name": "螺丝包M4×8",
-          "code": "193100772",
-          "detail": "螺丝包(4_HSCSM4×8NL-SUS、绿色PE袋)，适配ID3000PM/ID5000M/ID5000XM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "快速指南",
-          "name": "【中文中性】全功能型工业读码器快速指南",
-          "code": "102048040",
-          "detail": "【中文中性】全功能型工业读码器快速指南V2.0.0，适配ID5000M系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194200851",
-          "detail": "防尘袋-31(370X180)",
-          "remark": ""
-        }
-      ],
-      "optionalAccessories": [
-        {
-          "category": "电源",
-          "series": "电源适配器",
-          "name": "KPL-060M-VI(全球通中性)",
-          "code": "310100901",
-          "detail": "桌面式适配器,24V2.5A,60W,1.2m,open两线",
-          "remark": "桌面式适配器，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "电源适配器线缆",
-          "name": "交流电源线_国标_弯三插_C13_1.2米",
-          "code": "310100840",
-          "detail": "交流电源线_国标_弯三插_C13_1.2米(中性)",
-          "remark": "搭配适配器应用"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源1",
-          "name": "LRS-50-24(全球通中性)",
-          "code": "310100905",
-          "detail": "开关电源,24V2.09A,50W,接线端子",
-          "remark": "开关电源1，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源2",
-          "name": "LRS-150F-24(全球通中性)",
-          "code": "310100904",
-          "detail": "开关电源,24V6.25A,150W,接线端子",
-          "remark": "开关电源2，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源线缆",
-          "name": "交流电源线_国标_弯三插_open_2米",
-          "code": "310100843",
-          "detail": "交流电源线_国标_弯三插_open_2米(中性)",
-          "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "安装板",
-          "series": "安装板",
-          "name": "ID5000M安装板",
-          "code": "190162212",
-          "detail": "V024-安装支架，适配ID5000M安装板",
-          "remark": ""
-        },
-        {
-          "category": "IO电源线",
-          "series": "1m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-1m",
-          "code": "101532667",
-          "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-5m",
-          "code": "310101269",
-          "detail": "12pin转open 静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310101269"
-        },
-        {
-          "category": "IO电源线",
-          "series": "7m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-7m",
-          "code": "310101270",
-          "detail": "12pin转open 静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-10m",
-          "code": "310101271",
-          "detail": "12pin转open 静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "15m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-15m",
-          "code": "310101272",
-          "detail": "12pin转open 静态，15m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "30m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-30m",
-          "code": "310101273",
-          "detail": "12pin转open 静态，30m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-3m",
-          "code": "310101280",
-          "detail": "12pin转open 高柔，3m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，添加：310101280"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-5m",
-          "code": "310101281",
-          "detail": "12pin转open 高柔，5m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，添加：310101281"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-10m",
-          "code": "310101282",
-          "detail": "12pin转open 高柔，10m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "20m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-20m",
-          "code": "310101283",
-          "detail": "12pin转open 高柔，20m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-3m",
-          "code": "310102639",
-          "detail": "12pin转DB9母头open，静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310102639"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-5m",
-          "code": "310102640",
-          "detail": "12pin转DB9母头open，静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310102640"
-        },
-        {
-          "category": "IO电源线",
-          "series": "7m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-7m",
-          "code": "310102641",
-          "detail": "12pin转DB9母头open，静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-10m",
-          "code": "310102642",
-          "detail": "12pin转DB9母头open，静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "1m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-1m",
-          "code": "101532666",
-          "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "5m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-5m",
-          "code": "310101275",
-          "detail": "8pin转RJ45,静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，添加：310101275"
-        },
-        {
-          "category": "网线",
-          "series": "7m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-7m",
-          "code": "310101276",
-          "detail": "8pin转RJ45,静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "10m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-10m",
-          "code": "310101277",
-          "detail": "8pin转RJ45,静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "15m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-15m",
-          "code": "310101278",
-          "detail": "8pin转RJ45,静态，15m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "30m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-30m",
-          "code": "310101279",
-          "detail": "8pin转RJ45,静态，30m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "3m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-3m",
-          "code": "310101284",
-          "detail": "8pin转RJ45,高柔，3m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，添加：310101284"
-        },
-        {
-          "category": "网线",
-          "series": "5m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-5m",
-          "code": "310101285",
-          "detail": "8pin转RJ45,高柔，5m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，添加：310101285"
-        },
-        {
-          "category": "网线",
-          "series": "10m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-10m",
-          "code": "310101286",
-          "detail": "8pin转RJ45,高柔，10m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "20m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-20m",
-          "code": "310101287",
-          "detail": "8pin转RJ45,高柔，20m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M红光灯板",
-          "name": "MV-IDA-L-8-68-68-R(国内中性)",
-          "code": "310100455",
-          "detail": "8颗粒LED红光，光源波长620nm~630nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401329"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M蓝光灯板",
-          "name": "MV-IDA-L-8-68-68-B(国内中性)",
-          "code": "310100457",
-          "detail": "8颗粒LED蓝光，光源波长465nm~475nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401338"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M红外灯板",
-          "name": "MV-IDA-L-8-68-68-IR(国内中性)",
-          "code": "310100456",
-          "detail": "8颗粒LED红外，光源波长850nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401610"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M全偏镜头罩",
-          "name": "MV-IDA-C-N-78-78-P",
-          "code": "310100454",
-          "detail": "ID5060M全偏镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：190219579"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M扩散镜头罩",
-          "name": "MV-IDA-C-N-78-78-K",
-          "code": "310102438",
-          "detail": "ID5060M扩散镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：102203992"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M偏振扩散镜头罩",
-          "name": "MV-IDA-C-N-78-78-PK",
-          "code": "102205250",
-          "detail": "ID5060M偏振扩散镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：102205250"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHYB0640-12S",
-          "code": "102204520",
-          "detail": "焦距6mm，光圈F4.0，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHYB0856-12S",
-          "code": "102203387",
-          "detail": "焦距8mm，光圈F5.6，六百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP1256-12S",
-          "code": "102202753",
-          "detail": "焦距12mm，光圈F5.6，12百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP1656-12S",
-          "code": "102203196",
-          "detail": "焦距16mm，光圈F5.6，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP2556-12S",
-          "code": "102203197",
-          "detail": "焦距25mm，光圈F5.6，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        }
-      ]
-    },
-    {
-      "productCategory": "ID5000M系列",
-      "productSeries": "ID5060M系列V3.0",
-      "productModel": "MV-ID5060M-12S-WBN(国内标配)V3.0",
-      "materialCode": "313202763",
-      "description": "6MP，12mm镜头，8颗白色LED，全透镜头罩，机械调焦",
-      "remark": "",
-      "standardAccessories": [
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M白光灯板",
-          "name": "MV-IDA-L-8-68-68-W(国内中性)",
-          "code": "202401337",
-          "detail": "8颗粒LED白光，色温5700K，仅适配ID5060M",
-          "remark": ""
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M全透镜头罩",
-          "name": "MV-IDA-C-N-78-78-T",
-          "code": "190240954",
-          "detail": "ID5060M全透镜头罩，波长380~1100nm",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "外包装",
-          "name": "包装盒-ID5000M标配",
-          "code": "194231482",
-          "detail": "218X177X175,机器视觉 读码器+线缆logo 白盒，适配ID5000M标配系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-ID5000M",
-          "code": "194410045",
-          "detail": "203X172X110,机器视觉 读码器 线缆 EPE，适配ID5000M系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "螺丝包",
-          "name": "螺丝包M4×8",
-          "code": "193100772",
-          "detail": "螺丝包(4_HSCSM4×8NL-SUS、绿色PE袋)，适配ID3000PM/ID5000M/ID5000XM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "快速指南",
-          "name": "【中文标配】全功能型工业读码器快速指南",
-          "code": "102048039",
-          "detail": "【中文标配】全功能型工业读码器快速指南V2.0.0，适配ID5000M系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194200851",
-          "detail": "防尘袋-31(370X180)",
-          "remark": ""
-        }
-      ],
-      "optionalAccessories": [
-        {
-          "category": "电源",
-          "series": "电源适配器",
-          "name": "KPL-060M-VI(全球通中性)",
-          "code": "310100901",
-          "detail": "桌面式适配器,24V2.5A,60W,1.2m,open两线",
-          "remark": "桌面式适配器，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "电源适配器线缆",
-          "name": "交流电源线_国标_弯三插_C13_1.2米",
-          "code": "310100840",
-          "detail": "交流电源线_国标_弯三插_C13_1.2米(中性)",
-          "remark": "搭配适配器应用"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源1",
-          "name": "LRS-50-24(全球通中性)",
-          "code": "310100905",
-          "detail": "开关电源,24V2.09A,50W,接线端子",
-          "remark": "开关电源1，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源2",
-          "name": "LRS-150F-24(全球通中性)",
-          "code": "310100904",
-          "detail": "开关电源,24V6.25A,150W,接线端子",
-          "remark": "开关电源2，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源线缆",
-          "name": "交流电源线_国标_弯三插_open_2米",
-          "code": "310100843",
-          "detail": "交流电源线_国标_弯三插_open_2米(中性)",
-          "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "安装板",
-          "series": "安装板",
-          "name": "ID5000M安装板",
-          "code": "190162212",
-          "detail": "V024-安装支架，适配ID5000M安装板",
-          "remark": ""
-        },
-        {
-          "category": "IO电源线",
-          "series": "1m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-1m",
-          "code": "101532667",
-          "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-5m",
-          "code": "310101269",
-          "detail": "12pin转open 静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310101269"
-        },
-        {
-          "category": "IO电源线",
-          "series": "7m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-7m",
-          "code": "310101270",
-          "detail": "12pin转open 静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-10m",
-          "code": "310101271",
-          "detail": "12pin转open 静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "15m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-15m",
-          "code": "310101272",
-          "detail": "12pin转open 静态，15m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "30m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-30m",
-          "code": "310101273",
-          "detail": "12pin转open 静态，30m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-3m",
-          "code": "310101280",
-          "detail": "12pin转open 高柔，3m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，添加：310101280"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-5m",
-          "code": "310101281",
-          "detail": "12pin转open 高柔，5m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，添加：310101281"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-10m",
-          "code": "310101282",
-          "detail": "12pin转open 高柔，10m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "20m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-20m",
-          "code": "310101283",
-          "detail": "12pin转open 高柔，20m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-3m",
-          "code": "310102639",
-          "detail": "12pin转DB9母头open，静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310102639"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-5m",
-          "code": "310102640",
-          "detail": "12pin转DB9母头open，静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310102640"
-        },
-        {
-          "category": "IO电源线",
-          "series": "7m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-7m",
-          "code": "310102641",
-          "detail": "12pin转DB9母头open，静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-10m",
-          "code": "310102642",
-          "detail": "12pin转DB9母头open，静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "1m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-1m",
-          "code": "101532666",
-          "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "5m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-5m",
-          "code": "310101275",
-          "detail": "8pin转RJ45,静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，添加：310101275"
-        },
-        {
-          "category": "网线",
-          "series": "7m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-7m",
-          "code": "310101276",
-          "detail": "8pin转RJ45,静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "10m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-10m",
-          "code": "310101277",
-          "detail": "8pin转RJ45,静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "15m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-15m",
-          "code": "310101278",
-          "detail": "8pin转RJ45,静态，15m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "30m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-30m",
-          "code": "310101279",
-          "detail": "8pin转RJ45,静态，30m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "3m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-3m",
-          "code": "310101284",
-          "detail": "8pin转RJ45,高柔，3m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，添加：310101284"
-        },
-        {
-          "category": "网线",
-          "series": "5m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-5m",
-          "code": "310101285",
-          "detail": "8pin转RJ45,高柔，5m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，添加：310101285"
-        },
-        {
-          "category": "网线",
-          "series": "10m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-10m",
-          "code": "310101286",
-          "detail": "8pin转RJ45,高柔，10m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "20m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-20m",
-          "code": "310101287",
-          "detail": "8pin转RJ45,高柔，20m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M红光灯板",
-          "name": "MV-IDA-L-8-68-68-R(国内中性)",
-          "code": "310100455",
-          "detail": "8颗粒LED红光，光源波长620nm~630nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401329"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M蓝光灯板",
-          "name": "MV-IDA-L-8-68-68-B(国内中性)",
-          "code": "310100457",
-          "detail": "8颗粒LED蓝光，光源波长465nm~475nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401338"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M红外灯板",
-          "name": "MV-IDA-L-8-68-68-IR(国内中性)",
-          "code": "310100456",
-          "detail": "8颗粒LED红外，光源波长850nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401610"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M全偏镜头罩",
-          "name": "MV-IDA-C-N-78-78-P",
-          "code": "310100454",
-          "detail": "ID5060M全偏镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：190219579"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M扩散镜头罩",
-          "name": "MV-IDA-C-N-78-78-K",
-          "code": "310102438",
-          "detail": "ID5060M扩散镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：102203992"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M偏振扩散镜头罩",
-          "name": "MV-IDA-C-N-78-78-PK",
-          "code": "102205250",
-          "detail": "ID5060M偏振扩散镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：102205250"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHYB0640-12S",
-          "code": "102204520",
-          "detail": "焦距6mm，光圈F4.0，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHYB0856-12S",
-          "code": "102203387",
-          "detail": "焦距8mm，光圈F5.6，六百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP1256-12S",
-          "code": "102202753",
-          "detail": "焦距12mm，光圈F5.6，12百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP1656-12S",
-          "code": "102203196",
-          "detail": "焦距16mm，光圈F5.6，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP2556-12S",
-          "code": "102203197",
-          "detail": "焦距25mm，光圈F5.6，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        }
-      ]
-    },
-    {
-      "productCategory": "ID5000M系列",
-      "productSeries": "ID5060M系列V3.0",
-      "productModel": "MV-ID5060M-12S-WBN(国内中性)V3.0",
-      "materialCode": "313202764",
-      "description": "6MP，12mm镜头，8颗白色LED，全透镜头罩，机械调焦",
-      "remark": "",
-      "standardAccessories": [
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M白光灯板",
-          "name": "MV-IDA-L-8-68-68-W(国内中性)",
-          "code": "202401337",
-          "detail": "8颗粒LED白光，色温5700K，仅适配ID5060M",
-          "remark": ""
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M全透镜头罩",
-          "name": "MV-IDA-C-N-78-78-T",
-          "code": "190240954",
-          "detail": "ID5060M全透镜头罩，波长380~1100nm",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "外包装",
-          "name": "包装盒-ID5000M中性",
-          "code": "194231483",
-          "detail": "218X177X175,机器视觉 读码器+线缆中性白盒，适配ID5000M中性系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-ID5000M",
-          "code": "194410045",
-          "detail": "203X172X110,机器视觉 读码器 线缆 EPE，适配ID5000M系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "螺丝包",
-          "name": "螺丝包M4×8",
-          "code": "193100772",
-          "detail": "螺丝包(4_HSCSM4×8NL-SUS、绿色PE袋)，适配ID3000PM/ID5000M/ID5000XM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "快速指南",
-          "name": "【中文中性】全功能型工业读码器快速指南",
-          "code": "102048040",
-          "detail": "【中文中性】全功能型工业读码器快速指南V2.0.0，适配ID5000M系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194200851",
-          "detail": "防尘袋-31(370X180)",
-          "remark": ""
-        }
-      ],
-      "optionalAccessories": [
-        {
-          "category": "电源",
-          "series": "电源适配器",
-          "name": "KPL-060M-VI(全球通中性)",
-          "code": "310100901",
-          "detail": "桌面式适配器,24V2.5A,60W,1.2m,open两线",
-          "remark": "桌面式适配器，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "电源适配器线缆",
-          "name": "交流电源线_国标_弯三插_C13_1.2米",
-          "code": "310100840",
-          "detail": "交流电源线_国标_弯三插_C13_1.2米(中性)",
-          "remark": "搭配适配器应用"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源1",
-          "name": "LRS-50-24(全球通中性)",
-          "code": "310100905",
-          "detail": "开关电源,24V2.09A,50W,接线端子",
-          "remark": "开关电源1，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源2",
-          "name": "LRS-150F-24(全球通中性)",
-          "code": "310100904",
-          "detail": "开关电源,24V6.25A,150W,接线端子",
-          "remark": "开关电源2，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源线缆",
-          "name": "交流电源线_国标_弯三插_open_2米",
-          "code": "310100843",
-          "detail": "交流电源线_国标_弯三插_open_2米(中性)",
-          "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "安装板",
-          "series": "安装板",
-          "name": "ID5000M安装板",
-          "code": "190162212",
-          "detail": "V024-安装支架，适配ID5000M安装板",
-          "remark": ""
-        },
-        {
-          "category": "IO电源线",
-          "series": "1m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-1m",
-          "code": "101532667",
-          "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-5m",
-          "code": "310101269",
-          "detail": "12pin转open 静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310101269"
-        },
-        {
-          "category": "IO电源线",
-          "series": "7m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-7m",
-          "code": "310101270",
-          "detail": "12pin转open 静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-10m",
-          "code": "310101271",
-          "detail": "12pin转open 静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "15m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-15m",
-          "code": "310101272",
-          "detail": "12pin转open 静态，15m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "30m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-30m",
-          "code": "310101273",
-          "detail": "12pin转open 静态，30m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-3m",
-          "code": "310101280",
-          "detail": "12pin转open 高柔，3m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，添加：310101280"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-5m",
-          "code": "310101281",
-          "detail": "12pin转open 高柔，5m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，添加：310101281"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-10m",
-          "code": "310101282",
-          "detail": "12pin转open 高柔，10m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "20m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-20m",
-          "code": "310101283",
-          "detail": "12pin转open 高柔，20m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-3m",
-          "code": "310102639",
-          "detail": "12pin转DB9母头open，静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310102639"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-5m",
-          "code": "310102640",
-          "detail": "12pin转DB9母头open，静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310102640"
-        },
-        {
-          "category": "IO电源线",
-          "series": "7m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-7m",
-          "code": "310102641",
-          "detail": "12pin转DB9母头open，静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-10m",
-          "code": "310102642",
-          "detail": "12pin转DB9母头open，静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "1m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-1m",
-          "code": "101532666",
-          "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "5m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-5m",
-          "code": "310101275",
-          "detail": "8pin转RJ45,静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，添加：310101275"
-        },
-        {
-          "category": "网线",
-          "series": "7m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-7m",
-          "code": "310101276",
-          "detail": "8pin转RJ45,静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "10m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-10m",
-          "code": "310101277",
-          "detail": "8pin转RJ45,静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "15m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-15m",
-          "code": "310101278",
-          "detail": "8pin转RJ45,静态，15m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "30m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-30m",
-          "code": "310101279",
-          "detail": "8pin转RJ45,静态，30m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "3m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-3m",
-          "code": "310101284",
-          "detail": "8pin转RJ45,高柔，3m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，添加：310101284"
-        },
-        {
-          "category": "网线",
-          "series": "5m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-5m",
-          "code": "310101285",
-          "detail": "8pin转RJ45,高柔，5m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，添加：310101285"
-        },
-        {
-          "category": "网线",
-          "series": "10m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-10m",
-          "code": "310101286",
-          "detail": "8pin转RJ45,高柔，10m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "20m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-20m",
-          "code": "310101287",
-          "detail": "8pin转RJ45,高柔，20m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M红光灯板",
-          "name": "MV-IDA-L-8-68-68-R(国内中性)",
-          "code": "310100455",
-          "detail": "8颗粒LED红光，光源波长620nm~630nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401329"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M蓝光灯板",
-          "name": "MV-IDA-L-8-68-68-B(国内中性)",
-          "code": "310100457",
-          "detail": "8颗粒LED蓝光，光源波长465nm~475nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401338"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M红外灯板",
-          "name": "MV-IDA-L-8-68-68-IR(国内中性)",
-          "code": "310100456",
-          "detail": "8颗粒LED红外，光源波长850nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401610"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M全偏镜头罩",
-          "name": "MV-IDA-C-N-78-78-P",
-          "code": "310100454",
-          "detail": "ID5060M全偏镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：190219579"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M扩散镜头罩",
-          "name": "MV-IDA-C-N-78-78-K",
-          "code": "310102438",
-          "detail": "ID5060M扩散镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：102203992"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M偏振扩散镜头罩",
-          "name": "MV-IDA-C-N-78-78-PK",
-          "code": "102205250",
-          "detail": "ID5060M偏振扩散镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：102205250"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHYB0640-12S",
-          "code": "102204520",
-          "detail": "焦距6mm，光圈F4.0，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHYB0856-12S",
-          "code": "102203387",
-          "detail": "焦距8mm，光圈F5.6，六百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP1256-12S",
-          "code": "102202753",
-          "detail": "焦距12mm，光圈F5.6，12百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP1656-12S",
-          "code": "102203196",
-          "detail": "焦距16mm，光圈F5.6，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP2556-12S",
-          "code": "102203197",
-          "detail": "焦距25mm，光圈F5.6，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        }
-      ]
-    },
-    {
-      "productCategory": "ID5000M系列",
-      "productSeries": "ID5060M系列V3.0",
-      "productModel": "MV-ID5060M-16S-WBN(国内标配)V3.0",
-      "materialCode": "313202765",
-      "description": "6MP，16mm镜头，8颗白色LED，全透镜头罩，机械调焦",
-      "remark": "",
-      "standardAccessories": [
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M白光灯板",
-          "name": "MV-IDA-L-8-68-68-W(国内中性)",
-          "code": "202401337",
-          "detail": "8颗粒LED白光，色温5700K，仅适配ID5060M",
-          "remark": ""
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M全透镜头罩",
-          "name": "MV-IDA-C-N-78-78-T",
-          "code": "190240954",
-          "detail": "ID5060M全透镜头罩，波长380~1100nm",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "外包装",
-          "name": "包装盒-ID5000M标配",
-          "code": "194231482",
-          "detail": "218X177X175,机器视觉 读码器+线缆logo 白盒，适配ID5000M标配系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-ID5000M",
-          "code": "194410045",
-          "detail": "203X172X110,机器视觉 读码器 线缆 EPE，适配ID5000M系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "螺丝包",
-          "name": "螺丝包M4×8",
-          "code": "193100772",
-          "detail": "螺丝包(4_HSCSM4×8NL-SUS、绿色PE袋)，适配ID3000PM/ID5000M/ID5000XM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "快速指南",
-          "name": "【中文标配】全功能型工业读码器快速指南",
-          "code": "102048039",
-          "detail": "【中文标配】全功能型工业读码器快速指南V2.0.0，适配ID5000M系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194200851",
-          "detail": "防尘袋-31(370X180)",
-          "remark": ""
-        }
-      ],
-      "optionalAccessories": [
-        {
-          "category": "电源",
-          "series": "电源适配器",
-          "name": "KPL-060M-VI(全球通中性)",
-          "code": "310100901",
-          "detail": "桌面式适配器,24V2.5A,60W,1.2m,open两线",
-          "remark": "桌面式适配器，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "电源适配器线缆",
-          "name": "交流电源线_国标_弯三插_C13_1.2米",
-          "code": "310100840",
-          "detail": "交流电源线_国标_弯三插_C13_1.2米(中性)",
-          "remark": "搭配适配器应用"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源1",
-          "name": "LRS-50-24(全球通中性)",
-          "code": "310100905",
-          "detail": "开关电源,24V2.09A,50W,接线端子",
-          "remark": "开关电源1，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源2",
-          "name": "LRS-150F-24(全球通中性)",
-          "code": "310100904",
-          "detail": "开关电源,24V6.25A,150W,接线端子",
-          "remark": "开关电源2，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源线缆",
-          "name": "交流电源线_国标_弯三插_open_2米",
-          "code": "310100843",
-          "detail": "交流电源线_国标_弯三插_open_2米(中性)",
-          "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "安装板",
-          "series": "安装板",
-          "name": "ID5000M安装板",
-          "code": "190162212",
-          "detail": "V024-安装支架，适配ID5000M安装板",
-          "remark": ""
-        },
-        {
-          "category": "IO电源线",
-          "series": "1m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-1m",
-          "code": "101532667",
-          "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-5m",
-          "code": "310101269",
-          "detail": "12pin转open 静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310101269"
-        },
-        {
-          "category": "IO电源线",
-          "series": "7m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-7m",
-          "code": "310101270",
-          "detail": "12pin转open 静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-10m",
-          "code": "310101271",
-          "detail": "12pin转open 静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "15m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-15m",
-          "code": "310101272",
-          "detail": "12pin转open 静态，15m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "30m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-30m",
-          "code": "310101273",
-          "detail": "12pin转open 静态，30m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-3m",
-          "code": "310101280",
-          "detail": "12pin转open 高柔，3m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，添加：310101280"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-5m",
-          "code": "310101281",
-          "detail": "12pin转open 高柔，5m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，添加：310101281"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-10m",
-          "code": "310101282",
-          "detail": "12pin转open 高柔，10m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "20m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-20m",
-          "code": "310101283",
-          "detail": "12pin转open 高柔，20m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-3m",
-          "code": "310102639",
-          "detail": "12pin转DB9母头open，静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310102639"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-5m",
-          "code": "310102640",
-          "detail": "12pin转DB9母头open，静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310102640"
-        },
-        {
-          "category": "IO电源线",
-          "series": "7m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-7m",
-          "code": "310102641",
-          "detail": "12pin转DB9母头open，静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-10m",
-          "code": "310102642",
-          "detail": "12pin转DB9母头open，静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "1m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-1m",
-          "code": "101532666",
-          "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "5m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-5m",
-          "code": "310101275",
-          "detail": "8pin转RJ45,静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，添加：310101275"
-        },
-        {
-          "category": "网线",
-          "series": "7m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-7m",
-          "code": "310101276",
-          "detail": "8pin转RJ45,静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "10m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-10m",
-          "code": "310101277",
-          "detail": "8pin转RJ45,静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "15m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-15m",
-          "code": "310101278",
-          "detail": "8pin转RJ45,静态，15m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "30m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-30m",
-          "code": "310101279",
-          "detail": "8pin转RJ45,静态，30m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "3m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-3m",
-          "code": "310101284",
-          "detail": "8pin转RJ45,高柔，3m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，添加：310101284"
-        },
-        {
-          "category": "网线",
-          "series": "5m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-5m",
-          "code": "310101285",
-          "detail": "8pin转RJ45,高柔，5m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，添加：310101285"
-        },
-        {
-          "category": "网线",
-          "series": "10m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-10m",
-          "code": "310101286",
-          "detail": "8pin转RJ45,高柔，10m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "20m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-20m",
-          "code": "310101287",
-          "detail": "8pin转RJ45,高柔，20m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M红光灯板",
-          "name": "MV-IDA-L-8-68-68-R(国内中性)",
-          "code": "310100455",
-          "detail": "8颗粒LED红光，光源波长620nm~630nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401329"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M蓝光灯板",
-          "name": "MV-IDA-L-8-68-68-B(国内中性)",
-          "code": "310100457",
-          "detail": "8颗粒LED蓝光，光源波长465nm~475nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401338"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M红外灯板",
-          "name": "MV-IDA-L-8-68-68-IR(国内中性)",
-          "code": "310100456",
-          "detail": "8颗粒LED红外，光源波长850nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401610"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M全偏镜头罩",
-          "name": "MV-IDA-C-N-78-78-P",
-          "code": "310100454",
-          "detail": "ID5060M全偏镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：190219579"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M扩散镜头罩",
-          "name": "MV-IDA-C-N-78-78-K",
-          "code": "310102438",
-          "detail": "ID5060M扩散镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：102203992"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M偏振扩散镜头罩",
-          "name": "MV-IDA-C-N-78-78-PK",
-          "code": "102205250",
-          "detail": "ID5060M偏振扩散镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：102205250"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHYB0640-12S",
-          "code": "102204520",
-          "detail": "焦距6mm，光圈F4.0，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHYB0856-12S",
-          "code": "102203387",
-          "detail": "焦距8mm，光圈F5.6，六百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP1256-12S",
-          "code": "102202753",
-          "detail": "焦距12mm，光圈F5.6，12百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP1656-12S",
-          "code": "102203196",
-          "detail": "焦距16mm，光圈F5.6，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP2556-12S",
-          "code": "102203197",
-          "detail": "焦距25mm，光圈F5.6，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        }
-      ]
-    },
-    {
-      "productCategory": "ID5000M系列",
-      "productSeries": "ID5060M系列V3.0",
-      "productModel": "MV-ID5060M-16S-WBN(国内中性)V3.0",
-      "materialCode": "313202766",
-      "description": "6MP，16mm镜头，8颗白色LED，全透镜头罩，机械调焦",
-      "remark": "",
-      "standardAccessories": [
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M白光灯板",
-          "name": "MV-IDA-L-8-68-68-W(国内中性)",
-          "code": "202401337",
-          "detail": "8颗粒LED白光，色温5700K，仅适配ID5060M",
-          "remark": ""
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M全透镜头罩",
-          "name": "MV-IDA-C-N-78-78-T",
-          "code": "190240954",
-          "detail": "ID5060M全透镜头罩，波长380~1100nm",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "外包装",
-          "name": "包装盒-ID5000M中性",
-          "code": "194231483",
-          "detail": "218X177X175,机器视觉 读码器+线缆中性白盒，适配ID5000M中性系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-ID5000M",
-          "code": "194410045",
-          "detail": "203X172X110,机器视觉 读码器 线缆 EPE，适配ID5000M系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "螺丝包",
-          "name": "螺丝包M4×8",
-          "code": "193100772",
-          "detail": "螺丝包(4_HSCSM4×8NL-SUS、绿色PE袋)，适配ID3000PM/ID5000M/ID5000XM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "快速指南",
-          "name": "【中文中性】全功能型工业读码器快速指南",
-          "code": "102048040",
-          "detail": "【中文中性】全功能型工业读码器快速指南V2.0.0，适配ID5000M系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194200851",
-          "detail": "防尘袋-31(370X180)",
-          "remark": ""
-        }
-      ],
-      "optionalAccessories": [
-        {
-          "category": "电源",
-          "series": "电源适配器",
-          "name": "KPL-060M-VI(全球通中性)",
-          "code": "310100901",
-          "detail": "桌面式适配器,24V2.5A,60W,1.2m,open两线",
-          "remark": "桌面式适配器，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "电源适配器线缆",
-          "name": "交流电源线_国标_弯三插_C13_1.2米",
-          "code": "310100840",
-          "detail": "交流电源线_国标_弯三插_C13_1.2米(中性)",
-          "remark": "搭配适配器应用"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源1",
-          "name": "LRS-50-24(全球通中性)",
-          "code": "310100905",
-          "detail": "开关电源,24V2.09A,50W,接线端子",
-          "remark": "开关电源1，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源2",
-          "name": "LRS-150F-24(全球通中性)",
-          "code": "310100904",
-          "detail": "开关电源,24V6.25A,150W,接线端子",
-          "remark": "开关电源2，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源线缆",
-          "name": "交流电源线_国标_弯三插_open_2米",
-          "code": "310100843",
-          "detail": "交流电源线_国标_弯三插_open_2米(中性)",
-          "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "安装板",
-          "series": "安装板",
-          "name": "ID5000M安装板",
-          "code": "190162212",
-          "detail": "V024-安装支架，适配ID5000M安装板",
-          "remark": ""
-        },
-        {
-          "category": "IO电源线",
-          "series": "1m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-1m",
-          "code": "101532667",
-          "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-5m",
-          "code": "310101269",
-          "detail": "12pin转open 静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310101269"
-        },
-        {
-          "category": "IO电源线",
-          "series": "7m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-7m",
-          "code": "310101270",
-          "detail": "12pin转open 静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-10m",
-          "code": "310101271",
-          "detail": "12pin转open 静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "15m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-15m",
-          "code": "310101272",
-          "detail": "12pin转open 静态，15m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "30m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-30m",
-          "code": "310101273",
-          "detail": "12pin转open 静态，30m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-3m",
-          "code": "310101280",
-          "detail": "12pin转open 高柔，3m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，添加：310101280"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-5m",
-          "code": "310101281",
-          "detail": "12pin转open 高柔，5m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，添加：310101281"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-10m",
-          "code": "310101282",
-          "detail": "12pin转open 高柔，10m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "20m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-20m",
-          "code": "310101283",
-          "detail": "12pin转open 高柔，20m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-3m",
-          "code": "310102639",
-          "detail": "12pin转DB9母头open，静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310102639"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-5m",
-          "code": "310102640",
-          "detail": "12pin转DB9母头open，静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310102640"
-        },
-        {
-          "category": "IO电源线",
-          "series": "7m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-7m",
-          "code": "310102641",
-          "detail": "12pin转DB9母头open，静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-10m",
-          "code": "310102642",
-          "detail": "12pin转DB9母头open，静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "1m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-1m",
-          "code": "101532666",
-          "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "5m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-5m",
-          "code": "310101275",
-          "detail": "8pin转RJ45,静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，添加：310101275"
-        },
-        {
-          "category": "网线",
-          "series": "7m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-7m",
-          "code": "310101276",
-          "detail": "8pin转RJ45,静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "10m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-10m",
-          "code": "310101277",
-          "detail": "8pin转RJ45,静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "15m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-15m",
-          "code": "310101278",
-          "detail": "8pin转RJ45,静态，15m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "30m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-30m",
-          "code": "310101279",
-          "detail": "8pin转RJ45,静态，30m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "3m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-3m",
-          "code": "310101284",
-          "detail": "8pin转RJ45,高柔，3m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，添加：310101284"
-        },
-        {
-          "category": "网线",
-          "series": "5m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-5m",
-          "code": "310101285",
-          "detail": "8pin转RJ45,高柔，5m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，添加：310101285"
-        },
-        {
-          "category": "网线",
-          "series": "10m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-10m",
-          "code": "310101286",
-          "detail": "8pin转RJ45,高柔，10m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "20m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-20m",
-          "code": "310101287",
-          "detail": "8pin转RJ45,高柔，20m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M红光灯板",
-          "name": "MV-IDA-L-8-68-68-R(国内中性)",
-          "code": "310100455",
-          "detail": "8颗粒LED红光，光源波长620nm~630nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401329"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M蓝光灯板",
-          "name": "MV-IDA-L-8-68-68-B(国内中性)",
-          "code": "310100457",
-          "detail": "8颗粒LED蓝光，光源波长465nm~475nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401338"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M红外灯板",
-          "name": "MV-IDA-L-8-68-68-IR(国内中性)",
-          "code": "310100456",
-          "detail": "8颗粒LED红外，光源波长850nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401610"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M全偏镜头罩",
-          "name": "MV-IDA-C-N-78-78-P",
-          "code": "310100454",
-          "detail": "ID5060M全偏镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：190219579"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M扩散镜头罩",
-          "name": "MV-IDA-C-N-78-78-K",
-          "code": "310102438",
-          "detail": "ID5060M扩散镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：102203992"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M偏振扩散镜头罩",
-          "name": "MV-IDA-C-N-78-78-PK",
-          "code": "102205250",
-          "detail": "ID5060M偏振扩散镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：102205250"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHYB0640-12S",
-          "code": "102204520",
-          "detail": "焦距6mm，光圈F4.0，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHYB0856-12S",
-          "code": "102203387",
-          "detail": "焦距8mm，光圈F5.6，六百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP1256-12S",
-          "code": "102202753",
-          "detail": "焦距12mm，光圈F5.6，12百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP1656-12S",
-          "code": "102203196",
-          "detail": "焦距16mm，光圈F5.6，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP2556-12S",
-          "code": "102203197",
-          "detail": "焦距25mm，光圈F5.6，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        }
-      ]
-    },
-    {
-      "productCategory": "ID5000M系列",
-      "productSeries": "ID5060M系列V3.0",
-      "productModel": "MV-ID5060M-25S-WBN(国内标配)V3.0",
-      "materialCode": "313202767",
-      "description": "6MP，25mm镜头，8颗白色LED，全透镜头罩，机械调焦",
-      "remark": "",
-      "standardAccessories": [
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M白光灯板",
-          "name": "MV-IDA-L-8-68-68-W(国内中性)",
-          "code": "202401337",
-          "detail": "8颗粒LED白光，色温5700K，仅适配ID5060M",
-          "remark": ""
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M全透镜头罩",
-          "name": "MV-IDA-C-N-78-78-T",
-          "code": "190240954",
-          "detail": "ID5060M全透镜头罩，波长380~1100nm",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "外包装",
-          "name": "包装盒-ID5000M标配",
-          "code": "194231482",
-          "detail": "218X177X175,机器视觉 读码器+线缆logo 白盒，适配ID5000M标配系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-ID5000M",
-          "code": "194410045",
-          "detail": "203X172X110,机器视觉 读码器 线缆 EPE，适配ID5000M系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "螺丝包",
-          "name": "螺丝包M4×8",
-          "code": "193100772",
-          "detail": "螺丝包(4_HSCSM4×8NL-SUS、绿色PE袋)，适配ID3000PM/ID5000M/ID5000XM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "快速指南",
-          "name": "【中文标配】全功能型工业读码器快速指南",
-          "code": "102048039",
-          "detail": "【中文标配】全功能型工业读码器快速指南V2.0.0，适配ID5000M系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194200851",
-          "detail": "防尘袋-31(370X180)",
-          "remark": ""
-        }
-      ],
-      "optionalAccessories": [
-        {
-          "category": "电源",
-          "series": "电源适配器",
-          "name": "KPL-060M-VI(全球通中性)",
-          "code": "310100901",
-          "detail": "桌面式适配器,24V2.5A,60W,1.2m,open两线",
-          "remark": "桌面式适配器，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "电源适配器线缆",
-          "name": "交流电源线_国标_弯三插_C13_1.2米",
-          "code": "310100840",
-          "detail": "交流电源线_国标_弯三插_C13_1.2米(中性)",
-          "remark": "搭配适配器应用"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源1",
-          "name": "LRS-50-24(全球通中性)",
-          "code": "310100905",
-          "detail": "开关电源,24V2.09A,50W,接线端子",
-          "remark": "开关电源1，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源2",
-          "name": "LRS-150F-24(全球通中性)",
-          "code": "310100904",
-          "detail": "开关电源,24V6.25A,150W,接线端子",
-          "remark": "开关电源2，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源线缆",
-          "name": "交流电源线_国标_弯三插_open_2米",
-          "code": "310100843",
-          "detail": "交流电源线_国标_弯三插_open_2米(中性)",
-          "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "安装板",
-          "series": "安装板",
-          "name": "ID5000M安装板",
-          "code": "190162212",
-          "detail": "V024-安装支架，适配ID5000M安装板",
-          "remark": ""
-        },
-        {
-          "category": "IO电源线",
-          "series": "1m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-1m",
-          "code": "101532667",
-          "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-5m",
-          "code": "310101269",
-          "detail": "12pin转open 静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310101269"
-        },
-        {
-          "category": "IO电源线",
-          "series": "7m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-7m",
-          "code": "310101270",
-          "detail": "12pin转open 静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-10m",
-          "code": "310101271",
-          "detail": "12pin转open 静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "15m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-15m",
-          "code": "310101272",
-          "detail": "12pin转open 静态，15m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "30m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-30m",
-          "code": "310101273",
-          "detail": "12pin转open 静态，30m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-3m",
-          "code": "310101280",
-          "detail": "12pin转open 高柔，3m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，添加：310101280"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-5m",
-          "code": "310101281",
-          "detail": "12pin转open 高柔，5m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，添加：310101281"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-10m",
-          "code": "310101282",
-          "detail": "12pin转open 高柔，10m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "20m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-20m",
-          "code": "310101283",
-          "detail": "12pin转open 高柔，20m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-3m",
-          "code": "310102639",
-          "detail": "12pin转DB9母头open，静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310102639"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-5m",
-          "code": "310102640",
-          "detail": "12pin转DB9母头open，静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310102640"
-        },
-        {
-          "category": "IO电源线",
-          "series": "7m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-7m",
-          "code": "310102641",
-          "detail": "12pin转DB9母头open，静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-10m",
-          "code": "310102642",
-          "detail": "12pin转DB9母头open，静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "1m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-1m",
-          "code": "101532666",
-          "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "5m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-5m",
-          "code": "310101275",
-          "detail": "8pin转RJ45,静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，添加：310101275"
-        },
-        {
-          "category": "网线",
-          "series": "7m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-7m",
-          "code": "310101276",
-          "detail": "8pin转RJ45,静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "10m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-10m",
-          "code": "310101277",
-          "detail": "8pin转RJ45,静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "15m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-15m",
-          "code": "310101278",
-          "detail": "8pin转RJ45,静态，15m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "30m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-30m",
-          "code": "310101279",
-          "detail": "8pin转RJ45,静态，30m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "3m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-3m",
-          "code": "310101284",
-          "detail": "8pin转RJ45,高柔，3m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，添加：310101284"
-        },
-        {
-          "category": "网线",
-          "series": "5m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-5m",
-          "code": "310101285",
-          "detail": "8pin转RJ45,高柔，5m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，添加：310101285"
-        },
-        {
-          "category": "网线",
-          "series": "10m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-10m",
-          "code": "310101286",
-          "detail": "8pin转RJ45,高柔，10m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "20m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-20m",
-          "code": "310101287",
-          "detail": "8pin转RJ45,高柔，20m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M红光灯板",
-          "name": "MV-IDA-L-8-68-68-R(国内中性)",
-          "code": "310100455",
-          "detail": "8颗粒LED红光，光源波长620nm~630nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401329"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M蓝光灯板",
-          "name": "MV-IDA-L-8-68-68-B(国内中性)",
-          "code": "310100457",
-          "detail": "8颗粒LED蓝光，光源波长465nm~475nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401338"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M红外灯板",
-          "name": "MV-IDA-L-8-68-68-IR(国内中性)",
-          "code": "310100456",
-          "detail": "8颗粒LED红外，光源波长850nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401610"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M全偏镜头罩",
-          "name": "MV-IDA-C-N-78-78-P",
-          "code": "310100454",
-          "detail": "ID5060M全偏镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：190219579"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M扩散镜头罩",
-          "name": "MV-IDA-C-N-78-78-K",
-          "code": "310102438",
-          "detail": "ID5060M扩散镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：102203992"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M偏振扩散镜头罩",
-          "name": "MV-IDA-C-N-78-78-PK",
-          "code": "102205250",
-          "detail": "ID5060M偏振扩散镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：102205250"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHYB0640-12S",
-          "code": "102204520",
-          "detail": "焦距6mm，光圈F4.0，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHYB0856-12S",
-          "code": "102203387",
-          "detail": "焦距8mm，光圈F5.6，六百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP1256-12S",
-          "code": "102202753",
-          "detail": "焦距12mm，光圈F5.6，12百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP1656-12S",
-          "code": "102203196",
-          "detail": "焦距16mm，光圈F5.6，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP2556-12S",
-          "code": "102203197",
-          "detail": "焦距25mm，光圈F5.6，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        }
-      ]
-    },
-    {
-      "productCategory": "ID5000M系列",
-      "productSeries": "ID5060M系列V3.0",
-      "productModel": "MV-ID5060M-25S-WBN(国内中性)V3.0",
-      "materialCode": "313202768",
-      "description": "6MP，25mm镜头，8颗白色LED，全透镜头罩，机械调焦",
-      "remark": "",
-      "standardAccessories": [
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M白光灯板",
-          "name": "MV-IDA-L-8-68-68-W(国内中性)",
-          "code": "202401337",
-          "detail": "8颗粒LED白光，色温5700K，仅适配ID5060M",
-          "remark": ""
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M全透镜头罩",
-          "name": "MV-IDA-C-N-78-78-T",
-          "code": "190240954",
-          "detail": "ID5060M全透镜头罩，波长380~1100nm",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "外包装",
-          "name": "包装盒-ID5000M中性",
-          "code": "194231483",
-          "detail": "218X177X175,机器视觉 读码器+线缆中性白盒，适配ID5000M中性系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-ID5000M",
-          "code": "194410045",
-          "detail": "203X172X110,机器视觉 读码器 线缆 EPE，适配ID5000M系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "螺丝包",
-          "name": "螺丝包M4×8",
-          "code": "193100772",
-          "detail": "螺丝包(4_HSCSM4×8NL-SUS、绿色PE袋)，适配ID3000PM/ID5000M/ID5000XM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "快速指南",
-          "name": "【中文中性】全功能型工业读码器快速指南",
-          "code": "102048040",
-          "detail": "【中文中性】全功能型工业读码器快速指南V2.0.0，适配ID5000M系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194200851",
-          "detail": "防尘袋-31(370X180)",
-          "remark": ""
-        }
-      ],
-      "optionalAccessories": [
-        {
-          "category": "电源",
-          "series": "电源适配器",
-          "name": "KPL-060M-VI(全球通中性)",
-          "code": "310100901",
-          "detail": "桌面式适配器,24V2.5A,60W,1.2m,open两线",
-          "remark": "桌面式适配器，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "电源适配器线缆",
-          "name": "交流电源线_国标_弯三插_C13_1.2米",
-          "code": "310100840",
-          "detail": "交流电源线_国标_弯三插_C13_1.2米(中性)",
-          "remark": "搭配适配器应用"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源1",
-          "name": "LRS-50-24(全球通中性)",
-          "code": "310100905",
-          "detail": "开关电源,24V2.09A,50W,接线端子",
-          "remark": "开关电源1，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源2",
-          "name": "LRS-150F-24(全球通中性)",
-          "code": "310100904",
-          "detail": "开关电源,24V6.25A,150W,接线端子",
-          "remark": "开关电源2，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源线缆",
-          "name": "交流电源线_国标_弯三插_open_2米",
-          "code": "310100843",
-          "detail": "交流电源线_国标_弯三插_open_2米(中性)",
-          "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "安装板",
-          "series": "安装板",
-          "name": "ID5000M安装板",
-          "code": "190162212",
-          "detail": "V024-安装支架，适配ID5000M安装板",
-          "remark": ""
-        },
-        {
-          "category": "IO电源线",
-          "series": "1m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-1m",
-          "code": "101532667",
-          "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-5m",
-          "code": "310101269",
-          "detail": "12pin转open 静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310101269"
-        },
-        {
-          "category": "IO电源线",
-          "series": "7m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-7m",
-          "code": "310101270",
-          "detail": "12pin转open 静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-10m",
-          "code": "310101271",
-          "detail": "12pin转open 静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "15m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-15m",
-          "code": "310101272",
-          "detail": "12pin转open 静态，15m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "30m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-30m",
-          "code": "310101273",
-          "detail": "12pin转open 静态，30m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-3m",
-          "code": "310101280",
-          "detail": "12pin转open 高柔，3m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，添加：310101280"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-5m",
-          "code": "310101281",
-          "detail": "12pin转open 高柔，5m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，添加：310101281"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-10m",
-          "code": "310101282",
-          "detail": "12pin转open 高柔，10m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "20m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-20m",
-          "code": "310101283",
-          "detail": "12pin转open 高柔，20m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-3m",
-          "code": "310102639",
-          "detail": "12pin转DB9母头open，静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310102639"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-5m",
-          "code": "310102640",
-          "detail": "12pin转DB9母头open，静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310102640"
-        },
-        {
-          "category": "IO电源线",
-          "series": "7m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-7m",
-          "code": "310102641",
-          "detail": "12pin转DB9母头open，静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-10m",
-          "code": "310102642",
-          "detail": "12pin转DB9母头open，静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "1m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-1m",
-          "code": "101532666",
-          "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "5m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-5m",
-          "code": "310101275",
-          "detail": "8pin转RJ45,静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，添加：310101275"
-        },
-        {
-          "category": "网线",
-          "series": "7m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-7m",
-          "code": "310101276",
-          "detail": "8pin转RJ45,静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "10m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-10m",
-          "code": "310101277",
-          "detail": "8pin转RJ45,静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "15m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-15m",
-          "code": "310101278",
-          "detail": "8pin转RJ45,静态，15m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "30m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-30m",
-          "code": "310101279",
-          "detail": "8pin转RJ45,静态，30m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "3m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-3m",
-          "code": "310101284",
-          "detail": "8pin转RJ45,高柔，3m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，添加：310101284"
-        },
-        {
-          "category": "网线",
-          "series": "5m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-5m",
-          "code": "310101285",
-          "detail": "8pin转RJ45,高柔，5m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，添加：310101285"
-        },
-        {
-          "category": "网线",
-          "series": "10m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-10m",
-          "code": "310101286",
-          "detail": "8pin转RJ45,高柔，10m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "20m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-20m",
-          "code": "310101287",
-          "detail": "8pin转RJ45,高柔，20m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M红光灯板",
-          "name": "MV-IDA-L-8-68-68-R(国内中性)",
-          "code": "310100455",
-          "detail": "8颗粒LED红光，光源波长620nm~630nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401329"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M蓝光灯板",
-          "name": "MV-IDA-L-8-68-68-B(国内中性)",
-          "code": "310100457",
-          "detail": "8颗粒LED蓝光，光源波长465nm~475nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401338"
-        },
-        {
-          "category": "灯板",
-          "series": "ID5060M红外灯板",
-          "name": "MV-IDA-L-8-68-68-IR(国内中性)",
-          "code": "310100456",
-          "detail": "8颗粒LED红外，光源波长850nm，仅适配ID5060M",
-          "remark": "基于白光型号配置，删除：202401337，添加：202401610"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M全偏镜头罩",
-          "name": "MV-IDA-C-N-78-78-P",
-          "code": "310100454",
-          "detail": "ID5060M全偏镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：190219579"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M扩散镜头罩",
-          "name": "MV-IDA-C-N-78-78-K",
-          "code": "310102438",
-          "detail": "ID5060M扩散镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：102203992"
-        },
-        {
-          "category": "镜头罩",
-          "series": "ID5060M偏振扩散镜头罩",
-          "name": "MV-IDA-C-N-78-78-PK",
-          "code": "102205250",
-          "detail": "ID5060M偏振扩散镜头罩，波长400~700nm",
-          "remark": "删除：190240954，添加：102205250"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHYB0640-12S",
-          "code": "102204520",
-          "detail": "焦距6mm，光圈F4.0，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHYB0856-12S",
-          "code": "102203387",
-          "detail": "焦距8mm，光圈F5.6，六百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP1256-12S",
-          "code": "102202753",
-          "detail": "焦距12mm，光圈F5.6，12百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP1656-12S",
-          "code": "102203196",
-          "detail": "焦距16mm，光圈F5.6，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        },
-        {
-          "category": "镜头",
-          "series": "M12镜头",
-          "name": "BHP2556-12S",
-          "code": "102203197",
-          "detail": "焦距25mm，光圈F5.6，一千两百万像素，M12接口镜头",
-          "remark": "无法配置下单，仅用于临时更换测试"
-        }
-      ]
-    },
-    {
-      "productCategory": "ID5000M系列",
-      "productSeries": "ID5060M系列V3.0",
-      "productModel": "MV-ID5060M-00C-NNN(国内标配)V3.0",
-      "materialCode": "313202770",
-      "description": "6MP，卷帘快门，无镜头，无自带光源",
-      "remark": "",
-      "standardAccessories": [
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "外包装",
-          "name": "包装盒-ID5000M标配",
-          "code": "194231482",
-          "detail": "218X177X175,机器视觉 读码器+线缆logo 白盒，适配ID5000M标配系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "泡棉EPE",
-          "name": "泡棉EPE-ID5000M-00C",
-          "code": "194410044",
-          "detail": "203X172X110,机器视觉 读码器 线缆 EPE，适配ID5000M-00C系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "螺丝包",
-          "name": "螺丝包M4×8",
-          "code": "193100772",
-          "detail": "螺丝包(4_HSCSM4×8NL-SUS、绿色PE袋)，适配ID3000PM/ID5000M/ID5000XM系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "快速指南",
-          "name": "【中文标配】全功能型工业读码器快速指南",
-          "code": "102048039",
-          "detail": "【中文标配】全功能型工业读码器快速指南V2.0.0，适配ID5000M系列",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "防尘袋",
-          "name": "透明防尘袋",
-          "code": "194200851",
-          "detail": "防尘袋-31(370X180)",
-          "remark": ""
-        }
-      ],
-      "optionalAccessories": [
-        {
-          "category": "电源",
-          "series": "电源适配器",
-          "name": "KPL-060M-VI(全球通中性)",
-          "code": "310100901",
-          "detail": "桌面式适配器,24V2.5A,60W,1.2m,open两线",
-          "remark": "桌面式适配器，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "电源适配器线缆",
-          "name": "交流电源线_国标_弯三插_C13_1.2米",
-          "code": "310100840",
-          "detail": "交流电源线_国标_弯三插_C13_1.2米(中性)",
-          "remark": "搭配适配器应用"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源1",
-          "name": "LRS-50-24(全球通中性)",
-          "code": "310100905",
-          "detail": "开关电源,24V2.09A,50W,接线端子",
-          "remark": "开关电源1，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源2",
-          "name": "LRS-150F-24(全球通中性)",
-          "code": "310100904",
-          "detail": "开关电源,24V6.25A,150W,接线端子",
-          "remark": "开关电源2，需要额外选配AC电源线"
-        },
-        {
-          "category": "电源",
-          "series": "开关电源线缆",
-          "name": "交流电源线_国标_弯三插_open_2米",
-          "code": "310100843",
-          "detail": "交流电源线_国标_弯三插_open_2米(中性)",
-          "remark": "搭配开关电源应用"
-        },
-        {
-          "category": "安装板",
-          "series": "安装板",
-          "name": "ID5000M安装板",
-          "code": "190162212",
-          "detail": "V024-安装支架，适配ID5000M安装板",
-          "remark": ""
-        },
-        {
-          "category": "IO电源线",
-          "series": "1m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-1m",
-          "code": "101532667",
-          "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-5m",
-          "code": "310101269",
-          "detail": "12pin转open 静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310101269"
-        },
-        {
-          "category": "IO电源线",
-          "series": "7m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-7m",
-          "code": "310101270",
-          "detail": "12pin转open 静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-10m",
-          "code": "310101271",
-          "detail": "12pin转open 静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "15m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-15m",
-          "code": "310101272",
-          "detail": "12pin转open 静态，15m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "30m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-30m",
-          "code": "310101273",
-          "detail": "12pin转open 静态，30m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-3m",
-          "code": "310101280",
-          "detail": "12pin转open 高柔，3m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，添加：310101280"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-5m",
-          "code": "310101281",
-          "detail": "12pin转open 高柔，5m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，添加：310101281"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-10m",
-          "code": "310101282",
-          "detail": "12pin转open 高柔，10m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "20m高柔IO线",
-          "name": "MV-IDA-P-M12A12pF-open-HF-20m",
-          "code": "310101283",
-          "detail": "12pin转open 高柔，20m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-3m",
-          "code": "310102639",
-          "detail": "12pin转DB9母头open，静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310102639"
-        },
-        {
-          "category": "IO电源线",
-          "series": "5m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-5m",
-          "code": "310102640",
-          "detail": "12pin转DB9母头open，静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，添加：310102640"
-        },
-        {
-          "category": "IO电源线",
-          "series": "7m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-7m",
-          "code": "310102641",
-          "detail": "12pin转DB9母头open，静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "IO电源线",
-          "series": "10m普通串口IO线",
-          "name": "MV-IDAP-M12A12F-DB9Fopen-ST-10m",
-          "code": "310102642",
-          "detail": "12pin转DB9母头open，静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101268，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "1m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-1m",
-          "code": "101532666",
-          "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
-          "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "5m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-5m",
-          "code": "310101275",
-          "detail": "8pin转RJ45,静态，5m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，添加：310101275"
-        },
-        {
-          "category": "网线",
-          "series": "7m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-7m",
-          "code": "310101276",
-          "detail": "8pin转RJ45,静态，7m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "10m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-10m",
-          "code": "310101277",
-          "detail": "8pin转RJ45,静态，10m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "15m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-15m",
-          "code": "310101278",
-          "detail": "8pin转RJ45,静态，15m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "30m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-30m",
-          "code": "310101279",
-          "detail": "8pin转RJ45,静态，30m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "3m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-3m",
-          "code": "310101284",
-          "detail": "8pin转RJ45,高柔，3m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，添加：310101284"
-        },
-        {
-          "category": "网线",
-          "series": "5m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-5m",
-          "code": "310101285",
-          "detail": "8pin转RJ45,高柔，5m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，添加：310101285"
-        },
-        {
-          "category": "网线",
-          "series": "10m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-10m",
-          "code": "310101286",
-          "detail": "8pin转RJ45,高柔，10m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "网线",
-          "series": "20m高柔网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-HF-20m",
-          "code": "310101287",
-          "detail": "8pin转RJ45,高柔，20m，弯折半径：12D；线缆特性：拖链500W次，运动速度60次/分",
-          "remark": "删除：310101274，再额外下单！"
-        },
-        {
-          "category": "镜头",
-          "series": "FA镜头",
-          "name": "MVL-MF0828M-8MP(全球通中性)",
-          "code": "310100632",
-          "detail": "FA镜头，8mm，F2.8，2/3英寸，8MP，C接口",
-          "remark": ""
-        },
-        {
-          "category": "镜头",
-          "series": "FA镜头",
-          "name": "MVL-MF1228M-8MP(全球通中性)",
-          "code": "310100633",
-          "detail": "FA镜头，12mm，F2.8，2/3英寸，8MP，C接口",
-          "remark": ""
-        },
-        {
-          "category": "镜头",
-          "series": "FA镜头",
-          "name": "MVL-MF1628M-8MP(全球通中性)",
-          "code": "310100634",
-          "detail": "FA镜头，16mm，F2.8，2/3英寸，8MP，C接口",
-          "remark": ""
-        },
-        {
-          "category": "镜头",
-          "series": "FA镜头",
-          "name": "MVL-MF2528M-8MP(全球通中性)",
-          "code": "310100635",
-          "detail": "FA镜头，25mm，F2.8，2/3英寸，8MP，C接口",
-          "remark": ""
-        },
-        {
-          "category": "镜头",
-          "series": "FA镜头",
-          "name": "MVL-MF3528M-8MP(全球通中性)",
-          "code": "310100636",
-          "detail": "FA镜头，35mm，F2.8，2/3英寸，8MP，C接口",
-          "remark": ""
-        },
-        {
-          "category": "镜头",
-          "series": "FA镜头",
-          "name": "MVL-MF5028M-8MP(全球通中性)",
-          "code": "310100637",
-          "detail": "FA镜头，50mm，F2.8，2/3英寸，8MP，C接口",
-          "remark": ""
-        },
-        {
-          "category": "扩展配件",
-          "series": "物流大灯",
-          "name": "MV-LB-270-140-4030WL-A",
-          "code": "310100510",
-          "detail": "24V,120W, 32LED颗粒,全角40*30°，主推，搭配ID6000系列智能读码器使用",
-          "remark": "ID5000搭配物流大灯需要调整相机钣金，删除：190170125，添加：190175190；配合读码器使用时，相机与光源的连接线需要额外配置下单：光源触发线：310102111, 光源触发线,TB2A10P转open,7m,黑；相机触发线：310102110, ,M12A12F转TB2A12S ,50cm,黑"
-        },
-        {
-          "category": "扩展配件",
-          "series": "物流大灯",
-          "name": "MV-LB-270-140-4030WL-AP",
-          "code": "310101583",
-          "detail": "基于主推LB270系列外置偏振罩",
-          "remark": "白光偏振32颗LED灯，需要镜头搭配偏振环使用才有效果。"
-        },
-        {
-          "category": "扩展配件",
-          "series": "物流大灯",
-          "name": "MV-LB-270-140-4030WL-A(海康机器人定制)",
-          "code": "310100786",
-          "detail": "透镜板无角度，全发散，配合3D相机使用",
-          "remark": "白光发散光32颗LED灯，常用于包裹追溯方案。"
-        },
-        {
-          "category": "扩展配件",
-          "series": "物流大灯",
-          "name": "MV-LB-270-140-4030WL-IR",
-          "code": "310101522",
-          "detail": "基于主推LB270系列开发的红外版本光源，配合通道门场景使用过效果佳",
-          "remark": "红外波段对不同油墨的反光有选择性，项目需要前置测试。测试通过可有效避免人眼干扰。"
-        },
-        {
-          "category": "扩展配件",
-          "series": "物流大灯",
-          "name": "MV-LB-270-140-4030WL-B",
-          "code": "310101824",
-          "detail": "蓝色光源，特殊场景定制，已发布",
-          "remark": "DWS时搭配线激光使用有奇效。"
-        },
-        {
-          "category": "扩展配件",
-          "series": "物流大灯",
-          "name": "MV-LB-270-140-4030WL-F",
-          "code": "310102252",
-          "detail": "白光爆闪32颗LED灯，瞬时功率最大可达250W，平均功率40W， 可搭配全局快门支持响应更高速度场景应用。",
-          "remark": "只可用于频闪模式"
-        },
-        {
-          "category": "扩展配件",
-          "series": "物流大灯",
-          "name": "MV-LB-HVS-24WL-A",
-          "code": "310100614",
-          "detail": "24V，100W，48LED，全角24°通道门项目建议使用",
-          "remark": "标配190116266智能相机安装板，换用工业相机需要配置单改为190116382"
-        },
-        {
-          "category": "扩展配件",
-          "series": "物流大灯",
-          "name": "MV-LB-150-150-40WLS",
-          "code": "310100039",
-          "detail": "24V,36W,24LED颗粒,全角40°",
-          "remark": "标配190151749智能相机安装板，换用工业相机需要配置单改为190151718"
-        },
-        {
-          "category": "扩展配件",
-          "series": "物流大灯",
-          "name": "MV-LB-230-230-4030WL-A",
-          "code": "310100025",
-          "detail": "48V,240W,48LED颗粒,全角40-30°",
-          "remark": "高速六面读码使用，适配ID6000系列读码器，需单独配大灯，配合高速分拣项目使用"
-        }
-      ]
-    },
-    {
-      "productCategory": "ID5000M系列",
-      "productSeries": "ID5060M系列V3.0",
-      "productModel": "MV-ID5060M-00C-NNN(国内中性)V3.0",
-      "materialCode": "313202769",
-      "description": "6MP，卷帘快门，无镜头，无自带光源",
-      "remark": "",
+      "remark": "切换平台，新老固件不兼容",
       "standardAccessories": [
         {
           "category": "IO电源线",
@@ -146326,11 +138318,11 @@ window.PEIDAN_DATA = {
     },
     {
       "productCategory": "ID5000M系列",
-      "productSeries": "ID5200M系列V2.0",
-      "productModel": "MV-ID5200M-00C-NNN(国内标配)V2.0",
-      "materialCode": "313200992",
+      "productSeries": "ID5200M系列V3.0",
+      "productModel": "MV-ID5200M-00C-NNN(国内标配)V3.0",
+      "materialCode": "313203332",
       "description": "20MP，卷帘快门，无镜头，无自带光源",
-      "remark": "",
+      "remark": "切换平台，新老固件不兼容",
       "standardAccessories": [
         {
           "category": "IO电源线",
@@ -146754,11 +138746,11 @@ window.PEIDAN_DATA = {
     },
     {
       "productCategory": "ID5000M系列",
-      "productSeries": "ID5200M系列V2.0",
-      "productModel": "MV-ID5200M-00C-NNN(国内中性)V2.0",
-      "materialCode": "313200993",
+      "productSeries": "ID5200M系列V3.0",
+      "productModel": "MV-ID5200M-00C-NNN(国内中性)V3.0",
+      "materialCode": "313203333",
       "description": "20MP，卷帘快门，无镜头，无自带光源",
-      "remark": "",
+      "remark": "切换平台，新老固件不兼容",
       "standardAccessories": [
         {
           "category": "IO电源线",
@@ -148042,8 +140034,24 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5250PM-00C-NNN(国内标配)V2.0",
       "materialCode": "313201792",
       "description": "25MP，全局快门，无镜头，无自带光源",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
         {
           "category": "扩展配件",
           "series": "外包装",
@@ -148141,14 +140149,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -148261,14 +140261,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -148470,8 +140462,24 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5250PM-00C-NNN(国内中性)V2.0",
       "materialCode": "313201793",
       "description": "25MP，全局快门，无镜头，无自带光源",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
         {
           "category": "扩展配件",
           "series": "外包装",
@@ -148569,14 +140577,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -148689,14 +140689,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -148898,7 +140890,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5050XM-08M-RBN(国内标配)V2.0",
       "materialCode": "313202289",
       "description": "5MP，8mm镜头，8颗红色LED，半偏镜头罩，机械调焦，带OLED屏",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -148906,6 +140898,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -149013,14 +141021,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -149133,14 +141133,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -149358,7 +141350,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5050XM-08M-RBN(国内中性)V2.0",
       "materialCode": "313202545",
       "description": "5MP，8mm镜头，8颗红色LED，半偏镜头罩，机械调焦，带OLED屏",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -149366,6 +141358,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -149473,14 +141481,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -149593,14 +141593,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -149818,7 +141810,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5050XM-12M-RBN(国内标配)V2.0",
       "materialCode": "313202290",
       "description": "5MP，12mm镜头，8颗红色LED，半偏镜头罩，机械调焦，带OLED屏",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -149826,6 +141818,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -149933,14 +141941,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -150053,14 +142053,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -150278,7 +142270,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5050XM-12M-RBN(国内中性)V2.0",
       "materialCode": "313202547",
       "description": "5MP，12mm镜头，8颗红色LED，半偏镜头罩，机械调焦，带OLED屏",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -150286,6 +142278,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -150393,14 +142401,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -150513,14 +142513,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -150738,7 +142730,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5050XM-16M-RBN(国内标配)V2.0",
       "materialCode": "313202291",
       "description": "5MP，16mm镜头，8颗红色LED，半偏镜头罩，机械调焦，带OLED屏",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -150746,6 +142738,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -150853,14 +142861,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -150973,14 +142973,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -151198,7 +143190,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5050XM-16M-RBN(国内中性)V2.0",
       "materialCode": "313202549",
       "description": "5MP，16mm镜头，8颗红色LED，半偏镜头罩，机械调焦，带OLED屏",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -151206,6 +143198,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -151313,14 +143321,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -151433,14 +143433,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -151658,7 +143650,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5050XM-25M-RBN(国内标配)V2.0",
       "materialCode": "313202292",
       "description": "5MP，25mm镜头，8颗红色LED，半偏镜头罩，机械调焦，带OLED屏",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -151666,6 +143658,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -151773,14 +143781,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -151893,14 +143893,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -152118,7 +144110,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5050XM-25M-RBN(国内中性)V2.0",
       "materialCode": "313202551",
       "description": "5MP，25mm镜头，8颗红色LED，半偏镜头罩，机械调焦，带OLED屏",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -152126,6 +144118,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -152233,14 +144241,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -152353,14 +144353,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -152578,7 +144570,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5050XM-08L-RBN(国内标配)V2.0",
       "materialCode": "313202293",
       "description": "5MP，8mm镜头，8颗红色LED，半偏镜头罩，液态调焦，带OLED屏",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -152586,6 +144578,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -152693,14 +144701,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -152813,14 +144813,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -152998,7 +144990,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5050XM-08L-RBN(国内中性)V2.0",
       "materialCode": "313202553",
       "description": "5MP，8mm镜头，8颗红色LED，半偏镜头罩，液态调焦，带OLED屏",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -153006,6 +144998,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -153113,14 +145121,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -153233,14 +145233,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -153418,7 +145410,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5050XM-12L-RBN(国内标配)V2.0",
       "materialCode": "313202294",
       "description": "5MP，12mm镜头，8颗红色LED，半偏镜头罩，液态调焦，带OLED屏",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -153426,6 +145418,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -153533,14 +145541,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -153653,14 +145653,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -153838,7 +145830,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5050XM-12L-RBN(国内中性)V2.0",
       "materialCode": "313202557",
       "description": "5MP，12mm镜头，8颗红色LED，半偏镜头罩，液态调焦，带OLED屏",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -153846,6 +145838,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -153953,14 +145961,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -154073,14 +146073,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -154258,7 +146250,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5050XM-16L-RBN(国内标配)V2.0",
       "materialCode": "313202295",
       "description": "5MP，16mm镜头，8颗红色LED，半偏镜头罩，液态调焦，带OLED屏",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -154266,6 +146258,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -154373,14 +146381,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -154493,14 +146493,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -154678,7 +146670,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5050XM-16L-RBN(国内中性)V2.0",
       "materialCode": "313202555",
       "description": "5MP，16mm镜头，8颗红色LED，半偏镜头罩，液态调焦，带OLED屏",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -154686,6 +146678,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -154793,14 +146801,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -154913,14 +146913,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -155098,7 +147090,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5050XM-00C-NNN(国内标配)",
       "materialCode": "313202673",
       "description": "5MP，全局快门，无镜头，无自带光源",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -155106,6 +147098,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -155197,14 +147205,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -155317,14 +147317,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -155534,7 +147526,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5050XM-00C-NNN(国内中性)",
       "materialCode": "313202674",
       "description": "5MP，全局快门，无镜头，无自带光源",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -155542,6 +147534,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -155633,14 +147641,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -155753,14 +147753,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -155970,7 +147962,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5050XM-08M-XBN(国内标配)",
       "materialCode": "313202951",
       "description": "多色型号，5MP，8mm镜头，8颗四色光源(红/绿/蓝/白)，全偏镜头罩，机械调焦，带OLED屏",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -155978,6 +147970,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -156069,14 +148077,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -156189,14 +148189,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -156318,7 +148310,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5050XM-08M-XBN(国内中性)",
       "materialCode": "313203201",
       "description": "多色型号，5MP，8mm镜头，8颗四色光源(红/绿/蓝/白)，全偏镜头罩，机械调焦，带OLED屏",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -156326,6 +148318,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -156417,14 +148425,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -156537,14 +148537,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -156666,7 +148658,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5050XM-16M-BVS(国内标配)",
       "materialCode": "313203301",
       "description": "条码验证器，5MP，16mm镜头，搭配专用光源(红色)，四象限分控照明，照明区分为30°、45°、同轴光",
-      "remark": "推荐搭配条码验证器支架使用，在安装板配件中选择，不配线缆，需额外下单",
+      "remark": "推荐搭配条码验证器支架使用，在安装板配件中选择",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -156674,6 +148666,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -156773,14 +148781,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -156893,14 +148893,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -157022,7 +149014,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5050XM-16M-BVS(国内中性)",
       "materialCode": "313203302",
       "description": "条码验证器，5MP，16mm镜头，搭配专用光源(红色)，四象限分控照明，照明区分为30°、45°、同轴光",
-      "remark": "推荐搭配条码验证器支架使用，在安装板配件中选择，不配线缆，需额外下单",
+      "remark": "推荐搭配条码验证器支架使用，在安装板配件中选择",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -157030,6 +149022,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -157129,14 +149137,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -157249,14 +149249,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -157378,7 +149370,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5050XM-25M-BVS(国内标配)",
       "materialCode": "313203303",
       "description": "条码验证器，5MP，25mm镜头，搭配专用光源(红色)，四象限分控照明，照明区分为30°、45°、同轴光",
-      "remark": "推荐搭配条码验证器支架使用，在安装板配件中选择，不配线缆，需额外下单",
+      "remark": "推荐搭配条码验证器支架使用，在安装板配件中选择",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -157386,6 +149378,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -157485,14 +149493,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -157605,14 +149605,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -157734,7 +149726,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5050XM-25M-BVS(国内中性)",
       "materialCode": "313203304",
       "description": "条码验证器，5MP，25mm镜头，搭配专用光源(红色)，四象限分控照明，照明区分为30°、45°、同轴光",
-      "remark": "推荐搭配条码验证器支架使用，在安装板配件中选择，不配线缆，需额外下单",
+      "remark": "推荐搭配条码验证器支架使用，在安装板配件中选择",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -157742,6 +149734,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -157841,14 +149849,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -157961,14 +149961,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -158090,7 +150082,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5120RM-08M-RBN(国内标配)",
       "materialCode": "313202900",
       "description": "12MP，8mm镜头，8颗红色LED，半偏镜头罩，机械调焦，带OLED屏",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -158098,6 +150090,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -158205,14 +150213,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -158325,14 +150325,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -158550,7 +150542,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5120RM-08M-RBN(国内中性)",
       "materialCode": "313202990",
       "description": "12MP，8mm镜头，8颗红色LED，半偏镜头罩，机械调焦，带OLED屏",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -158558,6 +150550,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -158665,14 +150673,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -158785,14 +150785,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -159010,7 +151002,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5120RM-12M-RBN(国内标配)",
       "materialCode": "313202901",
       "description": "12MP，12mm镜头，8颗红色LED，半偏镜头罩，机械调焦，带OLED屏",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -159018,6 +151010,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -159125,14 +151133,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -159245,14 +151245,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -159470,7 +151462,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5120RM-12M-RBN(国内中性)",
       "materialCode": "313202996",
       "description": "12MP，12mm镜头，8颗红色LED，半偏镜头罩，机械调焦，带OLED屏",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -159478,6 +151470,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -159585,14 +151593,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -159705,14 +151705,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -159930,7 +151922,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5120RM-16M-RBN(国内标配)",
       "materialCode": "313202902",
       "description": "12MP，16mm镜头，8颗红色LED，半偏镜头罩，机械调焦，带OLED屏",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -159938,6 +151930,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -160045,14 +152053,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -160165,14 +152165,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -160390,7 +152382,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5120RM-16M-RBN(国内中性)",
       "materialCode": "313203002",
       "description": "12MP，16mm镜头，8颗红色LED，半偏镜头罩，机械调焦，带OLED屏",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -160398,6 +152390,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -160505,14 +152513,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -160625,14 +152625,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -160850,7 +152842,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5120RM-25M-RBN(国内标配)",
       "materialCode": "313202903",
       "description": "12MP，25mm镜头，8颗红色LED，半偏镜头罩，机械调焦，带OLED屏",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -160858,6 +152850,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -160965,14 +152973,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -161085,14 +153085,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -161310,7 +153302,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5120RM-25M-RBN(国内中性)",
       "materialCode": "313203005",
       "description": "12MP，25mm镜头，8颗红色LED，半偏镜头罩，机械调焦，带OLED屏",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -161318,6 +153310,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -161425,14 +153433,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -161545,14 +153545,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -161770,7 +153762,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5120RM-08L-RBN(国内标配)",
       "materialCode": "313202904",
       "description": "12MP，8mm镜头，8颗红色LED，半偏镜头罩，液态调焦，带OLED屏",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -161778,6 +153770,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -161885,14 +153893,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -162005,14 +154005,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -162190,7 +154182,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5120RM-08L-RBN(国内中性)",
       "materialCode": "313202954",
       "description": "12MP，8mm镜头，8颗红色LED，半偏镜头罩，液态调焦，带OLED屏",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -162198,6 +154190,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -162305,14 +154313,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -162425,14 +154425,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -162610,7 +154602,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5120RM-12L-RBN(国内标配)",
       "materialCode": "313202905",
       "description": "12MP，12mm镜头，8颗红色LED，半偏镜头罩，液态调焦，带OLED屏",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -162618,6 +154610,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -162725,14 +154733,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -162845,14 +154845,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -163030,7 +155022,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5120RM-12L-RBN(国内中性)",
       "materialCode": "313202993",
       "description": "12MP，12mm镜头，8颗红色LED，半偏镜头罩，液态调焦，带OLED屏",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -163038,6 +155030,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -163145,14 +155153,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -163265,14 +155265,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -163450,7 +155442,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5120RM-16L-RBN(国内标配)",
       "materialCode": "313202906",
       "description": "12MP，16mm镜头，8颗红色LED，半偏镜头罩，液态调焦，带OLED屏",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -163458,6 +155450,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -163565,14 +155573,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -163685,14 +155685,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -163870,7 +155862,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5120RM-16L-RBN(国内中性)",
       "materialCode": "313202999",
       "description": "12MP，16mm镜头，8颗红色LED，半偏镜头罩，液态调焦，带OLED屏",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -163878,6 +155870,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -163985,14 +155993,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -164105,14 +156105,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -164290,7 +156282,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5120RM-00C-NNN(国内标配)",
       "materialCode": "313202899",
       "description": "12MP，卷帘快门，无镜头，无自带光源",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -164298,6 +156290,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -164389,14 +156397,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -164509,14 +156509,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -164726,7 +156718,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5120RM-00C-NNN(国内中性)",
       "materialCode": "313203343",
       "description": "12MP，卷帘快门，无镜头，无自带光源",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -164734,6 +156726,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -164825,14 +156833,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -164945,14 +156945,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -165162,7 +157154,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5120XM-00C-NNN(国内标配)",
       "materialCode": "313202675",
       "description": "12MP，全局快门，无镜头，无自带光源",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -165170,6 +157162,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -165261,14 +157269,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -165381,14 +157381,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
@@ -165598,7 +157590,7 @@ window.PEIDAN_DATA = {
       "productModel": "MV-ID5120XM-00C-NNN(国内中性)",
       "materialCode": "313202676",
       "description": "12MP，全局快门，无镜头，无自带光源",
-      "remark": "不配线缆，需额外下单",
+      "remark": "",
       "standardAccessories": [
         {
           "category": "安装板",
@@ -165606,6 +157598,22 @@ window.PEIDAN_DATA = {
           "name": "ID5000XM安装板",
           "code": "192119847",
           "detail": "V-读码器023-安装支架，适配ID5000XM/RM",
+          "remark": ""
+        },
+        {
+          "category": "IO电源线",
+          "series": "3m普通IO线",
+          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
+          "code": "310101268",
+          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
+          "remark": ""
+        },
+        {
+          "category": "网线",
+          "series": "3m普通网线",
+          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
+          "code": "310101274",
+          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
           "remark": ""
         },
         {
@@ -165697,14 +157705,6 @@ window.PEIDAN_DATA = {
           "code": "101532667",
           "detail": "12pin转open 静态，1m，弯折半径：12D；线缆特性：静态铺设",
           "remark": "删除：310101268，添加：101532667"
-        },
-        {
-          "category": "IO电源线",
-          "series": "3m普通IO线",
-          "name": "MV-IDA-P-M12A12pF-open-ST-3m",
-          "code": "310101268",
-          "detail": "12pin转open 静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "IO电源线",
@@ -165817,14 +157817,6 @@ window.PEIDAN_DATA = {
           "code": "101532666",
           "detail": "8pin转RJ45,静态，1m，弯线缆特性：静态铺设，弯折半径：12D；",
           "remark": "删除：310101274，添加：101532666"
-        },
-        {
-          "category": "网线",
-          "series": "3m普通网线",
-          "name": "MV-IDA-E-M12A8pF-RJ45-ST-3m",
-          "code": "310101274",
-          "detail": "8pin转RJ45,静态，3m，弯折半径：12D；线缆特性：静态铺设",
-          "remark": ""
         },
         {
           "category": "网线",
