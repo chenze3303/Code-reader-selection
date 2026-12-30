@@ -117,17 +117,21 @@ npm run test:data
 
 ### 🔬 竞品对标
 
-39 条友商型号与海康对应型号的对标信息，覆盖 7 个品牌：
+95 条对标记录，覆盖 11 个品牌。海康型号以 20261222 版对标明细表为准。
 
 | 品牌 | 对标型号 |
 |---|---|
-| Cognex | DM70/80、DM150/260、DM280/290、DM370、DM470、DM380/390 |
-| Keyence | SR-700/750、SR-1000、SR-2000、SR-X300/X100/X80、SR-5000 |
-| Datalogic | Matrix 100/120/220/320、AV500/900 |
-| 思谋 | VS600、VS800P/900、VS1000P、VS2000P |
-| 华睿 | R3000、R4000、R5000、R7000 |
-| 视界 | ICW 61/62/64E/72/74EP/76P |
-| 新大陆 | FM415、NVF200/230/800、Soldier100/160/180/300 |
+| KEYENCE基恩士 | SR-700、SR-750、SR-1000、SR-2000、SR-X300、SR-X100、SR-X80、SR-5000 |
+| COGNEX康耐视 | DataMan 70、DataMan 72、DataMan 80、DataMan 150、DataMan 152、DataMan 260、DataMan 262、DataMan 280、DataMan 282、DataMan 290、DataMan 374、DataMan 375、DataMan 474、DataMan 475、DataMan 394X、DataMan 395X、DataMan 3808、DataMan 3812、DataMan 3816 |
+| DATALOGIC得利捷 | GFS4450、Matrix 100、Matrix 120、Matrix 210、Matrix 220、Matrix 300、Matrix 320、AV500、AV900 |
+| Honeywell霍尼韦尔 | V3320g、HF800、HF81X |
+| SmartMore思谋科技 | VS500MAX、VS600、VS600P、VS800P / VS900、VS1000P、VS2000、VX620、VX680 |
+| iRAYPLE华睿科技 | R3000、R4000、R5000、R7000、RD3000、RD5000 |
+| Newland AIDC新大陆 | FM415、FM430EX、NVF200、NVF230 / 1200左右、NVF800、Soldier100、Soldier160、Soldier180 / Soldier180X、Soldier300、Soldier300X |
+| SHIJIE上海视界 | ICW61、ICW62、ICW64E、ICW70、ICW50DE/ICW50DU、ICW64DE、ICW72、ICW74、ICW74E、ICW74DE、ICW74EPro、ICW76、ICW76P |
+| OPT奥普特 | IDT1、IDB1、IDS2、OPT-IDS3、OPT-IDC1、IDD1、IDE1 |
+| Seuic东集 | X3G、X4、X4 AI、X5、X5mini、X5Pro |
+| EVOC研祥金码 | R1000、R3000、R5000、R6000、R7000、医疗专用读码器 |
 
 支持关键词搜索（自动忽略 `MV-` 前缀及大小写）、品牌筛选、卡片展开/收起。
 

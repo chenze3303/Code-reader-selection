@@ -12,13 +12,7 @@
               <span class="cp-filter-label">{{ t('cpBrandLabel') }}</span>
               <select id="cpBrandSelect" class="cp-brand-select" v-model="brand">
                 <option value="all">{{ t('cpBrandAll') }}</option>
-                <option value="Cognex">Cognex</option>
-                <option value="Keyence">Keyence</option>
-                <option value="Datalogic">Datalogic</option>
-                <option value="思谋">思谋</option>
-                <option value="华睿">华睿</option>
-                <option value="视界">视界</option>
-                <option value="新大陆">新大陆</option>
+                <option v-for="name in brands" :key="name" :value="name">{{ name }}</option>
               </select>
             </div>
             <button class="cp-btn-expand" id="cpExpandAllBtn" @click="toggleExpandAll"><UiIcon :name="allOpen ? 'folder' : 'folderopen'" /> {{ allOpen ? t('cpCollapse') : t('cpExpand') }}</button>
@@ -47,6 +41,10 @@
                   <span class="cp-expand-icon">{{ isOpen(idx) ? '▼' : '▶' }}</span>
                 </div>
                 <div class="cp-card-detail" :class="{ open: isOpen(idx) }">
+                  <div class="cp-detail-row" v-if="item.subseries !== item.model">
+                    <div class="cp-detail-label"><UiIcon name="link" /> {{ t('cpSubLabel') }}</div>
+                    <div class="cp-detail-value">{{ item.subseries }}</div>
+                  </div>
                   <div class="cp-detail-row">
                     <div class="cp-detail-label competitor"><UiIcon name="pin" /> {{ t('cpFeatLabel') }}</div>
                     <div class="cp-detail-value competitor-desc">{{ item.competitorDesc }}</div>
@@ -77,6 +75,7 @@ import UiIcon from './UiIcon.vue'
 
 const { t } = useI18n()
 
+const brands = [...new Set(competitorDB.map(item => item.brand))]
 const keyword = ref('')
 const brand = ref('all')
 const openIds = ref(new Set())
@@ -93,8 +92,8 @@ const filtered = computed(() => {
   return competitorDB.filter((item) => {
     const brandOK = brand.value === 'all' || item.brand === brand.value
     const kwOK = !kw ||
-      normalize(item.brand + ' ' + item.model + ' ' + item.competitorDesc).indexOf(kw) !== -1 ||
-      normalize(item.hikModel).indexOf(kw) !== -1
+      [item.brand, item.model, item.subseries, item.hikModel, item.competitorDesc,
+       item.model.replace(/DataMan/gi, 'DM')].some(value => normalize(value).includes(kw))
     return brandOK && kwOK
   })
 })
@@ -115,3 +114,17 @@ function toggleExpandAll() {
   else openIds.value = new Set(filtered.value.map((_, i) => i))
 }
 </script>
+
+<style scoped>
+.cp-card-left, .cp-detail-value, .cp-model-name, .cp-hik-badge {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+.cp-detail-value {
+  white-space: pre-line;
+}
+.cp-filter-wrap {
+  max-width: 100%;
+}
+</style>

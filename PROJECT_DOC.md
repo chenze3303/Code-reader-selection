@@ -34,7 +34,7 @@
 
 ### 4. 竞品对标（competitor.js → page-competitor）
 
-39 条友商型号与海康对应型号的对标信息，覆盖 7 个品牌：Cognex、Keyence、Datalogic、思谋、华睿、视界、新大陆。
+95 条对标记录，覆盖 11 个品牌：KEYENCE基恩士、COGNEX康耐视、DATALOGIC得利捷、Honeywell霍尼韦尔、SmartMore思谋科技、iRAYPLE华睿科技、Newland AIDC新大陆、SHIJIE上海视界、OPT奥普特、Seuic东集、EVOC研祥金码。
 
 ### 5. 配单表（bom.js → page-bom）
 
